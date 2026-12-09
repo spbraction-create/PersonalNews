@@ -1,5 +1,378 @@
 {
-  "generatedAt": "2026-12-01T03:21:31.790Z",
+  "generatedAt": "2026-12-09T08:44:48.705Z",
   "gate": "ירחון",
-  "columns": []
+  "columns": [
+    {
+      "column": 1,
+      "name": "חדשות / אקטואליה",
+      "items": [
+        {
+          "title": "\"בדיעבד, אתה מבין כמה הרגע הזה היה מטורף\": פרויקט ההונאה של חמאס נחשף",
+          "summary": "ה\"ווירוס\" שהדביק את כל המערכות הישראליות: 100 הסימים שנדלקו בעזה ביום כיפור 2022. המשך חפירת המנהרות גם אחרי שהוקם המכשול התת-קרקעי. האימונים הרועשים במכוון שפורשו כ\"דאווין\". הפייק-הסדרה. תוכנית ההטעיה שגיבש חמאס ב-2016 יוצאת לאור: כך ארגון טרור גרם לישראל להאמין שגם מה שהיא כן רואה - הוא לא הכנה למתקפה אמיתית. תחקיר \"7 ימים\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/01/BkxelD3icGx/BkxelD3icGx_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/yokra14911339",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-10-01T21:00:00.000Z",
+          "why": "תחקיר ביטחוני מעמיק ומהותי החושף את תוכנית ההטעיה רבת-השנים של חמאס ואת שורשי העיוורון המודיעיני."
+        },
+        {
+          "title": "ואז נתניהו צעק: \"תפסיקו כולם לכתוב! אף אחד לא כותב את מה שנאמר פה\"",
+          "summary": "כבר בתחילת המלחמה פתחה לשכת רה\"מ במערכה חשאית נוספת: איך לעשות הכול כדי שהסיפור על המחדל הכבד בתולדות ישראל לא יידבק בנתניהו. בין האמצעים: השגת שליטה על הקלטות הדיונים הסודיים, חשד לשינויים בפרוטוקולים, ואפילו גיוס מיוחד של מילואימניקים בעת חירום - כדי שיאספו את החומרים שעליהם התבסס תיק הגנה של נתניהו. לשכת רה\"מ: \"טענות שקריות\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/21/BJzUQ182zg/BJzUQ182zg_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/yokra14931849",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-10-22T21:00:00.000Z",
+          "why": "חשיפה עיתונאית בעלת חשיבות ציבורית עליונה הנוגעת לניהול הפרוטוקולים וההקלטות בלשכת ראש הממשלה בזמן מלחמה."
+        },
+        {
+          "title": "פי 5 מהממשלה: האמון בצה\"ל בהחלטות המבצעיות - ושחיקת תפיסת הממלכתיות",
+          "summary": "סקר הביטחון והדמוקרטיה לשנת 2026 של המכון הישראלי לדמוקרטיה משרטט את השינויים בעמדות הציבור היהודי: ירידה חדה בשיעור הרואים בצה\"ל, בשב\"כ ובמוסד גופים א-פוליטיים, שחיקה בתמיכה בערך \"טוהר הנשק\", עלייה בנכונות להגביל שירות נשים לטובת גיוס חרדים - ומה לגבי אלימות המתנחלים?",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/04/14/rJ2AZQ90kl/rJ2AZQ90kl_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/h12vk5slql",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-08T19:46:05.000Z",
+          "why": "ניתוח מבוסס נתונים של תהליכי עומק בחברה הישראלית, המצביע על שחיקת הממלכתיות ומעמד צה\"ל בציבור."
+        },
+        {
+          "title": "\"אבא שלי התחנן: אביעד, אל תיקח את התפקיד\"",
+          "summary": "כבר שנתיים שאביעד פרידמן מוביל את שיקום עוטף עזה, ובתחילת השנה הונחה על כתפיו גם המשקולת הכבדה של הצפון — משימה שהקרובים ביותר המליצו לו לברוח ממנה | בריאיון ראשון בתפקיד מתאר יו\"ר מנהלת \"תקומה–תנופה\" את ההתמודדות עם שורת האתגרים: משבר האמון העמוק של התושבים, הסחבת של משרדי הממשלה, הקיצוץ התקציבי המאיים והבחשנות הפוליטית | ערב הבחירות, הוא מבהיר לממשלה הבאה מה חייבים לעשות כדי שמפעל השיקום לא יקרוס, וקורא: \"יש לנו חובה מוסרית כלפי אזרחי מדינת ישראל, ובמיוחד אזרחי הצפון, להאמין שזה אפשרי לשנות\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/22/HklYKShDhGx/HklYKShDhGx_0_0_1920_1080_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/yokra14934856",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-10-22T21:00:00.000Z",
+          "why": "עדות ראשונה ומעמיקה של האחראי על שיקום העוטף והצפון, החושפת את כשלי המנגנון הממשלתי באחד האתגרים הלאומיים הגדולים."
+        },
+        {
+          "title": "עובדים, מגדלים ילדים - וצורכים סמים עד \"שהלב מתפוצץ\" | תופעת \"הנרקומנים המתפקדים\"",
+          "summary": "הם עובדים, מגדלים ילדים ומתקדמים בקריירה - ובסופי שבוע מסניפים במשך שעות \"רק כדי לא לחשוב\": שלוש שנים ל-7/10, החומרים הממכרים מזמן זלגו מהמסיבות אל הבתים, החתונות וחיי היומיום. \"פעם זה היה בשושו. היום - בכל מקום\", מתארים שני \"נרקומנים מתפקדים\", שמספרים על השימוש התכוף (\"עד שמרגישים שהלב מתפוצץ\") - ועל מה שבאמת מפחיד אותם: \"אנחנו מצליחים בחיים, אז ממשיכים\". אבל לאורך זמן, אומרים המומחים, ההשלכות יהיו הרסניות",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/24/H1fP1YMcGl/H1fP1YMcGl_1_331_720_406_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/h1rgghecze",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-10-02T18:30:26.000Z",
+          "why": "תופעה חברתית-בריאותית מטרידה המשקפת את מחיר הפוסט-טראומה הלאומית בעורף ואת חדירת השימוש בסמים לחיי השגרה."
+        },
+        {
+          "title": "מגורים מעלי צחנה, אלימות משתוללת וסירנות – כך הפכה העיירה סאוטה, לסיוט של אירופה",
+          "summary": "אלפי בני אדם שחדרו ממרוקו לסאוטה, המובלעת הספרדית הזעירה באפריקה, פזורים עדיין במחנות מוכי צחנה ואלימות בחוף, ביערות ובבית הקברות. האוויר מלא סירנות ומסוקים, ועל הקרקע הייאוש אוחז בכולם - מהגרים כמקומיים. בינתיים הציבור הספרדי זועם, הימין הקיצוני חוכך ידיים בהנאה ואירופה כולה מתבוננת מבחוץ בחרדה. ביקור בעיר הפסטורלית שהפכה בן–לילה לאפוקליפסה שמאיימת לפרק את היבשת",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/28/rJH9kGu9Gl/rJH9kGu9Gl_0_0_1920_1080_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/yokra14912069",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-10-01T21:00:00.000Z",
+          "why": "כתבת שטח בינלאומית מצוינת הממחישה את משבר ההגירה של אירופה דרך המובלעת בסאוטה והשפעתו על התחזקות הימין הקיצוני."
+        },
+        {
+          "title": "למה לשנות את מפת העולם?",
+          "summary": "לפני כשבועיים אימץ האו\"ם את הצעת האיחוד האפריקני לחדול מהשימוש במפת מרקטור מהמאה ה-16 ולעבור למפת Equal Earth, שמציגה את היבשות בפרופורציות האמיתיות שלהן. פרופ' גדעון ביגר מאוניברסיטת תל אביב מסביר למה אי אפשר לשטח את כדור הארץ בלי לעוות אותו, ואיך מפה שנועדה לניווט ימי הפכה לכלי פוליטי",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/01/HkgNkFs9Ml/HkgNkFs9Ml_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/theheadline/article/whbkd5bvx",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-10-04T02:00:00.000Z",
+          "why": "פריט מעשיר ואינטלקטואלי ברמה גבוהה, המנתח את ההחלטה הגיאופוליטית וההיסטורית לשנות את מפת העולם הרשמית של האו\"ם."
+        }
+      ]
+    },
+    {
+      "column": 2,
+      "name": "כלכלה / עסקים",
+      "items": [
+        {
+          "title": "סירב להשתתף בהשתוללות מחירי הדלק - זכה באהדת העם והרוויח מיליארדים לחברה",
+          "summary": "בזמן שחברות אנרגיה רבות ניצלו את העימות בין ארה\"ב לאיראן כדי להעלות את מחירי הדלק, פטריק פויאנה, מנכ\"ל \"טוטאל אנרג'י\" הצרפתית, דווקא הקפיא מחירים בתחנות החברה. למרות החשש מהפסדים של מאות מיליוני אירו, התברר כי הרווח הנקי בחצי השנה הראשונה של 2026 צמח ב-11.2 מיליארד דולר בעקבות הזינוק בביקושים. כעת מעתיקים את השיטה בעוד מדינות",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/03/S1Bxt3AqMl/S1Bxt3AqMl_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/bjky35a9gg",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-10-04T04:09:22.000Z",
+          "why": "ניתוח מרתק של החלטה ניהולית ואסטרטגיה עסקית הפוכה מהעדר, שהוכיחה את עצמה ברווחי עתק ובבניית ערך ארוך טווח."
+        },
+        {
+          "title": "פוטנציאל של מאות מיליארדים: ישראל תיכנס ל\"גביע הקדוש\" של שוק האנרגיה?",
+          "summary": "הביקוש המזנק לחשמל בעידן ה-AI מציב את ההיתוך הגרעיני במרכז המרוץ העולמי, ומשרד האנרגיה מציג תוכנית לאומית כדי לשלב את ההייטק הישראלי בתחום. ד\"ר שחר דולב ממובילי הרעיון: \"אנחנו עומדים על סיפה של הזדמנות אסטרטגית יוצאת דופן למצב את המדינה כמעצמה טכנולוגית במהפכה הבאה\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/21/rkOcm48nMg/rkOcm48nMg_44_0_1365_769_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/hyjqymi3me",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-10-22T03:00:00.000Z",
+          "why": "מבט מאקרו-כלכלי ואסטרטגי רחב על מהפכת האנרגיה הבאה וההזדמנות הכלכלית העצומה להייטק הישראלי."
+        },
+        {
+          "title": "עובדת 8 שעות ביום בגיל 77: משבר הפנסיה באחת הכלכלות החזקות בעולם",
+          "summary": "במשך שנים עודדה יפן נשים להקדיש את זמנן לטיפול בבית ובילדים ולהסתפק במשרות חלקיות בשכר נמוך. התוצאה: כמעט מחצית מהנשים בנות 65 ומעלה שאינן נשואות חיות בעוני, ורבות נאלצות להמשיך לעבוד בגיל מתקדם או לנסות להתקיים מחסכונות שהולכים ומצטמצמים",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/07/14/r1bsQM574Ml/r1bsQM574Ml_0_188_1000_563_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/skk00krsg7g",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-12-09T05:05:52.000Z",
+          "why": "כתבת עומק סוציו-אקונומית ומאקרו-כלכלית חשובה על משבר הפנסיה והדמוגרפיה בכלכלה מפותחת."
+        },
+        {
+          "title": "\"אפשר לריב ולצעוק בחופשיות\": המשפחות שמנהלות את העסק ביחד",
+          "summary": "יש משפחות שבהן כל החלטה מתקבלת פה אחד, אחרות נעזרות במנכ\"ל חיצוני, ובחלקן עדיין ברור מי ‏הסמכות העליונה. שבע משפחות שמנהלות ביחד עסק מצליח מספרות איך מחלקים כוח, כיצעד מעבירים עסק לדור הבא ‏–‏ ומה קורה ‏כשהילדים כבר מנהלים אבל המייסד עדיין יושב בראש השולחן?",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/01/B1lup2j9fg/B1lup2j9fg_2_0_1919_1080_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/yokra14913677",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-10-01T21:00:00.000Z",
+          "why": "כתבת ניהול וממשל תאגידי מעמיקה ומגוונת, החוקרת את האתגרים המורכבים ביותר בהעברת מקל וניהול עסקים משפחתיים."
+        },
+        {
+          "title": "קרנות איריות ומס ירושה: מה באמת חשוב למשקיע הישראלי לדעת?",
+          "summary": "משקיע ישראלי שרוצה לעקוב אחר S&P 500 יכול לבחור בין קרן סל אמריקאית לבין קרן אירית שעוקבת כמעט אחר אותו מדד. על המסך ההבדל עשוי להיראות קטן, אבל מאחורי מקום ההתאגדות של הקרן מסתתרים הבדלים במיסוי דיבידנדים, במבנה הקרן ובעיקר בחשיפה האפשרית למס העיזבון האמריקאי. אז מהי בעצם קרן אירית, למה היא הפכה לפופולרית בקרב משקיעים מחוץ לארה\"ב, ומה צריך לדעת לפני שמחליטים כיצד להיחשף לשוק האמריקאי?",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/06/Sy5i7WGoGx/Sy5i7WGoGx_0_0_2000_1126_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/interactive/wallstreet/article/nmt14zlcb",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-10-06T05:44:37.000Z",
+          "why": "מדריך פיננסי מעמיק, פרקטי ובעל ערך מוסף גבוה למשקיעים ישראלים בנושאי מיסוי בינלאומי ומבנה קרנות."
+        },
+        {
+          "title": "דירוג מערכות הפנסיה הטובות בעולם: הולנד ראשונה, ובאיזה מקום ישראל?",
+          "summary": "מערכת הפנסיה הישראלית דורגה במקום החמישי בעולם במדד הנחשב לשנת 2026 של מרש ומכון CFA, והיא אחת משש מדינות בלבד שקיבלו את הדירוג A ואף שיפרה את הציון שלה מהשנה שעברה. כיצד בוצעה הבדיקה, ולמה ההולנדים הם מקרה נדיר באירופה?",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/06/24/S1vYv1KzGe/S1vYv1KzGe_1_23_1000_563_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/r1gklsw3mx",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-10-22T08:00:13.000Z",
+          "why": "סקירה השוואתית בינלאומית מעמיקה ומלמדת על יציבות מערכות הפנסיה והמדיניות הכלכלית של ישראל לעומת העולם."
+        },
+        {
+          "title": "ספורה זרקה אותו והמנכ\"לית נטשה: כך קרס המותג המבטיח של סקרלט ג'והנסון",
+          "summary": "לאחר ארבע שנים בלבד, מותג טיפוח העור The Outset של הכוכבת ההוליוודית הרים ידיים אחרי שעשה כל טעות אפשרית. עם הון של 165 מיליון דולר בחשבון, ג'והנסון לא תיקלע למשבר כלכלי, אבל היא מספקת הוכחה לכך שלצרכנים של שנת 2026 פשוט נמאס ממותגי סלבס",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/11/03/S1vczXU111l/S1vczXU111l_687_123_2009_1131_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/s1yjzdksgg",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-10-04T07:09:44.000Z",
+          "why": "ניתוח עסקי מצוין של שינוי מגמה צרכני עולמי וקריסת מודל מותגי הסלבס בעולם הקמעונאות."
+        }
+      ]
+    },
+    {
+      "column": 3,
+      "name": "שיווק / פרסום",
+      "items": [
+        {
+          "title": "ADWEEK Tech Advantage: AI Agents Are Increasingly Getting Their Hands on Ad Dollars",
+          "summary": "As AI moves from making ads to making media decisions, the industry is grappling with how far to let agents go—and who gets to set the rules.",
+          "image": null,
+          "link": "https://www.adweek.com/programmatic/adweek-tech-advantage-ai-agents-are-increasingly-getting-their-hands-on-ad-dollars/",
+          "source": "Adweek",
+          "pubDate": "2026-10-06T07:57:23.000Z",
+          "why": "ניתוח מהותי של מהפכת ה-AI בעולם המדיה — המעבר מיצירת מודעות לקבלת החלטות תקציב עצמאיות על ידי סוכנים אוטונומיים."
+        },
+        {
+          "title": "Why Reach Beats Creative: Angela Voss and Dale Harrison on the Marketing Math That Matters",
+          "summary": "Reaching more potential buyers, strengthening brand memory, and creating the conditions for sustainable growth.",
+          "image": null,
+          "link": "https://www.adweek.com/brand-marketing/why-reach-beats-creative-angela-voss-and-dale-harrison-on-the-marketing-math-that-matters/",
+          "source": "Adweek",
+          "pubDate": "2026-10-22T15:06:21.000Z",
+          "why": "דיון עומק מרתק בעקרונות היסוד של השיווק: עימות בין אסכולת ה-Reach והמתמטיקה השיווקית לבין כוחו של הקריאייטיב."
+        },
+        {
+          "title": "עטרה בילר מנתחת: טאץ׳ – מנקה לפני המנקה",
+          "summary": "״חולי ניקיון״, טריטוריה של טאץ׳, היא תובנה חכמה ומדויקת. ניקיון לשם ניקיון הוא טיעון ג׳נרי צר ונקודתי. שנים רבות נחשפנו ל״מה הבעיה קחו סנו״ שעל פיו, הבעיה שלנו בחיים היא לכלוך והפתרון, לכן, הוא סנו. טאץ׳ חושב שהבעיה שלנו רחבה ועמוקה יותר. להיות חולה ניקיון זו לא בעיה נקודתית. זה לא כתם שמן שרוף על הכיריים. טאץ׳ רואה לנגד עיניו קהילה של אנשים שניקיון הוא הרבה יותר גדול מתקלה קטנה שצריך לנגב. מדובר במוטיבציה שהקשר שלה לניקיון הוא בן דודי בלבד. בהתמכרות לניקיון הלכלוך מסמל פחדים יותר גדולים, וחרדות",
+          "image": "https://shivuk.me/wp-content/uploads/2026/10/15559-768x435.webp",
+          "link": "https://shivuk.me/articles/atara/39728",
+          "source": "מנהלי שיווק מצייצים",
+          "pubDate": "2026-10-03T14:50:25.000Z",
+          "why": "ניתוח אסטרטגי ישראלי מעמיק ומדויק של עטרה בילר על פיצוח תובנת צרכן וערעור מעמדו של מותג מוביל בקטגוריה."
+        },
+        {
+          "title": "Flo and Motorway’s Playbook for Getting Cited by AI",
+          "summary": "At Semrush Spotlight, Flo described a dedicated AI discovery role and Motorway said its content gets cited within 24 hours on LLMs",
+          "image": null,
+          "link": "https://www.adweek.com/media/flo-and-motorways-playbook-for-getting-cited-by-ai/",
+          "source": "Adweek",
+          "pubDate": "2026-10-13T09:09:53.000Z",
+          "why": "מדריך פרקטי וראשוני לתחום הבוער ביותר באורגני — כיצד מותגים מבטיחים ציטוט ואזכור במודלי LLM ומנועי בינה מלאכותית."
+        },
+        {
+          "title": "Why Scarlett Johansson’s Low-Profile Beauty Brand Couldn’t Last",
+          "summary": "The celebrity skincare brand announced Wednesday that it is winding down operations. The clean beauty market is slightly less saturated with celebrity brands now that Scarlett Johansson’s skincare line, The [&hellip;]",
+          "image": null,
+          "link": "https://www.adweek.com/brand-marketing/why-scarlett-johanssons-low-profile-beauty-brand-couldnt-last/",
+          "source": "Adweek",
+          "pubDate": "2026-10-01T17:02:37.000Z",
+          "why": "ניתוח פוסט-מורטם מאלף על הסיבות לכישלון מותג הביוטי של סקרלט ג'והנסון ועל גבולות הכוח של שיווק מבוסס סלבריטאים."
+        },
+        {
+          "title": "שיווק .Vs פוליטיקה: למה חוקי המשחק של עולם הפרסום נעצרים בקלפי? // טל ספיבק",
+          "summary": "כשאנשי פרסום ושיווק מנסים לנתח קמפיין פוליטי, הנטייה הטבעית היא להשתמש במונחים המוכרים מעולם המותגים: להסתכל על המועמד כאל \"מוצר\", על הבוחר כאל \"לקוח\", ועל יום הבחירות כאל \"סגירת עסקה\". אלא ככל שמעמיקים בנושא, מבינים שלמרות הדמיון החיצוני – שיווק פוליטי ושיווק מסחרי פועלים לפי כללים שונים לחלוטין. דווקא דרך המקומות שבהם הכללים המסחריים נשברים, אפשר לקבל זווית ראייה מרתקת על האופן שבו מתנהל השיווק הפוליטי. הנה ההבדלים המבניים המרכזיים בין השניים. המלכודת של מנהל המותג: כשהמוצר הוא הבעלים של עצמו ",
+          "image": "https://shivuk.me/wp-content/uploads/2026/07/SPIVAK-768x451.webp",
+          "link": "https://shivuk.me/articles/39851",
+          "source": "מנהלי שיווק מצייצים",
+          "pubDate": "2026-10-16T15:39:34.000Z",
+          "why": "מסה אינטלקטואלית חדה המפרקת את ההבדלים המהותיים בין שיווק מותגים מסחרי לבין קמפיינים פוליטיים והתנהגות הבוחר."
+        },
+        {
+          "title": "Why Branded Entertainment Goes Unwatched and What To Do About It",
+          "summary": "Many branded entertainment projects go nowhere. Here's what to ask before attempting to create entertainment.",
+          "image": null,
+          "link": "https://www.adweek.com/creativity/why-brand-entertainment-goes-unwatched-and-what-to-do-about-it/",
+          "source": "Adweek",
+          "pubDate": "2026-10-15T12:42:37.000Z",
+          "why": "תחקיר ביקורתי וחשוב שמסביר מדוע רוב פרויקטי התוכן הממומן נכשלים, ומציע שאלות מנחות לבניית תוכן בידורי שעובד באמת."
+        },
+        {
+          "title": "7 Billion Impressions Without Paid Media: Fanta’s Halloween Strategy",
+          "summary": "Ibrahim Khan on turning the holiday into a global brand moment.",
+          "image": null,
+          "link": "https://www.adweek.com/brand-marketing/7-billion-impressions-without-paid-media-fantas-halloween-strategy/",
+          "source": "Adweek",
+          "pubDate": "2026-10-06T12:41:30.000Z",
+          "why": "קייס סטאדי מעורר השראה על בניית מומנטום תרבותי עולמי והשגת חשיפת ענק ללא השקעה במדיה ממומנת."
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "name": "טק / טכנולוגיה",
+      "items": [
+        {
+          "title": "Welcome to the Jungle: What We Found Inside 15,465 Public MCP Servers",
+          "summary": "In 2024, MCP (Model Context Protocol) set out to become the USB-C of AI: one standard for connecting models, agents, and IDEs to tools and data. The protocol delivered. Thousands of developers built servers, and enterprises plugged them into agent workflows. The ecosystem around it fell short. Earlier this year, our team at OX Security, traced critical vulnerabilities in Anthropic's MCP",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhd9ijWk9zlAlr4Ogzkb3OyeREM6GDYe0AZx5DQ-TmdUPN5ogFXFM0Z9Lh-qdG1CAIVdBX7cV7NSfgEk_yBtaTFCPdIjAo23ixCfHqa4j1m8FY2cRfmdcrd4GZNn-5QQScWonyO6GDRx6RA1ZRcuW9tAmCOFG9u7KQbWx3fftJ921w8rUqHx4ya_5CFuJM/s1600/ox.png.jpg",
+          "link": "https://thehackernews.com/2026/10/welcome-to-jungle-what-we-found-inside.html",
+          "source": "The Hacker News",
+          "pubDate": "2026-10-06T11:02:30.000Z",
+          "why": "חקירה אמפירית מעמיקה וייחודית של פרוטוקול MCP ההופך לסטנדרט בתחום סוכני ה-AI, החושפת אתגרי אבטחה ותשתית קריטיים באקוסיסטם הצומח."
+        },
+        {
+          "title": "Quantum error correction goes well beyond breakeven",
+          "summary": "Running complicated algorithms on quantum computing hardware is going to require the use of logical qubits, where collections of hardware qubits are linked together in ways that allow errors to be detected and corrected. In general, the more hardware qubits you dedicate to each logical qubit, the better the chances are of identifying errors. But, given that the hardware qubits are prone to errors, adding more of them also increases the probability that errors will occur. If the hardware error ra",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/helios-chip_top-1152x648.jpg",
+          "link": "https://arstechnica.com/science/2026/10/quantum-error-correction-goes-well-beyond-breakeven/",
+          "source": "Ars Technica",
+          "pubDate": "2026-10-20T18:08:57.000Z",
+          "why": "דיווח על אבן דרך משמעותית ועמוקה במחשוב קוונטי – תיקון שגיאות מעבר לנקודת האיזון, צעד הכרחי להפיכת המחשוב הקוונטי ליישומי."
+        },
+        {
+          "title": "Brian Chesky interview: AI agents need their own operating system",
+          "summary": "Brian Chesky on making Airbnb agent-friendly, the state of consumer AI, and why the world needs an AI-native operating system.",
+          "image": null,
+          "link": "https://techcrunch.com/2026/10/01/brian-chesky-interview-ai-agents-need-their-own-operating-system/",
+          "source": "TechCrunch",
+          "pubDate": "2026-10-01T15:12:00.000Z",
+          "why": "ראיון עומק בעל חשיבות אסטרטגית המנתח את הצורך במערכת הפעלה מותאמת לסוכני AI ואת שינוי הממשק של עולם מוצרי הצריכה."
+        },
+        {
+          "title": "אמריקה משקיעה, אסיה מייצרת: חלוקת העבודה החדשה של הבינה המלאכותית",
+          "summary": "תשתיות הבינה המלאכותית הפכו לאחד המנועים החזקים של הסחר העולמי. לפי ארגון הסחר העולמי , מוצרים שמאפשרים פעילות AI היו אחראים ל־47% מהגידול בערך סחר הסחורות בעולם במחצית הראשונה של 2026, והסחר בהם זינק ב־67% לעומת התקופה המקבילה. טכנולוגיה שרוב האנשים עדיין פוגשים דרך מסך מתורגמת בפועל לתנועה עצומה של שבבים, שרתים, ציוד תקשורת ומערכות קירור. וכשמביטים בשרשרת שמאחורי התנועה הזאת, מתגלה חלוקת עבודה חדשה: ההון, התכנון והמודלים מגיעים ברובם מ ארצות הברית , בעוד שחלק גדול מהייצור, הרכיבים וההרכבה מרוכ",
+          "image": "https://www.pc.co.il/wp-content/uploads/2025/11/בלה.jpg",
+          "link": "https://www.pc.co.il/featured/460199/",
+          "source": "אנשים ומחשבים",
+          "pubDate": "2026-10-22T11:06:08.000Z",
+          "why": "ניתוח מאקרו-טכנולוגי וכלכלי מעולה הממחיש כיצד מהפכת ה-AI מעצבת מחדש את הסחר העולמי ואת שרשראות האספקה בין אסיה לארה\"ב."
+        },
+        {
+          "title": "מדוע נכשלה הטמעת AI במקדונלד'ס ולמה האשמה אינה בסוכנים",
+          "summary": "ענקית המזון המהיר מקדונלד'ס (McDonald's) ניסתה להטמיע בינה מלאכותית בשירות עצמי דרך כלי הרכב (Drive-Thru), ולצורך כך שילבה סוכני AI שהיו אמורים לייעל את השירות ולהגדיל מאוד את הביקושים. הניסוי הזה נכשל, כפי שאנשי מקדונלד'ס בעצמם הודו בכנס שערכו בקיץ האחרון. פורטל החדשות CIO צלל לעומק הפרויקט ובעזרת מומחים ניסה להבין מה היו הסיבות לכישלון של הסוכנים החכמים. המסקנה הישירה במקרה הזה: הפעם הסוכנים – הטכנולוגיה – לא היו אשמים. האנליסטים שניתחו את הסיפור העניקו ציון לשבח למקדונלד'ס, שלימדה רבים אחרים ",
+          "image": "https://www.pc.co.il/wp-content/uploads/2026/10/נכשלו-כי-לא-הבינו-את-הלקוחות.-סוכני-ה-AI-בשירות-הלקוחות-במקדונלדס.jpg",
+          "link": "https://www.pc.co.il/news/%d7%91%d7%99%d7%a0%d7%94-%d7%9e%d7%9c%d7%90%d7%9b%d7%95%d7%aa%d7%99%d7%aa/458977/",
+          "source": "אנשים ומחשבים",
+          "pubDate": "2026-10-04T12:04:42.000Z",
+          "why": "מקרה בוחן מפוכח ומלמד על הפער בין פוטנציאל הבינה המלאכותית לבין קריסתה בהטמעה מבצעית בשטח בארגון ענק."
+        },
+        {
+          "title": "With most information hidden, the game Stratego had stumped AI—until now",
+          "summary": "Deep Blue took down Garry Kasparov at chess in 1997, AlphaGo beat Lee Sedol at Go in 2016, and poker bots have been beating professionals for years. But one classic game called Stratego held out. Even DeepMind, with its exceptional budget, couldn't build a machine that reliably beat the best human players. Now, a team of researchers from Carnegie Mellon, MIT, New York University, and Stanford University has done it. Their AI, called Ataraxos, beat Pim Niemeijer, arguably the best Stratego player",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/GettyImages-1864707238-1152x648.jpg",
+          "link": "https://arstechnica.com/science/2026/10/ai-finally-beat-the-best-stratego-player-in-history-and-did-it-on-a-budget/",
+          "source": "Ars Technica",
+          "pubDate": "2026-10-01T16:28:04.000Z",
+          "why": "פריצת דרך מחקרית בעולם האלגוריתמיקה המפצחת לראשונה משחק מורכב בעל מידע חלקי, המשך ישיר לאבני הדרך ההיסטוריות של שחמט וגו."
+        },
+        {
+          "title": "Left alone with nothing to do, AI agents started playing",
+          "summary": "MIT researchers marooned 13 AIs on a virtual island, and they responded by inventing games, mourning a lost ring and, eventually, getting better at their jobs.",
+          "image": null,
+          "link": "https://techcrunch.com/2026/10/22/left-alone-with-nothing-to-do-ai-agents-started-playing/",
+          "source": "TechCrunch",
+          "pubDate": "2026-10-23T00:45:37.000Z",
+          "why": "מחקר מרתק של MIT החושף תופעות מתפרצות (emergent behaviors) של שיתוף פעולה ומשחק בסביבת סוכנים אוטונומיים."
+        },
+        {
+          "title": "אנת'רופיק מודה: לא ממש מגייסים ג'וניורים",
+          "summary": "כבר הרבה זמן אנחנו שומעים אזהרות על כך שהראשונים להיפגע מהטמעת כלי AI בחברות יהיו העובדים הצעירים והלא מנוסים. אבל בזמן שרוב החברות לא ממש מודות בזה, חושף דוח חדש של אנת'רופיק מה באמת קורה לג'וניורים, כשהסוכנים החכמים נכנסים לתמונה, ואיך נראה כוח האדם כשה-AI עושה פי 6 יותר משמרות מבני אדם. הסוכנים עובדים פי 6 לעומת בני אדם דוח חדש שפרסמה החברה בשם \"איך השתנה כוח העבודה ב-Anthropic\" מציג את מה שרבים שיערו שיקרה עם ג'וניורים בתעשייה. על פי הדוח, שיעור הג'וניורים במחלקות הטכנולוגיות של אנת'רופיק יר",
+          "image": null,
+          "link": "https://www.geektime.co.il/anthropic-junior-hiring-ai-agents/",
+          "source": "גיקטיים",
+          "pubDate": "2026-10-19T07:54:51.000Z",
+          "why": "הצצה מבוססת נתונים מאחת ממובילות מהפכת ה-AI (אנת'רופיק) על השינוי המבני העמוק והמטלטל בכוח האדם ובגיוס מפתחים צעירים בתעשייה."
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "name": "ספורט",
+      "items": [
+        {
+          "title": "צרות של עשירים: הכוח שמאחורי מנצ'סטר סיטי ופ.ס.ז'",
+          "summary": "חשדות לשחיתות, חקירות פליליות, איומים לעצור השקעות של מיליארדים והתערבות של ראשי ממשלה: מפגש הכוכבים בין סיטי לפ.ס.ז' חורג מזמן מגבולות הכדורגל. איך הפכו המועדונים לכלים לצבירת כוח כלכלי ופוליטי באירופה, ומה הסיכוי לעונשים משמעותיים? וגם: מבול השערים בבונדסליגה",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/13/HkMkml3izg/HkMkml3izg_0_114_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/worldsoccer/article/b1lpee2ogl",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-10-13T22:30:00.000Z",
+          "why": "תחקיר עומק מהותי החושף את מאבקי הכוח הגיאופוליטיים, הכלכליים והמשפטיים שמעצבים מחדש את צמרת הכדורגל העולמי."
+        },
+        {
+          "title": "נשיא ברזיל הכריז מלחמה על ההימורים בספורט - האם זה יהרוג את הכדורגל?",
+          "summary": "ההימורים המקוונים פוגעים קשות בברזילאי הממוצע, ויותר ויותר אזרחים שוקעים בחובות. מנגד, הם מכניסים מיליארדים לקבוצות המקומיות, שתלויות בתעשייה ולא בטוח שישרדו בלעדיה. רגע לפני סיבוב הבחירות הראשון, לולה דה-סילבה הכריז מלחמה על הענף, ובניגוד לציפיות – דווקא זכה לתמיכה מפתיעה מהציבור, למרות התנגדותם של מועדוני הכדורגל",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/02/rklAKwP65Ge/rklAKwP65Ge_0_0_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/article/sjekqna5mx",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-10-03T13:45:05.000Z",
+          "why": "ניתוח מרתק של תופעת מאקרו עולמית – המאבק הממשלתי בהימורי הספורט והשפעתו הדרמטית על עתידו הכלכלי של הענף."
+        },
+        {
+          "title": "אגרוף הברזל של קסטרו: האיש שהפך את קובה למעצמה אולימפית",
+          "summary": "כילד הוא ציחצח את נעליהם של תיירים אמריקאים, וכמאמן חינך את גדולי המתאגרפים בקובה לוותר על מיליוני דולרים למען המולדת. אלסידס סגארה, שהלך לעולמו בגיל 90, שילב בין שיטות האימון הסובייטיות לקצב הקובני, הוביל את חניכיו ל-47 מדליות אולימפיות והפך את הזירה לחלון הראווה של המהפכה הקומוניסטית. אלא שלנאמנות הזאת היה גם מחיר כבד",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/HkO2F0Slmx/HkO2F0Slmx_0_274_2003_1128_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/article/rjjegarxxg",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-12-08T23:30:00.000Z",
+          "why": "כתבת היסטוריה ופרופיל ברמה הגבוהה ביותר על מאמן אגדי שהפך את האגרוף לחלון הראווה של קובה; מסמך על-זמני ומרתק."
+        },
+        {
+          "title": "איבד את רגלו בעזה - והפך לאחת התקוות למשחקים הפראלימפיים בלוס אנג'לס | ריאיון מיוחד",
+          "summary": "מהפציעה בעזה שביאה לקטיעת רגלו ועד האימונים בווינגייט, מהימים הקשים בתל השומר ועד החלום על לוס אנג'לס. דוד מסחייב (24) זוכר את הרגע בו הרים את הקשת וירה את החץ הראשון ואיך זה הרגיש לו כל כך טבעי. עכשיו הוא מדבר על המשמעות שנותן לו הספורט, על הומור שחור, שיחות רחוב על פרוטזות ועל המסע שלו ושל חבריו למשחקים הפראלימפיים 2028",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/20/SJbLfQSnzx/SJbLfQSnzx_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/article/b1dtbxrhmx",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-10-20T22:30:00.000Z",
+          "why": "ריאיון אישי מעמיק ומעורר השראה עם לוחם שנפצע ומכוון למשחקים הפראלימפיים, המשלב רלוונטיות ישראלית כואבת עם רוח הספורט."
+        },
+        {
+          "title": "הזוג הישראלי מאחורי הפסלים של ספורטאי העל האמריקאים",
+          "summary": "הם התאהבו במהלך לימודיהם באיטליה, הקימו משפחה בקיבוץ וטסו בעקבות האמנות לארה\"ב - היום הם חתומים על כ-300 פסלים ומונומנטים שהוצבו בחמש יבשות, והפכו לפַּסָּלֵי הבית של הלייקרס. סיפורם של עמרי וג'ולי עמרני, שהחזירו את מייקל ג'ורדן לאוויר ואת שאקיל אוניל לטבעת",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/30/SJ00wZxoqGl/SJ00wZxoqGl_1_356_747_421_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/worldbasketball/article/hjfmfxjqfl",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-10-01T09:40:01.000Z",
+          "why": "סיפור ייחודי ורענן המפגיש בין תרבות ואמנות לספורט העל האמריקאי דרך זווית ישראלית מקורית שלא נשחקה."
+        },
+        {
+          "title": "החלום האמריקאי ושברו: מלכודת הדבש של הליגיונרים הישראלים ב-MLS",
+          "summary": "הנהירה ההמונית של השחקנים הישראלים ל־MLS אמנם מנפחת את חשבונות הבנק שלהם, אך ברמה הלאומית האשליה מתנפצת על קרקע המציאות. ההתקפה של נבחרת ישראל מתבססת על שחקנים שצוברים מספרים בליגה בארה\"ב, אבל מתקשים מול הקצב הגבוה, הלחץ האגרסיבי והאינטנסיביות שדורש הכדורגל האירופי",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/03/S12ar1kszg/S12ar1kszg_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/israelisoccer/article/b1000pc09ml",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-10-03T22:30:00.000Z",
+          "why": "ניתוח מקצועי חד ומנומק של טרנד הנהירה ל-MLS והמחיר המקצועי שהכדורגל ונבחרת ישראל משלמים עליו."
+        },
+        {
+          "title": "ליגת האלופות: האחיות פרימו כובשות את צמרת הג'ודו העולמית",
+          "summary": "בבית משפחת פרימו יש שני חדרים לאחסון מדליות: אחד לבכורה גפן, והשני לכרם, הצעירה, שתוסיף לשם עכשיו גם את הכסף מאליפות העולם בג'ודו שזכתה בה השבוע. צמד האחיות לזירה מספרות על התחרויות יחד ברמות הכי גבוהות בענף, החלום המשותף על האולימפיאדה, האם הן מדברות על וואזארי ואיפון בארוחות שבת ואיך זה שהקנאה אצלן מחוץ לתחום",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/13/SyiSJoiiMx/SyiSJoiiMx_0_0_1920_1080_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/article/yokra14924155",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-10-15T21:00:00.000Z",
+          "why": "מגזין ספורט הישגי במיטבו – הצצה מעמיקה לדינמיקה המשפחתית והמקצועית של האחיות פרימו בפסגת הג'ודו העולמי."
+        },
+        {
+          "title": "\"זה הדבר הירוק הראשון שנבנה מחוץ לקיבוץ מאז 7 באוקטובר, והוא מסמל חזרה הביתה\"",
+          "summary": "הם נהגו להיפגש בשבילי העוטף, לעצור לקפה ולדבר על הכל - עד שהגיע 7 באוקטובר. 14 רוכבים וטריאתלטים מהאזור נרצחו, והקהילה התפרקה. עכשיו, בפארק האופניים המתקדם בבארי שהקים לזכרם הפילנתרופ סילבן אדמס, שורדי הקבוצה מנסים להחזיר לילדי המקום את השמחה והתקווה, ולעצמם את מסורת מפגשי השבת הפשוטים שכל כך חסרים",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/13/HJR7SAiize/HJR7SAiize_0_30_800_451_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/article/bjsun0jimx",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-10-13T22:30:00.000Z",
+          "why": "סיפור קהילתי מרגש על כוחו של הספורט ככלי לשיקום, זיכרון ותקומה בקיבוץ בארי בעקבות השבר של 7 באוקטובר."
+        }
+      ]
+    }
+  ]
 }
