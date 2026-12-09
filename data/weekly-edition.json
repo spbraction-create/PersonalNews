@@ -1,5 +1,378 @@
 {
-  "generatedAt": "2026-12-04T03:20:08.066Z",
+  "generatedAt": "2026-12-09T08:43:00.102Z",
   "gate": "מוסף שישי",
-  "columns": []
+  "columns": [
+    {
+      "column": 1,
+      "name": "חדשות / אקטואליה",
+      "items": [
+        {
+          "title": "מה באמת קורה באיראן והאם טראמפ יסכים לתקיפה | עם רון בן ישי",
+          "summary": "למנהיג העליון באיראן יש כוונות מסוכנות אבל בינתיים נעשים מעט מאוד צעדים קונקרטיים בשטח. נתניהו וכ\"ץ דוחפים לתקיפה בעיקר מסיבות פוליטיות, אלא שטראמפ החליט על סובלנות אסטרטגית ולהימנע לעת עתה ממבצע צבאי גדול משותף עם ישראל, ובצה\"ל ובמוסד אומרים שתקיפה רצויה אך ורק בשיתוף פעולה עם ארצות הברית. רון בן ישי מסביר מדוע איראן מסוכנת עכשיו ולמה טראמפ לא נענה להפצרות נתניהו",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/HyNb8YreXg/HyNb8YreXg_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/theheadline/article/hf1m7i4ai",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-09T03:00:00.000Z",
+          "why": "ניתוח ביטחוני ואסטרטגי מעמיק ורב-השפעה של רון בן ישי על סוגיית התקיפה באיראן והיחסים המורכבים עם ממשל טראמפ."
+        },
+        {
+          "title": "שוב בעזה עם הגדוד שפרץ ראשון: \"אהבת הארץ לא מספיק, צריך גם אחריות לגורלה\"",
+          "summary": "3 שנים לאחר תחילת התמרון בעזה, יואב קרן והצלם גדי קבלו חזרו אל לוחמי גדוד 9 של חטיבה 401, שמוצבים בין חאן יונס לרפיח, 8 ק\"מ מהגבול. \"בזכות נוכחות צה\"ל התושבים יכולים לשוב לבתיהם, לחגוג את החגים בבטחה\", אומר המג\"ד סא\"ל ר'. בגילוי לב מדברים ר' וחבריו על ההקרבה, הסיפוק – והסכנה",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/21/SJdOiw8Lnzx/SJdOiw8Lnzx_342_63_939_528_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/yokra14934099",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-10-21T23:52:49.000Z",
+          "why": "כתבת שטח עמוקה ומרגשת מחזית הלחימה בעזה, המספקת מבט אותנטי וחשוב על מציאות הלוחמים ומחיר המלחמה."
+        },
+        {
+          "title": "למה פרשת קטארגייט לא מתקדמת? | עם נטעאל בנדל",
+          "summary": "החקירה בפרשת קטארגייט הסתיימה והחומרים הועברו לפרקליטות, אבל החלטה על כתבי אישום עדיין לא התקבלה. במקביל מתפרסמים עוד ועוד חומרי חקירה והתכתבויות מהנייד של יונתן אוריך, שלכאורה סותרים את גרסתו, ובכל זאת הוא ממשיך לעבוד עם נתניהו. כתב המשפט של ynet נטעאל בנדל מסביר מה מעכב את ההחלטה, ובאילו עבירות החשודים עלולים להיות מואשמים",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/19/HkjGKim2fg/HkjGKim2fg_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/theheadline/article/phiwi6c2m",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-10-20T02:00:00.000Z",
+          "why": "תחקיר משפטי מעמיק של נטעאל בנדל על פרשת קטארגייט וההשלכות של חומרי החקירה בצמרת הפוליטית."
+        },
+        {
+          "title": "מבחן בג\"ץ של חוק הפטור מגיוס: התנאים שיקבעו את גורל הממשלה המסתמנת",
+          "summary": "שוב ושוב נכשלו הפוליטיקאים להעביר את המתווה בבג\"ץ. כעת, מומחים נקראו לבחון האם הפעם יש סיכוי לרבע את המעגל. ההיסטוריה מלמדת: זה לא יהיה פשוט. וגם: האפשרות שעומדת בפני שופטי בג\"ץ שנבחרו מאז פסק הדין ב-2017",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2012/07/22/4054430/4054430_0_0_1000_690_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/r16wjjigmg",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-08T21:23:14.000Z",
+          "why": "ניתוח משפטי מהותי של סוגיית חוק הפטור מגיוס ומבחן בג\"ץ, נושא ליבה מכריע לעתיד היציבות השלטונית."
+        },
+        {
+          "title": "יש מוצא מבחירות חוזרות? התרחישים להקמת ממשלה - והסיכויים",
+          "summary": "מבחן הסבירות: איזנקוט הצהיר כי לא יישב תחת נתניהו, \"אחרת, אני מתפטר שעה אחרי\". ליברמן סגר את הדלת לממשלת מיעוט. בנט פסל ישיבה עם רע\"מ. הסיכוי לממשלת ימין מלא-מלא של נתניהו נראה נמוך מאוד על פי הסקרים, וגם גוש השינוי לא קרוב ל-61. מה יכול להשתנות עד ההצבעה? כל התרחישים",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/21/SkPChq83Mg/SkPChq83Mg_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/elections2026/article/hkj8dy8nfe",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-10-21T21:01:06.000Z",
+          "why": "מיפוי תרחישים פוליטי יסודי ומקיף לקראת היום שאחרי הבחירות והסיכויים למניעת סבב בחירות חוזר."
+        },
+        {
+          "title": "משאל רחובות: מה קורה בעיר שכבר שנים משקפת את ההצבעה בבחירות הארציות",
+          "summary": "בפרלמנט הפנסיונרים מאמינים שהסקרים חרטא וביבי מלך שלוקח בענק. בשוק רוצים אחדות בלי ערבים וחרדים. ובסלון של נאוה מקווים לשינוי ודואגים. רגע לפני הבחירות, דרור פויר יצא לרחובות, העיר שמשקפת כבר שנים את תוצאות האמת בישראל, וגילה שלמרות הפילוג והשנאה יש דברים שכולם, כמעט, מסכימים עליהם: שהמצב על הפנים ושאין כמו בארץ",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/20/SJxMdkeHhGe/SJxMdkeHhGe_0_0_1920_1080_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/yokra14931838",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-10-22T21:00:00.000Z",
+          "why": "עבודת שטח עיתונאית איכותית של דרור פויר שמביאה את קולות העם והלכי הרוח האמיתיים מעיר המדגם רחובות."
+        },
+        {
+          "title": "צרפת על בריקדות: הקדימון שעלול לטלטל את אירופה",
+          "summary": "תלמידי אוניברסיטאות עילית, שבעים ומפונקים, שהצטרפו לאות סולידריות עם התיכוניסטים, תוך שהם מחפשים לחיות מחדש את ההתרגשות של שנות השישים. במקביל, פעילי השמאל הקיצוני של מפלגת \"צרפת הבלתי נכנעת\" דוחפים לכאוס, שבמהלכו יעברו למחנה שלהם אלפי מאוכזבים ממדיניותה הכלכלית של ממשלת מקרון",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/19/H1xy4EmnMe/H1xy4EmnMe_0_0_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/h1xuilmhzg",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-10-19T08:43:39.000Z",
+          "why": "כתבת חוץ בעלת משקל המנתחת תהליכי עומק חברתיים ומחאות שעשויות לטלטל את היציבות הפוליטית באירופה."
+        },
+        {
+          "title": "היישוב הפך למוקד המבול - והצמחייה התעוררה: \"אירופה הקלאסית קטנה עלינו\"",
+          "summary": "שלוליות שהפכו לאגמים, להקות אנפות וילדים שיוצאים להירטב \"כמו פעם\": היישוב ניצן שבמועצת חוף אשקלון ספג כ-300 מ\"מ גשם - הכי הרבה משקעים במערכת החורפית האחרונה - והתושבים נהנים מהלבלוב שבא עם הגשם: \"פשוט יושבים עם שוקו חם מבעד לזכוכית וצופים בגשם, כמו בספרים\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/yk14984044/yk14984044_0_0_1023_398_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/yokra14984119",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-08T22:00:00.000Z",
+          "why": "פריט צבע ואווירה מצוין ומאוזן המספק הפוגה עונתית ומרחיבת נשימה לצד סדר היום הפוליטי והביטחוני הכבד."
+        }
+      ]
+    },
+    {
+      "column": 2,
+      "name": "כלכלה / עסקים",
+      "items": [
+        {
+          "title": "\"היצרנים הפרטיים מוכרים חשמל במחירים מטורפים. הם מרוויחים מיליארדים והציבור משלם\"",
+          "summary": "מאיר שפיגלר, מנכ\"ל חברת החשמל, יוצא למתקפה חזיתית נגד הרפורמה להפרטת הענף: \"לקחו מונופול זול, ובמקומו קיבלנו קבוצה מצומצמת של שבע חברות פרטיות שגובות ביוקר\" • הוא תוקף את משרד האוצר ואת אנשי העסקים הפרטיים שנכנסו לשוק וגורפים רווחי עתק, מזהיר מפני ייצוא גז שעלול להותיר את ישראל בלי עתודות מספקות, ומותח ביקורת על המדינה שמייקרת את הרכב החשמלי",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/22/rkOFFS2P3Gx/rkOFFS2P3Gx_0_0_1920_1080_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/yokra14933849",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-10-22T21:00:00.000Z",
+          "why": "ראיון עומק מהותי ומשמעותי עם מנכ\"ל חברת החשמל, שחושף כשלים מבניים ברפורמת משק החשמל ואת השפעתם הישירה על יוקר המחיה."
+        },
+        {
+          "title": "מניות הבינה המלאכותית התרסקו: אבל למה בוול סטריט לא מתרגשים?",
+          "summary": "שבוע המסחר האחרון בוול סטריט התאפיין בלחץ מכירות משמעותי במניות הטכנולוגיה, על רקע התגברות החששות בנוגע למימון השקעות הענק בתשתיות בינה מלאכותית. קרן הסל XLK, העוקבת אחר מגזר הטכנולוגיה, ירדה ביום שישי ב-3.02%, בעוד מדדי S&P 500 ונאסד\"ק סיימו את השבוע בטריטוריה שלילית. במוקד הירידות עמדו חברות המספקות תשתיות מחשוב וענן ליישומי AI, הנדרשות להשקעות הון משמעותיות לצורך הרחבת פעילותן",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/21/r1X4gVUhzg/r1X4gVUhzg_0_0_1536_865_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/interactive/wallstreet/article/skevynihgg",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-10-21T12:32:39.000Z",
+          "why": "ניתוח פיננסי מעמיק על הטרנד הכלכלי החם ביותר בעולם – השקעות העתק בתשתיות AI וההשלכות על וול סטריט."
+        },
+        {
+          "title": "הממשל בארה\"ב בדרך להשבתה? השבוע הקריטי של הכלכלה האמריקנית",
+          "summary": "הפד צפוי להעלות הערב את הריבית ל-4.25% למרות לחץ חסר תקדים של טראמפ, שדורש דווקא \"הורדה ענקית\". ההחלטה היא רק אות הפתיחה: מחר יתפרסם מדד המחירים לצרכן, ובשישי יפגוש מימון הממשל, עם חשש להשבתה נוספת שתעמיק את הערפל בכלכלת ארה\"ב",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/04/r1YM1gu6Mx/r1YM1gu6Mx_0_0_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/h1x5dtugme",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-12-09T08:00:03.000Z",
+          "why": "סוגיית מאקרו קריטית לכלכלה העולמית, המשלבת את החלטות הריבית של הפד, נתוני האינפלציה והחשש מהשבתת הממשל האמריקאי."
+        },
+        {
+          "title": "מה קרה למחירים בקרפור אחרי הוויתור על \"הסל של המדינה\"?",
+          "summary": "קרפור ויתרה על \"הסל של המדינה\" אחרי חצי שנה והחזירה את המחירים לקדמותם - עם התייקרויות שנעות בין עשרות ליותר ממאה אחוזים. אילו מוצרים התייקרו בשיעורים הגבוהים ביותר ואילו דווקא הוזלו ומה אפשר ללמוד מכך על המיזם של משרד הכלכלה שלא באמת תרם למאבק ביוקר המחיה",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/19/yk14931277/yk14931277_0_0_1408_934_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/yokra14931113",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-10-19T21:00:00.000Z",
+          "why": "בדיקה צרכנית-כלכלית מנומקת החושפת את הכישלון של יוזמות משרד הכלכלה מול התייקרויות המזון ברשתות השיווק."
+        },
+        {
+          "title": "אחרי תחרות של יומיים: כך הביסה קוקה-קולה את פפסי בקרב הענקיות",
+          "summary": "קוקה-קולה זכתה במכרז אספקת המשקאות ל-KFC בארה\"ב, ותמלא את מתקני השתייה ביותר מ-3,000 סניפי הרשת שפפסי הייתה הספקית שלהן עשרות שנים. ההכרעה התקבלה בתום תחרות טעימות של יומיים בטקסס. וגם: ההבטחות שהציגה קוקה-קולה לבכירי הרשת, והמשקאות החדשניים שהגישה להם",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/09/04/HyyECHP5gg/HyyECHP5gg_0_496_2488_1401_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/rjr005hx3ze",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-10-19T15:42:42.000Z",
+          "why": "סיפור עסקי ואסטרטגי קלאסי ומרתק על מאחורי הקלעים של קרב הענקיות בין קוקה-קולה לפפסי על חוזה עתק."
+        },
+        {
+          "title": "מפריז ועד טיראנה: צעירי אירופה לא רואים עתיד כלכלי ומבעירים את הרחובות",
+          "summary": "המהומות הקשות בפריז גלשו לערים נוספות באירופה, ולמרות שאין קשר ישיר בין המפגינים קו ברור מחבר בין כולם: יוקר המחיה, עתיד תעסוקתי לא ברור, קיטוב פוליטי וקיצוצים כואבים בשירותים הניתנים לאזרחים. האם זה רק הפרומו או שהממשלות יצליחו להרגיע את הרחובות?",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/09/Bkh4QpUjMl/Bkh4QpUjMl_0_0_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/hy9ag872fx",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-10-20T12:35:20.000Z",
+          "why": "כתבת מאקרו רחבה הקושרת בין יוקר המחיה ואי-ודאות תעסוקתית לבין התפרצות חברתית בקרב צעירי אירופה."
+        },
+        {
+          "title": "סערת ביטול שטר 200 השקלים: \"החלטה שעלולה להכביד על הציבור\"",
+          "summary": "אחרי הצעת מנהל רשות המיסים לבטל את השטר כדי למנוע \"הון שחור\" - ובעקבות כך להכניס עשרות מיליארדים לקופת המדינה שעשויים למנוע העלאות מיסים מתוכננות, בדקנו מה המומחים חושבים. הדעות חלוקות",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2021/03/16/Bk53mXCXd/Bk53mXCXd_87_136_804_453_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/rj3h954hmx",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-10-20T07:45:33.000Z",
+          "why": "דיון מקצועי ומאוזן בנושא פיסקלי בעל השפעה ישירה על המשק: המאבק בהון השחור לעומת הכבדת הנטל על הציבור."
+        },
+        {
+          "title": "המיליארדר מציע לגרושתו 723 מיליון דולר - אבל היא רוצה הרבה יותר",
+          "summary": "ג'ון אוברדק ודייוויד סיגל הקימו יחד את Two Sigma, אבל כבר שנים נאבקים על השליטה בקרן הגידור הכמותית. עכשיו אשתו של אוברדק דורשת כ-2.2 מיליארד דולר בגירושים – וסכום כזה עלול לשנות את מאזן הכוחות בין שני המייסדים",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/19/Hk3ZwL72Gg/Hk3ZwL72Gg_0_0_1672_941_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/sy0wjbx3fg",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-10-19T09:48:52.000Z",
+          "why": "הצצה עסקית מרתקת לעולם קרנות הגידור, הממחישה כיצד סכסוך אישי וגירושי עתק עשויים לשנות מאזן שליטה בחברה פיננסית מובילה."
+        }
+      ]
+    },
+    {
+      "column": 3,
+      "name": "שיווק / פרסום",
+      "items": [
+        {
+          "title": "Advertisers Pull Meta Ads That Had Unwanted AI Glow-ups",
+          "summary": "Under Meta’s new terms coming into play Oct 30, advertisers are “solely responsible” for whatever its AI creates",
+          "image": null,
+          "link": "https://www.adweek.com/media/advertisers-pull-meta-ads-that-had-unwanted-ai-glow-ups/",
+          "source": "Adweek",
+          "pubDate": "2026-10-22T12:09:52.000Z",
+          "why": "סוגיה בוערת ומהותית לפרסום דיגיטלי: ההשלכות המשפטיות והשיווקיות של כלי ה-AI של מטא והתנגשותם עם המפרסמים."
+        },
+        {
+          "title": "לא רק סודה: המהפכה השקטה של סודהסטרים // תמר ציונוב",
+          "summary": "משיתופי פעולה עם Lavazza ורשות הטבע והגנים, דרך קמפיינים בכיכובו של תמיר בר ועד כניסה למשרדים והרחבת עולם המשקאות: סודהסטרים מסמנת מנועי צמיחה חדשים. הילה ברון, סמנכ\"לית השיווק של סודהסטרים ישראל, מספרת על האסטרטגיה שמאחורי המהלכים, על האתגר לשנות הרגלי צריכה ועל הדרך להפוך מותג ותיק לחלק מעוד ועוד רגעים בחיי הצרכן. מותג שמזוהה במשך שנים עם מוצר אחד ניצב בפני אתגר שיווקי לא פשוט: איך ממשיכים לצמוח בלי לאבד את הזהות שבנתה אותו? בסודהסטרים החליטו שהתשובה היא לא רק להגיע לעוד בתי אב עם מכשירי ההגזה",
+          "image": "https://shivuk.me/wp-content/uploads/2026/10/1770-768x512.webp",
+          "link": "https://shivuk.me/meet/oneonone/39948",
+          "source": "מנהלי שיווק מצייצים",
+          "pubDate": "2026-10-22T10:39:15.000Z",
+          "why": "ראיון אסטרטגי מעמיק עם סמנכ\"לית שיווק על מהלכי מיתוג, שיתופי פעולה והצמחת מותג ותיק מעבר למוצר הליבה."
+        },
+        {
+          "title": "עטרה בילר מנתחת: פרטנר סיבים (לא חוטים ולא חות׳ים)",
+          "summary": "קודם כל לקח לי כמה פעמים להפיל את האסימון מרוב שזה נמוך: חות׳ים, שלא הבנתי מה קשור אבל אני רגילה שרב הלא קשור על הקשור, זה בעצם חוטים. כוונת המשורר: הטכנולוגיה של פרטנר היא לא על ׳חוטים׳ אלא על סיבים. וזו כמובן טכנולוגיה טובה יותר לגלוש בה, מהירה ורציפה. לעומתה, טכנולוגיית ה״חוטים״ (שזה כאילו כל השאר) היא טכנולוגיה ישנה, לא יעילה, נתקעת ״כמו מאובן״ ואיטית. במיוזיקל קצר אך מושקע, שר ורוקד סטטיק עם ׳חותים׳ כשנושא השיר הוא כמה טכנולוגיית הסיב הישיר של פרטנר טובה יותר מטכנולוגיות ישנות (של מתחרים) ש",
+          "image": "https://shivuk.me/wp-content/uploads/2026/10/HUTIM-768x459.webp",
+          "link": "https://shivuk.me/articles/atara/39857",
+          "source": "מנהלי שיווק מצייצים",
+          "pubDate": "2026-10-17T10:03:58.000Z",
+          "why": "ניתוח פרסומות מקצועי, חד ומעמיק של עטרה בילר, שמפרק את המסר והקריאייטיב של קמפיין פרטנר."
+        },
+        {
+          "title": "Amid Turnaround, Victoria’s Secret Turns Its Fashion Show Into a Fan Movement",
+          "summary": "Victoria’s Secret is reshaping its 2026 fashion show into a more communal and accessible event.",
+          "image": null,
+          "link": "https://www.adweek.com/creativity/amid-turnaround-victorias-secret-turns-its-fashion-show-into-a-fan-movement/",
+          "source": "Adweek",
+          "pubDate": "2026-10-18T11:00:00.000Z",
+          "why": "מקרה בוחן גלובלי מרתק על מהלך Turnaround מיתוגי והפיכת אירוע שיווקי מסורתי לפלטפורמה קהילתית ממוקדת קהל."
+        },
+        {
+          "title": "לא רק ורוד: כשהמותגים הופכים את השיווק לכוח חברתי // תמר ציונוב",
+          "summary": "אוקטובר הוא חודש המודעות הבינלאומי לסרטן השד, אבל בישראל היו מותגים שלא חיכו לתחילת החודש. כבר בספטמבר החלו להופיע על המדפים מוצרים ורודים, ובמהלך אוקטובר הצטרפו אליהם קמפיינים, שיתופי פעולה, יוזמות חברתיות ואפילו פעילויות במגרשי הספורט. לכאורה, עוד חודש שבו מותגים מתגייסים למטרה חשובה. אבל מבט מעמיק על כמה מהמהלכים שנבחרו לסקירה הזו חושף סיפור שיווקי מעניין הרבה יותר: המותגים הבולטים אינם מסתפקים בהצטרפות לשיח החברתי. הם מחפשים דרך להפוך את הנכסים שכבר נמצאים בידיהם לכלים שמקדמים אותו. המוצר, ה",
+          "image": "https://shivuk.me/wp-content/uploads/2026/10/41141-768x507.webp",
+          "link": "https://shivuk.me/articles/39863",
+          "source": "מנהלי שיווק מצייצים",
+          "pubDate": "2026-10-19T06:31:31.000Z",
+          "why": "ניתוח רוחבי של מגמת ה-Cause Marketing סביב חודש המודעות, תוך בחינת הגבול בין מעורבות חברתית אותנטית לציניות שיווקית."
+        },
+        {
+          "title": "BUYME מתרחבת הרבה מעבר למתנות",
+          "summary": "מאות מנהלי משאבי אנוש ורווחה, עשרות מתחמי חוויה, מותגים מובילים ואווירה של פארק שעשועים למבוגרים. BUYME WONDERLAND היה הרבה יותר מאירוע לקוחות עסקיים. הוא היה הזדמנות לראות איך מותג שכולנו מכירים מעולם המתנות מבקש להרחיב את מקומו בחיי הצרכנים. מאחורי המהלך עומדת דנה ביטון לב עמי, שנכנסה לתפקיד מנכ\"לית BUYME רק לפני כחצי שנה, בסמוך לכניסתה של הפניקס כבעלת השליטה בחברה. אבל כששומעים אותה מדברת על המותג, על השותפים ועל החזון, התחושה היא שהיא שם מאז ומתמיד. מה עומד מאחורי ההחלטה להפוך אירוע לקוחות ל",
+          "image": "https://shivuk.me/wp-content/uploads/2026/10/33456-768x512.webp",
+          "link": "https://shivuk.me/meet/oneonone/39931",
+          "source": "מנהלי שיווק מצייצים",
+          "pubDate": "2026-10-21T13:39:53.000Z",
+          "why": "סקירה של אסטרטגיית מתיחת מותג (Brand Extension) ושיווק חווייתי בזירת ה-B2B מחברה מבוססת."
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "name": "טק / טכנולוגיה",
+      "items": [
+        {
+          "title": "CoreWeave’s debt is becoming the whole AI industry’s problem",
+          "summary": "CoreWeave had a bad week last week. Its bonds slipped into distressed territory by a common definition - when investors demand 1,000 basis points more in yield than they'd get from government bonds. Last Tuesady Chamath \"SPAC King\" Palihapitiya noticed the distressed debt , and also asked whether the AI buildout was a private credit bubble . Its shares are down more than 20 percent since Tuesday's close, which is kind of a lot! There even seemed to be some collateral damage in the market on othe",
+          "image": null,
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1014045/coreweave-stock-debt-sector-ai",
+          "source": "The Verge",
+          "pubDate": "2026-10-19T21:28:20.000Z",
+          "why": "חשיפה עמוקה של סדק פיננסי מהותי בתשתיות הענן של מהפכת ה-AI, עם השלכות מאקרו משמעותיות על כלל התעשייה."
+        },
+        {
+          "title": "PHP: The three letters that shut down sites all over the internet today",
+          "summary": "Two bugs found with AI are behind major issues today for 4chan, DeviantArt, Wikipedia , and the blog where the bar around the corner posts pictures of people's dogs. The \"critical vulnerabilities\" were discovered in the PHP programming language, which underpins much of the internet, including any site built on WordPress. But it's far bigger than that. Some Dutch and Finnish government agencies took their sites down as a precaution. The NSA Cybersecurity account on X recommended that organization",
+          "image": null,
+          "link": "https://www.theverge.com/tech/1015906/php2shell-vulnerability-october-2026",
+          "source": "The Verge",
+          "pubDate": "2026-10-21T20:36:56.000Z",
+          "why": "אירוע אבטחה גלובלי דרמטי הממחיש את חרב הפיפיות של שימוש ב-AI לגילוי פרצות אבטחה קריטיות בתשתיות הבסיסיות של הרשת."
+        },
+        {
+          "title": "Anthropic’s cloud partnerships are getting messy",
+          "summary": "Anthropic is reportedly struggling to secure enough compute from cloud providers that increasingly view it as a competitor, even as its infrastructure spending balloons ahead of a planned November IPO.",
+          "image": null,
+          "link": "https://techcrunch.com/2026/10/20/anthropics-cloud-partnerships-are-getting-messy/",
+          "source": "TechCrunch",
+          "pubDate": "2026-10-20T21:25:22.000Z",
+          "why": "מנתח את צוואר הבקבוק התשתיתי החמור של ענקיות ה-AI והניגוד המובנה ביחסיהן מול ספקיות הענן המתחרות בהן לקראת הנפקה."
+        },
+        {
+          "title": "אפקט קלוד קוד: הסטודנטים נוטשים את מדמ\"ח כדי שלא יוכלו להחליף אותם",
+          "summary": "תמונה: Unsplash שנת הלימודים האקדמית תשפ\"ז נפתחת עם יותר מ-350 אלף סטודנטים במוסדות ההשכלה הגבוהה שונים. אבל הנתונים החדשים שמפרסמת המועצה להשכלה גבוהה מספקים לנו הצצה מעניינת לשינויים בהעדפות של דור העתיד בהייטק הישראלי. למרות שחלה עלייה קלה (כ-2%) במספר הסטודנטים בהשוואה לשנה שעברה, נראה שהתואר, שהיה עד לא מזמן אחד הנחשקים, וכזה שסידר מקפצה לא רעה לעבודה בהייטק, מאבד אולי קצת מהזוהר שלו. ירידה במדמ\"ח ומתמטיקה, עלייה בהנדסת חשמל לפי דוח המל\"ג, בתשפ\"ו נרשמה ירידה חדה של 7.5 אחוזים במספר הסטודנטי",
+          "image": null,
+          "link": "https://www.geektime.co.il/cs-drop-electrical-engineering-jump/",
+          "source": "גיקטיים",
+          "pubDate": "2026-10-18T06:24:43.000Z",
+          "why": "מציג שינוי מגמה עמוק ומהותי באקדמיה ובהייטק המקומי עקב חדירת כלי פיתוח מבוססי AI, והשפעתו על דור העתיד."
+        },
+        {
+          "title": "Disney found a way to buy Character.AI without buying its lawsuits",
+          "summary": "This week, Character.AI declared bankruptcy. While some saw the fall of a chatbot platform as a harbinger for the industry , court filings indicate that the decision was actually a key part of a deal that has let Disney hire most of Character.AI’s staff—including its now former CEO Karandeep Anand —potentially acquire most of Character.AI’s technology , and avoid the beleaguered startup’s many legal liabilities and obligations. In the past few years, Character.AI has faced multiple private lawsu",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/06/getty-disney-1152x648.jpg",
+          "link": "https://arstechnica.com/tech-policy/2026/10/disney-found-a-way-to-buy-character-ai-without-buying-its-lawsuits/",
+          "source": "Ars Technica",
+          "pubDate": "2026-10-19T14:45:43.000Z",
+          "why": "ניתוח מרתק של תקדים משפטי ועסקי בעולם ה-AI: כיצד דיסני עקפה חשיפה לתביעות ענק בעזרת הליך פשיטת רגל של Character.AI."
+        },
+        {
+          "title": "Microsoft’s Mustafa Suleyman says its AI outperforms doctors on hard cases as he chases ‘medical superintelligence’",
+          "summary": "Microsoft’s new AI diagnostic system beat generalist doctors on hard cases, according to a study in Science. But most of the improvement seems to come from the AI models underneath, not from Microsoft’s system itself.",
+          "image": null,
+          "link": "https://techcrunch.com/2026/10/22/microsofts-mustafa-suleyman-says-its-ai-outperforms-doctors-on-hard-cases-as-he-chases-medical-superintelligence/",
+          "source": "TechCrunch",
+          "pubDate": "2026-10-22T18:43:53.000Z",
+          "why": "בחינה מעמיקה וביקורתית של פריצת דרך נטענת ב-AI רפואי, המפרידה בין הבטחות שיווקיות לביצועים מדעיים בפועל."
+        },
+        {
+          "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+          "summary": "Anyone looking to buy a new car could pay higher prices because of the global semiconductor shortage driven by AI data centers. It's the latest knock-on effect of Big Tech’s fierce competition for the world’s limited chip production capacity. The average cost of a new car will be $300 higher in 2027 because automakers are struggling to compete with tech companies in securing chip supplies, according to the automotive intelligence firm Mobility Global in Wall Street Journal reporting. Although au",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
+          "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+          "source": "Ars Technica",
+          "pubDate": "2026-12-08T17:53:05.000Z",
+          "why": "מדגים בצורה מצוינת כיצד מרוץ החימוש של חוות השרתים ל-AI יוצר מחסור בשבבים ומשפיע ישירות על מחירי מוצרים בכלכלה הריאלית."
+        },
+        {
+          "title": "איראן, רוסיה והאחים המוסלמים: מבצעי ההשפעה הזרה סביב הבחירות בישראל נחשפים",
+          "summary": "דוח מקיף ממפה את מאמצי ההשפעה של איראן, רשת \"איסנאד\" המזוהה עם האחים המוסלמים ומבצע \"Doppelgänger\" הרוסי לקראת הבחירות בישראל. המטרות המרכזיות: שחיקת אמון הציבור במוסדות, ליבוי מחלוקות ויצירת ייאוש - ולאו דווקא הכרעה לטובת מפלגה מסוימת. בפייק ריפורטר מציינים כי הצליחו בשבוע שעבר להסיר פרופיל זר שצבר יותר מ-20 אלף עוקבים ומיליוני חשיפות לפוסטים מסיתים",
+          "image": "https://img.mako.co.il/2026/10/22/AutoCms_B886BDCD3_autoOrient_a.jpg",
+          "link": "https://www.mako.co.il/nexter-news/Article-8ffb5b357d361a1026.htm",
+          "source": "mako / N12 — דיגיטל (Nexter)",
+          "pubDate": "2026-10-22T14:14:00.000Z",
+          "why": "דוח מקיף החושף את הממד הטכנולוגי והסייבר של מבצעי השפעה ותודעה זרים המאיימים על אמון הציבור."
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "name": "ספורט",
+      "items": [
+        {
+          "title": "מראה שחורה",
+          "summary": "פרשת \"תמונת מראה\" בעירוני טבריה מציפה את התחלואים והכשלים הניהוליים של הכדורגל הישראלי: מחשדות לחוזים כפולים בהיקפי ענק, עבירות מס ופיצולי שכר מהליגות הנמוכות ועד לליגת העל, דרך מעורבותו הקיצונית של המאמן אלירן חודדה, ועד לאוזלת ידה של הרשות לבקרה שממחישה שוב כי ללא הלשנות, סכסוכים פנימיים ותלונות חיצוניות, המערכת פשוט עיוורת למתרחש בחדרי חדרים",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/19/S1GvtlNhGg/S1GvtlNhGg_448_176_2207_1243_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/israelisoccer/article/b10011klehfl",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-10-19T22:30:00.000Z",
+          "why": "תחקיר מערכתי ומשמעותי החושף כשלים עמוקים, חשדות לפלילים ואוזלת יד בניהול הכדורגל הישראלי."
+        },
+        {
+          "title": "גילויים חדשים: האסטרטגיה החדשה של יעקב שחר למכירת מכבי חיפה",
+          "summary": "למרות תג מחיר נמוך בסטנדרטים בינלאומיים, בנק ההשקעות האמריקאי \"ריין גרופ\", אחד הגופים המשפיעים ביותר בעולם הספורט והטכנולוגיה, קיבל בלעדיות למכירת המועדון בגלל הרגש החם לישראל. המטרה: לבצע בדיקת נאותות קפדנית, לקצר ולייעל את התהליך ולאתר רוכש יהודי בעל אמצעים ושיעור קומה",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/15/S16OUdRjGl/S16OUdRjGl_0_78_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/article/hjn9i5rjfg",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-10-15T22:30:00.000Z",
+          "why": "חשיפה בעלת חשיבות אסטרטגית עליונה לעתיד אחד ממועדוני הספורט הגדולים בישראל בליווי פרטים כלכליים בינלאומיים."
+        },
+        {
+          "title": "\"הניהול של מכבי ת\"א מיושן, אציג מסמכים שירעידו את המדינה\"",
+          "summary": "מאשים את הרקנאטים בהסתרת העסקה עם ג'ייסון לוין ש\"בא לעשות סיבוב על המועדון אחרי שנכשל\", משוכנע ששמעון מזרחי הוא ה\"שכפ\"ץ האנושי\" שלהם, תוקף את \"הניהול המיושן והמחדלים בבניית הסגל\" וטוען שיציג מסמכים ש\"ירעידו את המדינה\". אחרי שנדחק החוצה ורגע לפני הבוררות על הבעלות במכבי ת\"א, אריק שטילמן מחזיק אצבעות לריצ'רד דיץ, ומזהיר: \"אם הוא לא יקבל את השליטה אנחנו עלולים להתעורר לקבוצה בפשיטת רגל\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/14/B1eZhZIasze/B1eZhZIasze_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/israelibasketball/article/skae4vaogl",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-10-14T22:30:00.000Z",
+          "why": "גילויים בלעדיים ודרמטיים על מאבק השליטה והמחדלים הניהוליים במועדון הכדורסל הבכיר במדינה לקראת בוררות."
+        },
+        {
+          "title": "בלעדי | לורנזו בראון: \"כבר שקלתי לפרוש. בירושלים חזרתי ליהנות מכדורסל\"",
+          "summary": "הכעס על פנאתינייקוס (\"עתמאן? אי אפשר לדבר איתו\"), רגע השפל במילאנו (\"נפצעתי ואמרו לי: 'אם לא תשחק, אפשר להיפטר ממך'\"), הבחירה לגור בת\"א (\"אשתי מכירה פה את כולם, אין לי בעיה לנהוג הרבה\") וההערכה לסשה אוברדוביץ' (\"יצר אצלנו מנטליות מנצחת\"). כוכב הפועל ירושלים לורנזו בראון פותח הכל וסוגר כמה חשבונות: \"היו אנשים שרצו שאאבד את זה, אבל הקארמה תמיד חוזרת לנשוך אותך מאחור\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/rktHCaHgXl/rktHCaHgXl_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/article/b1dtctrlql",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-12-09T08:00:26.000Z",
+          "why": "ריאיון עומק בלעדי ואיכותי עם כוכב יורוליג שמספק הצצה נדירה וכנה אל מאחורי הקלעים של הכדורסל הבכיר."
+        },
+        {
+          "title": "אחרי יותר משנתיים: בקריית שמונה מתכוננים לחזרה המרגשת הביתה",
+          "summary": "זוהי עונת המשחקים השלישית שבה קריית-שמונה לא משחקת בבית. כעת, בין נזקי המלחמה לקהילה מפוזרת, יצאו ראש העירייה, הפרויקטור ונציגי האוהדים לסיור בין העבודות",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/21/SJLjA5InGl/SJLjA5InGl_0_191_1600_901_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/israelisoccer/article/rjdb0ql3zl",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-10-22T13:05:07.000Z",
+          "why": "סיפור אנושי ורלוונטי במיוחד לרוח התקופה, המחבר בין נזקי המלחמה והעקירה לבין מאמצי השיקום והחזרה הביתה."
+        },
+        {
+          "title": "תמכו במחאה, השתתקו אחרי המהומות: הכוכבים הצרפתיים בלב הסערה",
+          "summary": "רינר הזדהה עם התלמידים וגינה את האלימות, וומבניאמה אמר שהיה שמח להצטרף להפגנות - ומאז שבת שניהם שותקים. אחרים ממשיכים להביע תמיכה או סופגים ביקורת על התנגדותם, ובצל ההרס והביזה גובר החשש לפגיעה גם באירועי הספורט",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/17/B1GTXUb3Me/B1GTXUb3Me_0_165_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/article/rjwfitmhme",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-10-18T22:30:00.000Z",
+          "why": "כתבה רחבת יריעה ומעוררת מחשבה על נקודת המפגש המורכבת שבין ספורטאי-על, מחאה אזרחית ומשבר לאומי."
+        },
+        {
+          "title": "לברון ירדוף אחרי ההיסטוריה, אבדיה ייקח פיקוד? התחזיות לעונת ה-NBA",
+          "summary": "הסופרסטארים שהחליפו קבוצות, המשכורות השערורייתיות, המבחן של אבדיה והמרוץ לאליפות: ציפי שמילוביץ וזאב אברהמי עונים על השאלות הגדולות לקראת העונה החדשה. מי מאמין בוומבניאמה, מי הולך עם דונצ'יץ' - ולמה שניהם חוששים מאכזבה בפילדלפיה?",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/08/rkLNTYpOMe/rkLNTYpOMe_0_91_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/worldbasketball/article/sksj9sbhgx",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-10-18T13:07:00.000Z",
+          "why": "פרויקט מגזיני מקיף ומעמיק לקראת עונת ה-NBA המנתח מגמות, כוכבים וסוגיות מפתח בראייה רחבה."
+        },
+        {
+          "title": "משחקי הכס: קרב הסגנונות שיכריע את ליגת האלופות",
+          "summary": "מפגש כפול תוך 24 שעות בין שתי הקבוצות הטובות בספרד לשתי הבכירות באנגליה בליגת האלופות? כן, בבקשה. זו גם הזדמנות לבחון את המגמות בכדורגל העולמי ואת ההבדלים בין שני הסגנונות שנובעים מתרבות ומסורת שונות",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/25/H1vsBiXJXx/H1vsBiXJXx_0_0_800_451_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/article/sjtwr54x7x",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-12-08T12:00:02.000Z",
+          "why": "ניתוח טקטי ותרבותי איכותי של מאבק הסגנונות המרכזי בכדורגל האירופי לקראת שלבי ההכרעה."
+        }
+      ]
+    }
+  ]
 }
