@@ -1,8 +1,584 @@
 {
-  "generatedAt": "2026-12-09T03:20:41.164Z",
+  "generatedAt": "2026-12-09T08:34:41.734Z",
   "windowHours": 24,
   "droppedDuplicates": 0,
   "items": [
+    {
+      "title": "החוק לביטול שינוי הרכב הוועדה לבחירת שופטים יעלה במליאה",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-cbb0e14a9d952a1026.htm",
+      "pubDate": "2026-12-09T08:33:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "כמה ביטוח לאומי תשלמו ב-2027 וכמה משלם שכיר בשכר ממוצע?",
+      "link": "https://www.mako.co.il/news-money/calculators/Article-0fbb57ed1e952a1032.htm",
+      "pubDate": "2026-12-09T08:30:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "מכה להפועל חולון: אדאמה סאנוגו לא הורשה להיכנס לבולגריה - וחזר לישראל",
+      "link": "https://www.ynet.co.il/sport/israelibasketball/article/hyx8xqleqe",
+      "pubDate": "2026-12-09T08:26:39.000Z",
+      "summary": "הסנטר לא קיבל אישור כניסה לבולגריה בשל בעיית ויזה, ולמרות ניסיונות של המועדון ושל גורמים רשמיים בישראל ובבולגריה להסדיר את הנושא, כל הפניות נענו בשלילה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/07/rkxN6tmEjMg/rkxN6tmEjMg_0_0_1200_676_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ]
+    },
+    {
+      "title": "רומן בעבודה עלה לבכיר ב-14 מיליון דולר: החברה שלא סלחה כמו אנבידיה",
+      "link": "https://www.ynet.co.il/economy/article/r1pp3k8lml",
+      "pubDate": "2026-12-09T08:26:04.000Z",
+      "summary": "שבועיים אחרי שענקית השבבים החזירה את ג'נסן הואנג לתפקיד המנכ\"ל, למרות רומנים שלא דיווח עליהם, אקסנצ'ר פיטרה את ראש חטיבת אמריקה שלה, ג'ון וולש, שעבד בחברה 40 שנה, בשל מערכת יחסים לא מדווחת עם עמיתה זוטרה. נשללו ממנו פיצויים והוא איבד מניות ואופציות בשווי של כ-13.7 מיליון דולר",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/BJ111b9Ux7x/BJ111b9Ux7x_0_95_458_258_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "pubDate": "2026-12-09T08:25:38.000Z",
+      "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+      "image": null,
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com",
+      "columns": [
+        4
+      ]
+    },
+    {
+      "title": "חיזבאללה מסלים - וביירות נצורה: \"שלטון החסות מפוצץ את לבנון\"",
+      "link": "https://www.ynet.co.il/news/article/s1p8mdlxxe",
+      "pubDate": "2026-12-09T08:22:59.000Z",
+      "summary": "ביום התשיעי של המחאה נגד החלטת ממשלת לבנון לחקור את הברחות חומרי הנפץ של חיזבאללה, חסמו פעילי ארגון הטרור כבישים רבים המובילים לבירה עם צמיגים בוערים וערימות חול. למרות האיומים, הנשיא עאון לא נסוג: \"אין דרך חזרה\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/rkkV5K8lQe/rkkV5K8lQe_337_211_2271_1278_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "מעון הזוועות בנתיבות: \"יותר מ-400 מעשי אלימות כלפי פעוטות\"",
+      "link": "https://www.mako.co.il/men-men_news/Article-b652e14a9d952a1026.htm",
+      "pubDate": "2026-12-09T08:18:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "בלעדי | לורנזו בראון: \"כבר שקלתי לפרוש. בירושלים חזרתי ליהנות מכדורסל\"",
+      "link": "https://www.ynet.co.il/sport/article/b1dtctrlql",
+      "pubDate": "2026-12-09T08:00:26.000Z",
+      "summary": "הכעס על פנאתינייקוס (\"עתמאן? אי אפשר לדבר איתו\"), רגע השפל במילאנו (\"נפצעתי ואמרו לי: 'אם לא תשחק, אפשר להיפטר ממך'\"), הבחירה לגור בת\"א (\"אשתי מכירה פה את כולם, אין לי בעיה לנהוג הרבה\") וההערכה לסשה אוברדוביץ' (\"יצר אצלנו מנטליות מנצחת\"). כוכב הפועל ירושלים לורנזו בראון פותח הכל וסוגר כמה חשבונות: \"היו אנשים שרצו שאאבד את זה, אבל הקארמה תמיד חוזרת לנשוך אותך מאחור\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/rktHCaHgXl/rktHCaHgXl_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ]
+    },
+    {
+      "title": "הממשל בארה\"ב בדרך להשבתה? השבוע הקריטי של הכלכלה האמריקנית",
+      "link": "https://www.ynet.co.il/economy/article/h1x5dtugme",
+      "pubDate": "2026-12-09T08:00:03.000Z",
+      "summary": "הפד צפוי להעלות הערב את הריבית ל-4.25% למרות לחץ חסר תקדים של טראמפ, שדורש דווקא \"הורדה ענקית\". ההחלטה היא רק אות הפתיחה: מחר יתפרסם מדד המחירים לצרכן, ובשישי יפגוש מימון הממשל, עם חשש להשבתה נוספת שתעמיק את הערפל בכלכלת ארה\"ב",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/04/r1YM1gu6Mx/r1YM1gu6Mx_0_0_3000_1689_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "מה מכסה הפנסיה התקציבית כשאי אפשר להמשיך לעבוד?",
+      "link": "https://www.ynet.co.il/economy/article/hjce00tllml",
+      "pubDate": "2026-12-09T07:54:00.000Z",
+      "summary": "פרישה מטעמי בריאות עלולה להשאיר הבדל בין השכר לבין הקצבה. עו\"ד מסביר: כך תבדקו מה עשוי להיות גובה הקצבה ואם הביטוח שלכם מכסה את הפער",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/03/BkbKKnxw6ze/BkbKKnxw6ze_0_78_1000_563_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "נשיא מיקרוסופט מזהיר: \"איבדנו שליטה על ה-AI שיצרנו\"",
+      "link": "https://www.geektime.co.il/microsoft-brad-smith-ai-lost-control/",
+      "pubDate": "2026-12-09T07:50:58.000Z",
+      "summary": "נשיא מיקרוסופט בראד סמית' | מקור: מיקרוסופט אם עד עכשיו אזהרות ה-AI נשמעו כמו תסריט הוליוודי או למתנגדי טכנולוגיה חובבי קונספירציות, הפעם הן מגיעות ישירות מצמרת מיקרוסופט. נשיא החברה, בראד סמית', מודה שאיבדנו שליטה ומבקש מהקונגרס להתערב לפני שיהיה מאוחר מדי – רגע אחרי שדיווח חדש חושף מה בדיוק הצליחו המודלים של אנת'רופיק ו-OpenAI לשבור מאחורי הקלעים. האנושות צריכה להחזיר שליטה \"כאנושות, איבדנו שליטה על ה-AI שיצרנו\". את האמירה הדרמטית הזו סיפק בראד סמית', נשיא מיקרוסופט וסגן יו\"ר החברה, באירוע שער",
+      "image": null,
+      "source": "גיקטיים",
+      "sourceUrl": "https://www.geektime.co.il",
+      "columns": [
+        4
+      ]
+    },
+    {
+      "title": "תושב הצפון נרצח ביריות. החשד: הקורבן לא היה היעד",
+      "link": "https://www.ynet.co.il/news/article/skzvtdulme",
+      "pubDate": "2026-12-09T07:48:16.000Z",
+      "summary": "216 נרצחים בחברה הערבית מתחילת השנה: גבר בן 62 נורה למוות במהלך נסיעה ברכבו בעיר עראבה, מותו נקבע בבית החולים בטבריה. לפי החשד, הירי כוון לנהג מיניבוס",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/SJSIuYIgXg/SJSIuYIgXg_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "10,000 לוחמים, \"בשאיפה\": המסמך שעליו חתם איזנקוט לפני הבחירות",
+      "link": "https://www.ynet.co.il/news/article/b1prou8exe",
+      "pubDate": "2026-12-09T07:43:09.000Z",
+      "summary": "יום לפני ההשבעה המתוכננת, ועל רקע המגעים עם יהדות התורה והפשרות המשמעותיות, יו\"ר ישר ייפגש בכנסת עם נציגי ארגוני משרתים. ליד הסעיף על תוספת הלוחמים בתו התקן שעליו חתם בספטמבר, הוסיף איזנקוט הערה בכתב יד. נציג הארגונים ל-ynet: \"מקווים לראות סוף סוף את מה שמתוכנן על הגב שלנו\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/S1okEY8x7g/S1okEY8x7g_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "\"לראשונה ניצחנו את איפא\"ק\": הסעיפים להידוק היחסים עם ישראל - הוסרו בקונגרס",
+      "link": "https://www.ynet.co.il/news/article/h1xo00pue7g",
+      "pubDate": "2026-12-09T07:34:57.000Z",
+      "summary": "סעיפים ביוזמה שעסקה בפיתוח משותף של אמצעי לחימה ובאימוץ טכנולוגיות ישראליות, הפכו לקמפיין נגד \"פיקוד משותף\" או \"איחוד כוחות\" - שמעולם לא היו על הפרק. ארגונים פרו-פלסטיניים הציגו אותם כ\"מיזוג\" בין הצבאות, ובסוף גם חלק מהתומכים נסוגו",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/02/25/S1yIn0oObx/S1yIn0oObx_0_69_3000_1688_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "הממשלה תושבע מחר ב-14:00: כך תתנהל ההצבעה",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-a7a5fec577952a1026.htm",
+      "pubDate": "2026-12-09T07:34:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "בלתי נתפס: הפרס העצום שיוענק לשלושה \"אזרחים למופת\"",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-8dccdf15da952a1032.htm",
+      "pubDate": "2026-12-09T07:26:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "pubDate": "2026-12-09T07:04:21.000Z",
+      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYc46F-e1WEqEtwKRM3OmA2dc31uYPlXOHG_Czmd7zOpVOyw-V2V6AQe0LfPtBEOoyJRH6purzNIsyWlH000HgPsp-aaNcf5NYonLC9WWEbdix_bmj3SLQBiYo8BViGkrPMQhIBV-88GH4Pv9v5qDXxjvQ64RetuDGyG682wJ37oRJZHpFkC0-itEDCg/s1600/iis2bleed.jpg",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "columns": [
+        4
+      ]
+    },
+    {
+      "title": "התחקיר שחשף: כך סין מסייעת לאיראן לשקם את תעשיית הנשק",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-f76689b709952a1032.htm",
+      "pubDate": "2026-12-09T07:04:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "הרב לנדו סירב להיפגש עם נתניהו: \"הוא שקרן\"",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-60d850345d752a1032.htm",
+      "pubDate": "2026-12-09T07:00:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "\"מביש, באיירן מינכן הפכה לבדיחה\": בגרמניה מנסים להתאושש מהחמישייה",
+      "link": "https://www.mako.co.il/news-sport/world_soccer-2026_q4/Article-8a85fec577952a1026.htm",
+      "pubDate": "2026-12-09T06:59:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — ספורט (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/Sports",
+      "columns": [
+        5
+      ]
+    },
+    {
+      "title": "בדקנו את משקפי מטא החדשים של ריי-באן - והסמארטפון עדיין מנצח",
+      "link": "https://www.mako.co.il/nexter-reviews/Article-109f430a1d552a1032.htm",
+      "pubDate": "2026-12-09T06:49:00.000Z",
+      "summary": "חברת אירוקה החלה לייבא את המשקפיים החכמים של מטא, מה שאפשר לנו לבדוק את הדור החדש שלהם. צילום חד, שמע מוצלח ומצלמה שקשה יותר להבחין בה: דור ה-Gen 3 מציע בעיקר ליטושים, בלי לחדש הרבה מהדור הקודם. במחיר שמתחיל ב-1,590 שקל, קשה להמליץ על שדרוג מהדגם הקודם, אבל אם אתם מחפשים משקפיים חדשים - אולי זה בשבילכם",
+      "image": "https://img.mako.co.il/2026/12/08/AutoCms_357A8B819_autoOrient_a.jpg",
+      "source": "mako / N12 — דיגיטל (Nexter)",
+      "sourceUrl": "https://www.mako.co.il/nexter",
+      "columns": [
+        4
+      ]
+    },
+    {
+      "title": "פחות חניות, יותר מרחב להולכי רגל: מהפך בטיילת תל אביב",
+      "link": "https://www.mako.co.il/news-israel/2026_q4/Article-ac48ed6243852a1032.htm",
+      "pubDate": "2026-12-09T06:45:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "pubDate": "2026-12-09T06:42:54.000Z",
+      "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates, and no attacks using it have been reported. The flaw",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn5ezXkE3BtnQMgVOVj-DvfeH-3aZKDOuCbd9xz_IovEnIeyHNxeORRAErVL8qt2B-XBe_VBVzNSeCG5ykoYYreAO5x__ji_f3zyhEru6OQHgMdkl6ABTeGE4Icc5fB_tqGkqx33n2qfCCAQyCXHL5sKxVIuepNvw8OQHGO5TIFzIlpaNTc3BfyAA5iRk/s1600/NemesIIS.gif",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "columns": [
+        4
+      ]
+    },
+    {
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "pubDate": "2026-12-09T06:22:36.000Z",
+      "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDgnPA150XjOZ2TGVM99DQHShyphenhyphenYiH6qD-7ohzBQNUFNhjy-Sv6Amne9f6CYBcDpkXNTKBsYKKqWGK05E1Far6zsRkd2xT9UCaYxkUDPPMVgxyymnaXjuzp0mTPRtfHjZ65jq0laVkvxtqODsp0KvVsuvJTJecEO2oqlSbMUhepTo4GmcjMuT1GvhBUKhYG/s1600/ms-code.png",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "columns": [
+        4
+      ]
+    },
+    {
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "pubDate": "2026-12-09T06:22:09.000Z",
+      "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrzRDd4h2XW65FRjkmO-5MfEJB8QYqAB-7EOSh1WaTJRqeq9D5dn_HGkwtRRyDDXdYseMUh7OhYE6keEZtNzgQzX9Cf8s-bqjTeXx-l3HkPyaAi3pL7X_T9HqzCcqt8tjymSaSRgqg-LTe7k4yMsBU3KDMyVay2Hq1bfW13WMB8LTNxVI7KwkWkrkBvGA/s1600/ivanti-sap.jpg",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "columns": [
+        4
+      ]
+    },
+    {
+      "title": "מודל Nano Banana 3 החדש של גוגל מציג בפעם הראשונה יכולות של פוטושופ",
+      "link": "https://www.geektime.co.il/google-gemini-nano-banana-3-layers-image-editor/",
+      "pubDate": "2026-12-09T06:14:23.000Z",
+      "summary": "תמונה: גוגל אם יצא לכם לנסות לג'נרט או לערוך תמונה שנוצרה בעזרת AI, אתם בטח מכירים את זה: אתם כולה מבקשים להזיז כוס קפה שמאלה, והמודל מחליט על הדרך להחליף לכם את כל הסלון, להפוך את הכלב לחתול ואם אפשר גם לחרב את הטקסט שמופיע שם לג'יבריש. עכשיו גוגל מנסה לפתור את זה עם Nano Banana 3, הדור הבא של מודל יצירת התמונות שלה. על פי גוגל, ההשקה מגיעה אחרי שמשתמשים כבר יצרו יותר מ-50 מיליארד תמונות באמצעות המודלים הקודמים שלה. תמיכה בשכבות תמונה גוגל מכוונת הפעם גבוה ואפילו סרטון ההשקה שלה מציג צלמת ומעצב",
+      "image": null,
+      "source": "גיקטיים",
+      "sourceUrl": "https://www.geektime.co.il",
+      "columns": [
+        4
+      ]
+    },
+    {
+      "title": "מזעזע: האתלטית האתיופית נרצחה בביתה - וגופתה הוחבאה מתחת למיטה",
+      "link": "https://www.ynet.co.il/sport/article/hy4oydleme",
+      "pubDate": "2026-12-09T06:11:12.000Z",
+      "summary": "פרהיווט גססה בת ה-20, שזכתה במדליית ארד באליפות העולם עד גיל 20, נרצחה. בעלה, החשוד המרכזי בפרשה, נמצא מת לצד מכתב שבו הודה לכאורה במעשה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/S1F4kuUlme/S1F4kuUlme_0_0_720_406_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ]
+    },
+    {
+      "title": "ההשבעה מחר ב-14:00 | צוותי הקואליציה המסתמנת ייפגשו ל\"יישור קו סופי\"",
+      "link": "https://www.ynet.co.il/news/article/hjmd9pieqx",
+      "pubDate": "2026-12-09T06:10:35.000Z",
+      "summary": "ישר ויהדות התורה סיימו דיונים ליליים בלי חתימה, ואיזנקוט מקווה לסגור הסכם הבוקר, אך בינתיים הודיע רשמית יו\"ר הכנסת על שעת ההשבעה. יממה לפני כן יצטרך איזנקוט להניח את ההסכמים בכנסת. עדיין לא בטוח כיצד יצביע אליסף פרץ, ובישר פונים לבדיקות אחרונות שאין הפתעות",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/B1AvgKLxmg/B1AvgKLxmg_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "החרדים רוצים להקפיא מעצרי עריקים כבר בישיבת הממשלה הראשונה",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-48c2c4f371752a1026.htm",
+      "pubDate": "2026-12-09T05:59:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "המהלך שיכול להוביל לביטול או הפחתת התייקרות החשמל בעוד חודש",
+      "link": "https://www.ynet.co.il/economy/article/yokra14983931",
+      "pubDate": "2026-12-09T05:06:32.000Z",
+      "summary": "שר האנרגיה אלי כהן פנה לרשות החברות בדרישה לחלק דיבידנד מרווחי השיא של החברה, במטרה למחוק או לחתוך במחצית את גל ההתייקרות הצפוי בינואר. מחירי המים והארנונה צפויים להתייקר, ולעלות למשק בית מאות שקלים בשנה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/yk14983962/yk14983962_27_0_692_409_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "עובדת 8 שעות ביום בגיל 77: משבר הפנסיה באחת הכלכלות החזקות בעולם",
+      "link": "https://www.ynet.co.il/economy/article/skk00krsg7g",
+      "pubDate": "2026-12-09T05:05:52.000Z",
+      "summary": "במשך שנים עודדה יפן נשים להקדיש את זמנן לטיפול בבית ובילדים ולהסתפק במשרות חלקיות בשכר נמוך. התוצאה: כמעט מחצית מהנשים בנות 65 ומעלה שאינן נשואות חיות בעוני, ורבות נאלצות להמשיך לעבוד בגיל מתקדם או לנסות להתקיים מחסכונות שהולכים ומצטמצמים",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/07/14/r1bsQM574Ml/r1bsQM574Ml_0_188_1000_563_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "איך משיקים טעם חדש של גבינה? גד ושמירז פותחים פופ־אפ ניו יורקי // תמר ציונוב",
+      "link": "https://shivuk.me/news/%d7%a6%d7%a8%d7%9b%d7%a0%d7%95%d7%aa/40436",
+      "pubDate": "2026-12-09T05:00:18.000Z",
+      "summary": "מחלבות גד מרחיבות את סדרת גבינות השמנת NEW YORK עם טעם חדש של זיתי קלמטה, והופכות את ההשקה להזדמנות לצאת לאכול. בשיתוף שמירז בייגל שופ של השפית מיכל אפשטיין, הן משיקות פופ־אפ שמחבר את המוצר החדש לבייגלים, לתפריט מיוחד ולאווירה ניו יורקית. הפופ־אפ יפעל בשמירז בתל אביב בין 8 ל־10 בדצמבר, עם חמש מנות שפותחו בשיתוף אפשטיין ומשלבות את גבינות הסדרה. לצד בייגלים עם סלמון מעושן או קרפצ׳ו טונה, יוגשו גם כדורי בייגל מטוגנים במילוי גבינת שמנת וריבת תות וקינוח בהשראת עוגת הגבינה הניו יורקית. הטעם החדש יקבל ",
+      "image": "https://shivuk.me/wp-content/uploads/2026/12/0078-768x495.webp",
+      "source": "מנהלי שיווק מצייצים",
+      "sourceUrl": "https://shivuk.me",
+      "columns": [
+        3
+      ]
+    },
+    {
+      "title": "בוחרים כרטיס קאשבק? 5 טעויות שעלולות לעלות לכם כסף",
+      "link": "https://www.ynet.co.il/economy/article/rcnonhjhn",
+      "pubDate": "2026-12-09T05:00:00.000Z",
+      "summary": "מהזמנה מהסופר ועד לחופשות משפחתיות, כרטיס קאשבק יכול להחזיר לכם חלק מהכסף על הוצאות שממילא תכננתם. אבל אחוז ההחזר שמופיע בפרסומת מספר רק חלק מהסיפור. מדמי הכרטיס ועמלות ההמרה ועד תנאי הצבירה והמימוש - מה כדאי לבדוק לפני שבוחרים כרטיס, ואיך להשתמש בו בלי להוציא יותר רק בשביל ההחזר?",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/SJTyjRBlml/SJTyjRBlml_1_0_1672_941_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "מה מחפשות קבוצות הצמרת בבלם זר? | תוכן גולשים",
+      "link": "https://www.ynet.co.il/sport/article/hjp3kynxxg",
+      "pubDate": "2026-12-09T05:00:00.000Z",
+      "summary": "השבוע ראינו שני שחקני הגנה שחטפו ביקורת הן בתקשורת והן בקרב אוהדי הקבוצות על תפקודם ההגנתי ועל עמידתם במטרה שלשמה הובאו, והצליחו להיות גורמים משמעותיים דווקא בהתקפה. גם לכם יש מה להגיד? שלחו לנו טורים לכתובת: kick@ynet.co.il",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/02/ry7VRXZCJml/ry7VRXZCJml_0_327_3000_1689_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ]
+    },
+    {
+      "title": "האיש שעבר מנתניהו לאיזנקוט: \"ב-7/10 ראיתי את שירי ביבס והבנתי שצריך שינוי\"",
+      "link": "https://www.ynet.co.il/news/120andone/article/bkk7c7bg7g",
+      "pubDate": "2026-12-09T04:54:02.000Z",
+      "summary": "בריאיון ל\"120 ואחת\", הפודקאסט הפוליטי של ynet, משרטט אמיר עדאקי את הדרך שעשה מהליכוד לתפקיד ראש מערך הקריאייטיב של \"ישר\". על ההיכרות עם הצד השני: \"ידעתי על אילו נקודות ללחוץ להם\". על נתניהו: \"חד כתער, מבין בסושיאל יותר מאיש מקצוע\". על הדמיון בין הבוסים: \"הם בלתי שבירים, אבל היום אני 'גדיסט'\". וגם: סרטון המזרחים, קטאר-גייט והניסיון לנטרל אותו ביום הבחירות",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/S1iRO4SBgml/S1iRO4SBgml_209_13_1057_596_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "pubDate": "2026-12-09T04:52:38.000Z",
+      "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7px50tsNerWBUgmLDiw8AP4DtPWXFoeoYqtSe50GO7I7pmrlV5vC5NXyf63OLq4aXX1O9jjzV5hcTw-ID6L7xAfJRijOQAQfEscd0NUL8ZSaeu_Gl3CLS36kMQz21ju8ewE8DBy0-AyCiOjyTNyToPfiWX4AjtsIwEnnBZcHmQY3nh5EOhYnK3bvlG3U/s1600/claude-ai.png",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "columns": [
+        4
+      ]
+    },
+    {
+      "title": "החות'ים איימו - ותקפו: 13 נפצעו במגדל \"מרכז הממלכה\" בריאד",
+      "link": "https://www.ynet.co.il/news/article/rydger8lqx",
+      "pubDate": "2026-12-09T04:46:58.000Z",
+      "summary": "במהלך הלילה ארגון הטרור התימני שיגר טילים וכטב\"מים לעבר סעודיה, ובפעם השישית מאז נובמבר פגע בבניין ברובע אולאיה המרכזי בריאד - ה\"בורג' אל-ממלכה\". שישה מהפצועים הם אזרחים זרים, בהם פלסטיני",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/HJTmFUUgme/HJTmFUUgme_0_591_1140_642_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "אחת מהן תזכה לראשונה בתואר הזה: בוסטון וסן אנטוניו עלו לגמר גביע ה-NBA",
+      "link": "https://www.ynet.co.il/sport/worldbasketball/article/rktc00ullqg",
+      "pubDate": "2026-12-09T04:30:07.000Z",
+      "summary": "ג'ייסון טייטום להט עם 33 נקודות ו-7 שלשות, והסלטיקס ניצחו 97:111 את ההוקס בדרך להופעה ראשונה בגמר המפעל. הופעה מפלצתית של וומבי סידרה לספרס 91:109 בממפיס",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/Skw009L8lXl/Skw009L8lXl_0_25_800_451_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ]
+    },
+    {
+      "title": "הונאות ה-AI שגונבות מיליארדים מהציבור",
+      "link": "https://www.mako.co.il/news-money/tech12/Article-df76b726a3752a1026.htm",
+      "pubDate": "2026-12-09T04:30:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "פניית הפרסה של ההתאחדות: קדימות למאמן זר לנבחרת ישראל | פרסום ראשון",
+      "link": "https://www.ynet.co.il/sport/israelisoccer/article/hjsasillxl",
+      "pubDate": "2026-12-09T04:30:00.000Z",
+      "summary": "אחרי הכישלון בקמפיין ליגת האומות והעובדה שמוקדמות היורו ייפתחו רק בספטמבר, בהתאחדות מעדיפים לבחון תחילה מועמדים מחו\"ל",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/07/26/S1ijsofvgg/S1ijsofvgg_375_154_2145_1208_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ]
+    },
+    {
+      "title": "כולל השפלה היסטורית - הערב בו באיירן הפכה לבדיחה: \"מביך ברמות\"",
+      "link": "https://www.ynet.co.il/sport/worldsoccer/article/sy1hbu8eme",
+      "pubDate": "2026-12-09T04:30:00.000Z",
+      "summary": "הבווארים ספגו 5:3 סנסציוני מסלביה פראג באליאנץ ארנה, והרצף של 40 משחקים בית ללא הפסד במפעל הגיע לסיומו. קומפני הודה: \"התחושה הייתה שכל בעיטה שלהם נכנסת\". הפרשנים בגרמניה חתכו: \"עשו מאיתנו צחוק\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/By3JS8LeQl/By3JS8LeQl_484_49_2251_1268_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ]
+    },
+    {
+      "title": "את מי השתיק כוכב ברצלונה אחרי השער? \"לא תצליחו להוציא ממני\"",
+      "link": "https://www.ynet.co.il/sport/worldsoccer/article/b1w7ablgqx",
+      "pubDate": "2026-12-09T04:30:00.000Z",
+      "summary": "פרמין לופס, שכבש ב-1:2 החשוב מול מנצ'סטר סיטי, חגג בתנועת השתקה מסתורית שעוררה סערה בתקשורת הספרדית. הפרשנים תהו אם המסר כוון לז'וזה מוריניו, אך קשר בארסה טען: \"זה משהו אישי\". רודרי גבר על האקסית: \"משחק מרגש\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/HkKblLIgXg/HkKblLIgXg_320_133_2367_1333_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ]
+    },
+    {
+      "title": "למה ישראל לא במונדיאל, אהבת השם ודור פרץ: גוגל מסכמת את 2026",
+      "link": "https://www.mako.co.il/news-sport/sports_others-2026_q4/Article-a49a74c6ac552a1026.htm",
+      "pubDate": "2026-12-09T04:20:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — ספורט (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/Sports",
+      "columns": [
+        5
+      ]
+    },
+    {
+      "title": "גדי איזנקוט, איך לבטל התרעה של פיקוד העורף ולמה אין קוטג': כל מה שהישראלים חיפשו ב-2026 בגוגל",
+      "link": "https://www.mako.co.il/nexter-news/Article-edd513a862652a1032.htm",
+      "pubDate": "2026-12-09T04:00:00.000Z",
+      "summary": "מ\"איך אומרים פאזל בעברית\" ועד \"מה השעה באיראן\": דירוג Year in Search 2026 של גוגל חושף את האנשים, הסדרות, השירים וכלי ה-AI שבלטו בחיפושים בישראל השנה – עם גדי איזנקוט בראש רשימת האנשים, \"הבריחה\" של קשת כסדרת השנה ו\"מישל\" של נועם בתן כשיר המוביל. הרשימות המלאות והקטגוריות החדשות",
+      "image": "https://img.mako.co.il/2026/08/01/GettyImages-156326297_autoOrient_a.jpg",
+      "source": "mako / N12 — דיגיטל (Nexter)",
+      "sourceUrl": "https://www.mako.co.il/nexter",
+      "columns": [
+        4
+      ]
+    },
+    {
+      "title": "הגשם ימשיך לרדת, אלה השיאנים | תיעוד: השלג נערם בחרמון, הגישה אליו נחסמה",
+      "link": "https://www.ynet.co.il/news/article/hyykbtsl7l",
+      "pubDate": "2026-12-09T03:55:57.000Z",
+      "summary": "ביישוב ניצן במועצת חוף אשקלון ירדו בתוך שישה ימים כ-300 מ\"מ גשם. בצובה ירדו 270 מ\"מ ובעזריקם 255 מ\"מ. מפלס הכינרת עלה ב-7 ס\"מ בלבד ולאגם מלא חסרים 486 ס\"מ. היום עדיין יהיה קר מהרגיל במידה ניכרת, צפוי לרדת גשם - ושלג חסם את ציר הגישה לחרמון | צפו במכ\"ם",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/HJCrVwLlmg/HJCrVwLlmg_0_0_1280_720_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "סליחה אבל יכולתם לנהוג אחרת",
+      "link": "https://www.ynet.co.il/news/article/r1dpiyixxe",
+      "pubDate": "2026-12-09T03:45:00.000Z",
+      "summary": "הרצון לראות את ראש הממשלה נתניהו ואנשיו בחוץ, אינו כרטיס חתום מראש לכל מהלך. ממשלה חדשה אינה רק הזדמנות לשינוי. היא גם רגע של מבחן לשיקול דעת, לניקיון כפיים",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/07/ryf00ZY4x7g/ryf00ZY4x7g_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "גדי, תהיה בן-גוריון",
+      "link": "https://www.ynet.co.il/news/article/h1rjc18xqg",
+      "pubDate": "2026-12-09T03:41:00.000Z",
+      "summary": "נתניהו עומד לאבד את שלטונו, אך הוא עדיין מנהיג של חצי עם. המשימה הגדולה של איזנקוט תהיה לבצע את חילופי השלטון בצורה הכי ממלכתית, אחרת הקרע יתעצם",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/23/Byoo6n11y7g/Byoo6n11y7g_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "יש בו משהו. משהו שלא פגשנו 20 שנה לפחות",
+      "link": "https://www.ynet.co.il/news/article/bye11djuxqg",
+      "pubDate": "2026-12-09T03:28:00.000Z",
+      "summary": "כשהוא מולנו, הוא לא מציג ולא מוכר. הוא משקף. זו לא הממשלה שחלק גדול ייחל לה, אומר. אין אפשרות למה שרציתם, מוסיף. קודמו לעתיד, באותו מצב, היה משרטט לנו, בצבעים שהעין האנושית לא שזפה, מזרח תיכון של יונות שלום",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/10/ByspBFce0zx/ByspBFce0zx_0_75_1280_721_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ]
+    },
     {
       "title": "מה באמת קורה באיראן והאם טראמפ יסכים לתקיפה | עם רון בן ישי",
       "link": "https://www.ynet.co.il/news/theheadline/article/hf1m7i4ai",
@@ -64,18 +640,6 @@
       ]
     },
     {
-      "title": "אחרי סערת סגירת החנויות בשבת, הבעלים מבטיח: \"נעשה קרנבל בסופי שבוע\"",
-      "link": "https://www.ice.co.il/consumerism/news/article/1140745",
-      "pubDate": "2026-12-09T02:11:59.000Z",
-      "summary": "אחרי שרכישת ענקית הציוד לבית וההחלטה לסגור את סניפיה בשבת עוררו סערה, אדיר ואנונו, מבעלי הרשת החדשים, חושף את התוכנית למשיכת הלקוחות במוצאי שבת, מספק הבטחה מפתיעה בנוגע למחירי המוצרים ומבהיר מה יקרה לאתר המכירות של הרשת",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_638/rsz_615_346_0207091226.png",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
-      ]
-    },
-    {
       "title": "על חודו של קול: סוכל ניסיון הדמוקרטים לבלום את הסכם הגרעין עם סעודיה",
       "link": "https://www.ynet.co.il/news/article/s1vctxug7l",
       "pubDate": "2026-12-09T01:52:07.000Z",
@@ -85,66 +649,6 @@
       "sourceUrl": "https://www.ynet.co.il/news",
       "columns": [
         1
-      ]
-    },
-    {
-      "title": "חגיגה במוניות בישראל: גט תחלק עשרות אלפי שקלים",
-      "link": "https://www.ice.co.il/auto/news/article/1140744",
-      "pubDate": "2026-12-09T01:50:18.000Z",
-      "summary": "ענקית הזמנת המוניות יוצאת במהלך חדש שבמסגרתו יחולקו לנהגים פרסים כספיים, מכשירי אייפון וחופשות. אחד הנהגים צפוי לגרוף לכיסו 50 אלף שקל, כאשר גם לנוסעים המזמינים מוניות באמצעות האפליקציה יהיה חלק בקביעת זהות הזוכה בפרס הגדול",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_514/rsz_615_346_shutterstock_1735601918.jpg",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
-      ]
-    },
-    {
-      "title": "סגן יו\"ר הכנסת הפתיע את כולם וחשף: זה כל הרכוש שלי",
-      "link": "https://www.ice.co.il/consumerism/news/article/1140743",
-      "pubDate": "2026-12-09T01:32:30.000Z",
-      "summary": "חבר הכנסת יאיא פינק החליט לוותר על הסודיות שממנה נהנים עמיתיו במשכן וחשף מיוזמתו את עיקרי הצהרת ההון שלו. לצד פירוט החסכונות, הנדל\"ן והרכב המשפחתי, הוא סיפר על ההתחייבות הכספית שתלווה אותו עוד שנים ארוכות",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_638/rsz_615_346_F261111CG27.jpg",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
-      ]
-    },
-    {
-      "title": "אל על בהודעה מאכזבת לישראלים: הטיסות ליעד המבוקש לא יחזרו בינואר",
-      "link": "https://www.ice.co.il/tourism/news/article/1140742",
-      "pubDate": "2026-12-09T00:26:00.000Z",
-      "summary": "חברת התעופה הישראלית מאריכה פעם נוספת את השעיית פעילותה בקו לדובאי בעקבות הנחיות גורמי הביטחון. הנוסעים שכבר רכשו כרטיסים לחודש ינואר יוכלו להמיר אותם בטיסות ליעדים אחרים",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_597/rsz_615_346_F260505YA212.jpg",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
-      ]
-    },
-    {
-      "title": "אחרי המפולת במניות הטכנולוגיה: וול סטריט משנה כיוון",
-      "link": "https://www.ice.co.il/finance/news/article/1140741",
-      "pubDate": "2026-12-09T00:17:51.000Z",
-      "summary": "הבורסות בניו יורק התאוששו לאחר יומיים של ירידות, כאשר מניות הטכנולוגיה הובילו את המגמה החיובית. למרות העליות במדדים המובילים, אנבידיה רשמה יום חמישי ברציפות של ירידות",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_561/rsz_615_346_47ice09092025.jpg",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
-      ]
-    },
-    {
-      "title": "נתב\"ג משתדרגת: רשת המזון שזכתה במקום המתחרה בטרמינל 3",
-      "link": "https://www.ice.co.il/advertising-marketing/news/article/1140584",
-      "pubDate": "2026-12-09T00:12:00.000Z",
-      "summary": "רשת מתוקה מרחיבה את פעילותה בישראל עם פתיחת סניף בהשקעה של מיליוני שקלים בטרמינל 3, במקום בית הקפה שפעל בו עד לאחרונה. בתפריט יחכו לנוסעים גם מוצרים במחירים מפוקחים",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_617/rsz_615_346_F260816NS07.jpg",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
       ]
     },
     {
@@ -184,18 +688,6 @@
       ]
     },
     {
-      "title": "בלעדי | לורנזו בראון: \"כבר שקלתי לפרוש. בירושלים חזרתי ליהנות מכדורסל\"",
-      "link": "https://www.ynet.co.il/sport/article/b1dtctrlql",
-      "pubDate": "2026-12-08T23:30:00.000Z",
-      "summary": "הכעס על פנאתינייקוס (\"עתמאן? אי אפשר לדבר איתו\"), רגע השפל במילאנו (\"נפצעתי ואמרו לי: 'אם לא תשחק, אפשר להיפטר ממך'\"), הבחירה לגור בת\"א (\"אשתי מכירה פה את כולם, אין לי בעיה לנהוג הרבה\") וההערכה לסשה אוברדוביץ' (\"יצר אצלנו מנטליות מנצחת\"). כוכב הפועל ירושלים לורנזו בראון פותח הכל וסוגר כמה חשבונות: \"היו אנשים שרצו שאאבד את זה, אבל הקארמה תמיד חוזרת לנשוך אותך מאחור\"",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/rktHCaHgXl/rktHCaHgXl_0_0_850_479_0_medium.jpg",
-      "source": "Ynet — ספורט",
-      "sourceUrl": "https://www.ynet.co.il/sport",
-      "columns": [
-        5
-      ]
-    },
-    {
       "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
       "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
       "pubDate": "2026-12-08T23:27:28.000Z",
@@ -220,7 +712,7 @@
       ]
     },
     {
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "pubDate": "2026-12-08T23:06:51.000Z",
       "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
@@ -229,18 +721,6 @@
       "sourceUrl": "https://techcrunch.com",
       "columns": [
         4
-      ]
-    },
-    {
-      "title": "הרכילות בביה\"ס עלתה למורים ביוקר: ישלמו 205 אלף שקל למנהל",
-      "link": "https://www.ice.co.il/law/news/article/1140740",
-      "pubDate": "2026-12-08T23:03:00.000Z",
-      "summary": "מכתב תלונה אנונימי שהפיצו שני מורים בבית ספר חרדי בדרום כלל רמיזות על קשר בלתי הולם בין המנהל לאחת המורות. משרד החינוך בדק את הטענות ולא מצא להן בסיס. בית המשפט קבע כי מדובר בלשון הרע וחייב את השניים בפיצויים ובהוצאות משפט",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_299/rsz_615_346_13011108.PNG",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
       ]
     },
     {
@@ -268,18 +748,6 @@
       ]
     },
     {
-      "title": "הדולר מזנק והשקל נחלש: מומחה ההשקעות חושף לאן השוק הולך מכאן",
-      "link": "https://www.ice.co.il/finance/news/article/1140620",
-      "pubDate": "2026-12-08T22:42:19.000Z",
-      "summary": "אור פוריה מנתח את הירידות בבורסה המקומית בעקבות הקמת הממשלה הצרה ואת החששות מהאטה בתחום ה-AI בעולם – ומסביר מדוע השקל צפוי לחזור ולהתחזק מול הדולר למרות העלאת הריבית הצפויה בארה\"ב",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_556/rsz_615_346_5ice19082025.jpg",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
-      ]
-    },
-    {
       "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
       "link": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
       "pubDate": "2026-12-08T22:37:20.000Z",
@@ -289,30 +757,6 @@
       "sourceUrl": "https://www.theverge.com",
       "columns": [
         4
-      ]
-    },
-    {
-      "title": "עינב בובליל לא עוצרת: זה הג'וב הקבוע הבא שלה",
-      "link": "https://www.ice.co.il/culture/news/article/1140738",
-      "pubDate": "2026-12-08T22:31:51.000Z",
-      "summary": "אחרי שכבר הספיקה להופיע בתפקיד אורח בסדרה של HOT, כוכבת הרשת קוטפת תפקיד משמעותי יותר בעונה החדשה של ההפקה. כעת נחשף לאיזו דמות היא תחזור ומה צפוי להתרחש בפרקים הבאים",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_606/rsz_615_346_167300620226.jpg",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
-      ]
-    },
-    {
-      "title": "פאנליסט הפטריוטים: \"אפילו מול עדי זריפי הוא יצא הזוי\"",
-      "link": "https://www.ice.co.il/tv/news/article/1140737",
-      "pubDate": "2026-12-08T22:27:00.000Z",
-      "summary": "לאחר שהוצגו ב\"הפטריוטים\" דבריו של פרופ' יואב דותן בערוץ 12 על סיכוייו של מתווה הגיוס לעמוד במבחן בג\"ץ, פרופ' משה כהן-אליה מתח ביקורת חריפה על עמיתו באקדמיה",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_638/rsz_615_346_090998.jpg.png",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
       ]
     },
     {
@@ -328,22 +772,10 @@
       ]
     },
     {
-      "title": "גיא מרוז: \"זה בולשיט אחד גדול, הצבא לא רוצה את החרדים\"",
-      "link": "https://www.ice.co.il/tv/news/article/1140736",
-      "pubDate": "2026-12-08T22:10:27.000Z",
-      "summary": "לאחר שהוצגו ב\"הפטריוטים\" דבריו של איזנקוט נגד חוק הגיוס שקידמה ממשלת נתניהו, גיא מרוז הגיב והציג את עמדתו בנושא. בהמשך הוצגו גם דבריו של המשפטן פרופ' אביעד הכהן",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_635/rsz_615_346_0307241126.png",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
-      ]
-    },
-    {
-      "title": "המשא ומתן נכנס לתוך הלילה: מסתמן הסכם בין ישר ליהדות התורה",
+      "title": "המשא ומתן נמשך לתוך הלילה - אך טרם הושג הסכם בין ישר ליהדות התורה",
       "link": "https://www.ynet.co.il/news/article/r1lkwtbe7e",
       "pubDate": "2026-12-08T22:07:15.000Z",
-      "summary": "יו\"ר ישר מתכנן להשביע את ממשלתו במליאת הכנסת ביום חמישי בשעה 13:30: עד אז הוא צריך להספיק לסגור סופית עם יהדות התורה, לחתום על ההסכמים שגובשו עם שותפיו לגוש, להניח את ההסכמים החתומים על שולחן הכנסת עד מחר בצהריים - ולוודא לאורך כל הדרך שלאיש מחברי הגוש שלו אין כוונה לערוק",
+      "summary": "יו\"ר ישר מתכנן להשביע את ממשלתו במליאת הכנסת מחר בשעה 13:30: עד אז הוא צריך להספיק לסגור סופית עם יהדות התורה, לחתום על ההסכמים שגובשו עם שותפיו לגוש, להניח את ההסכמים החתומים על שולחן הכנסת עד הצהריים - ולוודא לאורך כל הדרך שלאיש מחברי הגוש שלו אין כוונה לערוק",
       "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/10/HJMxZqgCGl/HJMxZqgCGl_0_212_3000_1689_0_medium.jpg",
       "source": "Ynet — חדשות",
       "sourceUrl": "https://www.ynet.co.il/news",
@@ -361,18 +793,6 @@
       "sourceUrl": "https://www.ynet.co.il/news",
       "columns": [
         1
-      ]
-    },
-    {
-      "title": "המהלך שיכול להוביל לביטול או הפחתת התייקרות החשמל בעוד חודש",
-      "link": "https://www.ynet.co.il/economy/article/yokra14983931",
-      "pubDate": "2026-12-08T22:00:00.000Z",
-      "summary": "שר האנרגיה אלי כהן פנה לרשות החברות בדרישה לחלק דיבידנד מרווחי השיא של החברה, במטרה למחוק או לחתוך במחצית את גל ההתייקרות הצפוי בינואר. מחירי המים והארנונה צפויים להתייקר, ולעלות למשק בית מאות שקלים בשנה",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/yk14983962/yk14983962_27_0_692_409_0_medium.jpg",
-      "source": "Ynet — כלכלה",
-      "sourceUrl": "https://www.ynet.co.il/economy",
-      "columns": [
-        2
       ]
     },
     {
@@ -397,18 +817,6 @@
       "sourceUrl": "https://www.bleepingcomputer.com",
       "columns": [
         4
-      ]
-    },
-    {
-      "title": "אחרי שרת האוצר - תיק בכיר נוסף לאישה: זו שרת החינוך הבאה",
-      "link": "https://www.ice.co.il/local-news/news/article/1140735",
-      "pubDate": "2026-12-08T21:49:00.000Z",
-      "summary": "בעקבות התפטרותו של חילי טרופר מהכנסת, מסתמן כי עדי אלטשולר תעמוד בראש משרד החינוך בממשלת גדי איזנקוט, לאחר שהתפקיד יועד תחילה לטרופר. וגם: זו רשימת השרים המסתמנת בממשלה החדשה",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_638/rsz_615_346_213581226.jpg",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
       ]
     },
     {
@@ -460,18 +868,6 @@
       ]
     },
     {
-      "title": "עם עלייה של 5% בהזמנות: דירוג המסעדות הפופולריות בישראל לשנת 2026",
-      "link": "https://www.ice.co.il/food/news/article/1140679",
-      "pubDate": "2026-12-08T21:22:44.000Z",
-      "summary": "מדד המסעדות השנתי חושף את הרגלי האכילה ב-2026 ואת המקומות המבוקשים ביותר בקרב הישראלים. 66% מהישראלים מעידים שתדירות היציאה שלהם נשמרה או עלתה ובקרב אלו שצמצמו יציאות, 70% הצביעו על יוקר המחיה כסיבה מרכזית",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_541/rsz_615_346_9ice10062025.jpg",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
-      ]
-    },
-    {
       "title": "Making sense of Silicon Valley’s fears of broken web encryption",
       "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
       "pubDate": "2026-12-08T21:20:00.000Z",
@@ -481,18 +877,6 @@
       "sourceUrl": "https://techcrunch.com",
       "columns": [
         4
-      ]
-    },
-    {
-      "title": "הדולר בדרך לשפל חדש? התחזית לשנת 2027",
-      "link": "https://www.ice.co.il/finance/news/article/1140624",
-      "pubDate": "2026-12-08T21:00:28.000Z",
-      "summary": "בקבוצת הראל מעריכים כי הקמת הממשלה תתמוך בהתחזקות השקל, צופים ירידה במדד המחירים לצרכן ומסמנים את הרבעון שבו עשוי בנק ישראל להפחית את הריבית. במקביל, נתונים מדאיגים מגיעים משוק התעסוקה בהייטק",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_537/rsz_615_346_F250520NS19_pr.jpg",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
       ]
     },
     {
@@ -508,30 +892,6 @@
       ]
     },
     {
-      "title": "שיאני הגשם מתחילת המערכת, בכמה עלה מפלס הכינרת - והתחזית",
-      "link": "https://www.ynet.co.il/news/article/hyykbtsl7l",
-      "pubDate": "2026-12-08T21:00:14.000Z",
-      "summary": "ביישוב ניצן במועצת חוף אשקלון ירדו בתוך שישה ימים כ-300 מ\"מ גשם. בצובה ירדו 270 מ\"מ ובעזריקם 255 מ\"מ. מפלס הכינרת עלה ב-7 ס\"מ בלבד ולאגם מלא חסרים 486 מ\"מ. מחר ירד מדי פעם גשם מהצפון עד צפון הנגב - צפו במכ\"ם",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/07/rJgnkzrEeQg/rJgnkzrEeQg_0_61_1205_679_0_medium.jpg",
-      "source": "Ynet — חדשות",
-      "sourceUrl": "https://www.ynet.co.il/news",
-      "columns": [
-        1
-      ]
-    },
-    {
-      "title": "לקראת 2027: בנק UBS מסמן את אפיק ההשקעה המועדף",
-      "link": "https://www.ice.co.il/finance/news/article/1140673",
-      "pubDate": "2026-12-08T20:57:09.000Z",
-      "summary": "בענק הבנקאות השווייצרי מעריכים כי תשואות איגרות החוב הממשלתיות בגוש האירו ככל הנראה הגיעו לשיאן, למרות הצפי להעלאות ריבית נוספות. מנהל ההשקעות הראשי של הבנק סימן את האפיקים שעשויים להגדיל את ההכנסה השוטפת של המשקיעים",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_548/rsz_615_346_6ice10072025.jpg",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
-      ]
-    },
-    {
       "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
       "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
       "pubDate": "2026-12-08T20:55:48.000Z",
@@ -544,39 +904,15 @@
       ]
     },
     {
-      "title": "יורשת וולמארט שוב בדרך ל-NBA? הפעם על השולחן 10.5 מיליארד דולר",
-      "link": "https://www.ice.co.il/financial-gossip/news/article/1140733",
-      "pubDate": "2026-12-08T20:54:19.000Z",
-      "summary": "לפני 27 שנה ננסי וולטון לורי ובעלה כמעט קנו קבוצת כדורסל בכ-200 מיליון דולר. כעת הם מובילים במרוץ להקמת קבוצה בלאס וגאס ושם משפחה מוכר כבר מחכה להם בליגה",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_638/rsz_615_346_97847899.jpg.jpg",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
+      "title": "\"הבנו שאנחנו שרופים\": חממת הפשע החדשה של העבריינים הישראלים",
+      "link": "https://www.mako.co.il/men-men_news/Article-d8890f6ea6752a1032.htm",
+      "pubDate": "2026-12-08T20:52:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
       "columns": [
-        3
-      ]
-    },
-    {
-      "title": "אייל ברקוביץ' לינון מגל מול המצלמות: \"שופרי, אתה גמור\"",
-      "link": "https://www.ice.co.il/media/news/article/1140700",
-      "pubDate": "2026-12-08T20:53:44.000Z",
-      "summary": "בפינת \"המטבחון\" של רדיו 103FM התפתח עימות משועשע אך עוקצני במיוחד בין מגיש התוכנית לינון מגל - על רקע המגעים הפוליטיים של החרדים: \"מעניין אותם רק כסף\"",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_632/rsz_615_346_1253091126.pjg.png",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
-      ]
-    },
-    {
-      "title": "חילי טרופר התפטר מהכנסת – זה המחליף שייכנס במקומו",
-      "link": "https://www.ice.co.il/local-news/news/article/1140732",
-      "pubDate": "2026-12-08T20:40:00.000Z",
-      "summary": "החלטתו של חבר הכנסת ממפלגת ישר מגיעה על רקע המחלוקת סביב הרכב הממשלה שגדי איזנקוט מבקש להקים והתמיכה בממשלה שתישען על המפלגות הערביות. ניר חג'בי צפוי להיכנס במקומו, אך טרופר אינו היחיד ששוקל את המשך דרכו בכנסת",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_627/rsz_615_346_15102319.jpg",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
-      "columns": [
-        3
+        1
       ]
     },
     {
@@ -616,15 +952,15 @@
       ]
     },
     {
-      "title": "שרון גל מזהיר: \"יש להם כבר רשימת חיסול\"",
-      "link": "https://www.ice.co.il/media/news/article/1140731",
-      "pubDate": "2026-12-08T20:30:58.000Z",
-      "summary": "מגיש ערוץ 14 התייחס הערב לאפשרות של החלפת בעלי תפקידים במשרדי הממשלה, תקף את מתווה הגיוס המתגבש והזהיר מפני הלחצים שלדבריו צפויים להיות מופעלים על ש\"ס",
-      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_629/rsz_615_346_F170328SCFF01.jpg",
-      "source": "אייס",
-      "sourceUrl": "https://www.ice.co.il",
+      "title": "המו\"מ נמשך - ויהדות התורה דורשת תפקיד נוסף מישר | הלו\"ז המלא",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-3068aa5e1f652a1032.htm",
+      "pubDate": "2026-12-08T20:22:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
       "columns": [
-        3
+        1
       ]
     },
     {
@@ -673,6 +1009,18 @@
       "sourceUrl": "https://arstechnica.com",
       "columns": [
         4
+      ]
+    },
+    {
+      "title": "במהלך ויכוח עם חייליו: מפקד פלוגה בגבעתי דרך נשק | פרסום ראשון",
+      "link": "https://www.mako.co.il/news-military/2026_q4/Article-0f4f900521752a1032.htm",
+      "pubDate": "2026-12-08T20:00:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
       ]
     },
     {
@@ -745,6 +1093,18 @@
       "sourceUrl": "https://www.theverge.com",
       "columns": [
         4
+      ]
+    },
+    {
+      "title": "שינוי של הרגע האחרון: יונתן שלו לא יהיה סגן שר",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-94f4aa5e1f652a1032.htm",
+      "pubDate": "2026-12-08T19:40:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
       ]
     },
     {
@@ -892,6 +1252,30 @@
       ]
     },
     {
+      "title": "האיום יוצא הדופן של טראמפ על אירופה, אוקראינה והדמוקרטים",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-7851ef2540552a1026.htm",
+      "pubDate": "2026-12-08T18:21:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "חילי טרופר התפטר מהכנסת",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-dadd814e5d652a1026.htm",
+      "pubDate": "2026-12-08T18:17:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
       "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
       "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
       "pubDate": "2026-12-08T18:14:38.000Z",
@@ -968,7 +1352,7 @@
       "link": "https://www.ynet.co.il/sport/article/one541084",
       "pubDate": "2026-12-08T17:48:36.000Z",
       "summary": "אחרי שפרס העלה את הצוללת הצהובה ליתרון כפול עם צמד מהיר, שימיץ' וסולבה השוו, אבל גיי ומיקאוטדזה הכריעו את המשחק. פיינורד הפסידה 3:2 לוויקינג",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/one1902904/one1902904_0_0_800_444_0_medium.jpg",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/one1902903/one1902903_0_0_800_444_0_medium.jpg",
       "source": "Ynet — ספורט",
       "sourceUrl": "https://www.ynet.co.il/sport",
       "columns": [
@@ -1045,6 +1429,18 @@
       "sourceUrl": "https://arstechnica.com",
       "columns": [
         4
+      ]
+    },
+    {
+      "title": "פרשת המטפל והכדורגלן: נחשף שמו של השחקן החשוד במעשה מגונה",
+      "link": "https://www.mako.co.il/men-men_news/Article-34b50eb019652a1032.htm",
+      "pubDate": "2026-12-08T17:13:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
       ]
     },
     {
@@ -1132,30 +1528,6 @@
       ]
     },
     {
-      "title": "עובדי החברה של המאהבת - והקשר למודיעין הסיני: אנבידיה ממשיכה להסתבך",
-      "link": "https://www.ynet.co.il/news/article/bko7issgqe",
-      "pubDate": "2026-12-08T16:45:29.000Z",
-      "summary": "ה\"ניו יורק טיימס\" דיווח כי עובדים בכירים של חברת \"מגה ספיד\", שבה הועסקה האזרחית הסינית שניהלה רומן עם ג'נסן הואנג, היו בקשר הדוק עם המודיעין הסיני. עדיין לא ברור האם החברה הוקמה כ\"חברת קש\" במטרה להבריח טכנולוגיה של אנבידיה לסין. וגם: כתב האישום שהוגש בארה\"ב ומביך את ענקית השבבים",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/09/HkOsF4kCze/HkOsF4kCze_2_0_1919_1080_0_medium.jpg",
-      "source": "Ynet — חדשות",
-      "sourceUrl": "https://www.ynet.co.il/news",
-      "columns": [
-        1
-      ]
-    },
-    {
-      "title": "טרגדיה בארגנטינה: ישראלי בן 61 נמצא ללא רוח חיים במלון בבואנוס איירס",
-      "link": "https://www.ynet.co.il/news/article/bjthe3rlql",
-      "pubDate": "2026-12-08T16:44:03.000Z",
-      "summary": "האיש, שוחט ששהה בארגנטינה לצורך קליטת בשר כשר, הוא תושב גבעת שמואל. אין חשד לפלילים, זק\"א ומשרד החוץ פועלים להטסת הגופה לקבורה בישראל",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/04/19/BJlJsRZzaZx/BJlJsRZzaZx_1_88_1000_563_0_medium.jpg",
-      "source": "Ynet — חדשות",
-      "sourceUrl": "https://www.ynet.co.il/news",
-      "columns": [
-        1
-      ]
-    },
-    {
       "title": "אני מקווה שלא נקשרתם יותר מדי לדפדפן שלכם, כי הוא בדרך למוזיאון",
       "link": "https://www.geektime.co.il/next-browser-will-be-a-messenger-web4-ai-agents/",
       "pubDate": "2026-12-08T16:42:41.000Z",
@@ -1216,18 +1588,6 @@
       ]
     },
     {
-      "title": "אזהרה מהדמוקרטים בוושינגטון: הישארות נתניהו כראש ממשלת מעבר תוביל לסנקציות",
-      "link": "https://www.ynet.co.il/news/article/hkoc11sblxg",
-      "pubDate": "2026-12-08T16:23:51.000Z",
-      "summary": "מסמך פנימי שהוכן על-ידי גורם דמוקרטי בכיר בוועדת החוץ של בית הנבחרים האמריקני, מתריע מפני שורת צעדים שכבר מוכנים נגד ישראל עם פתיחת מושב הקונגרס החדש. לפי המסמך, אין הבחנה בין ראש ממשלה קבוע לראש ממשלת מעבר - ורק השבעת איזנקוט לפני מועד זה תבלום את הפגיעה בסיוע הביטחוני",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2023/09/29/By7C4HVep/By7C4HVep_0_0_3000_1689_0_medium.jpg",
-      "source": "Ynet — חדשות",
-      "sourceUrl": "https://www.ynet.co.il/news",
-      "columns": [
-        1
-      ]
-    },
-    {
       "title": "From First Purchase to Lifelong Brand Loyalty: 7 Creative and Marketing Leaders on Building Communities",
       "link": "https://www.adweek.com/brand-marketing/from-first-purchase-to-lifelong-brand-loyalty-7-creative-and-marketing-leaders-on-building-communities/",
       "pubDate": "2026-12-08T16:15:51.000Z",
@@ -1240,13 +1600,13 @@
       ]
     },
     {
-      "title": "10 יריות מול שתי מצלמות: הרוצח תועד נכנס לחניית הקורבן - ובורח ברכב מילוט",
-      "link": "https://www.ynet.co.il/news/article/b1satqsgqx",
-      "pubDate": "2026-12-08T16:10:25.000Z",
-      "summary": "בעוד המשטרה ממשיכה לחקור את הרצח של האם ל-8 בשפרעם, התפרסם סרטון שתיעד רעול פנים רודף אחר רכבה - ורץ לעבר שותפיו שהרחיקו אותו מהזירה. בתיעוד נשמעים היטב קולות הירי הקטלני",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/HJUAZoBxme/HJUAZoBxme_0_0_850_479_0_medium.jpg",
-      "source": "Ynet — חדשות",
-      "sourceUrl": "https://www.ynet.co.il/news",
+      "title": "תיעוד: ילדה ישראלית הלכה ברחוב, פומה ארבה לה מעבר לשיח",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-dfc1a07416652a1026.htm",
+      "pubDate": "2026-12-08T16:11:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
       "columns": [
         1
       ]
@@ -1312,13 +1672,13 @@
       ]
     },
     {
-      "title": "הנאשם בהחזקת גופתו של אורון שאול יותר מעשור בעזה: \"החוקרים חשמלו אותי\"",
-      "link": "https://www.ynet.co.il/news/article/rjtnryrlme",
-      "pubDate": "2026-12-08T15:36:25.000Z",
-      "summary": "אבראהים חילו, שהודה בהסתרת גופתו של חלל צה\"ל במקרר בשר, ביקש באמצעות סנגורו לדעת האם חוקריו קיבלו אישור משב\"כ והפרקליטות לבצע חקירת \"צורך\" חריגה. השופט מתח ביקורת על עיכוב ההליכים בתיק: \"הקצב אינו משביע רצון\"",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/06/04/By00EsRCgzg/By00EsRCgzg_244_158_743_419_0_medium.jpg",
-      "source": "Ynet — חדשות",
-      "sourceUrl": "https://www.ynet.co.il/news",
+      "title": "מגדל השקרים מתקרב לקריסה - והמשרתים יימחצו תחתיו",
+      "link": "https://www.mako.co.il/news-columns/2026_q4/Article-923bc03d93652a1026.htm",
+      "pubDate": "2026-12-08T15:40:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
       "columns": [
         1
       ]
@@ -1348,6 +1708,18 @@
       ]
     },
     {
+      "title": "ההחלטה החדשה נגד הסניטר שתיעד פעוטה בת 3 כשהיא עירומה ומורדמת",
+      "link": "https://www.mako.co.il/men-men_news/Article-9d129a0683652a1032.htm",
+      "pubDate": "2026-12-08T15:28:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
       "title": "משתמשים ב-TeamViewer? לכו לעדכן את התוכנה ורק אז תקראו את הכתבה הזו",
       "link": "https://www.geektime.co.il/update-teamviewer-now/",
       "pubDate": "2026-12-08T15:21:31.000Z",
@@ -1360,13 +1732,25 @@
       ]
     },
     {
-      "title": "בדקו את המספרים: מתי לא תושבע ממשלה, ומה קורה אם החרדים תומכים",
-      "link": "https://www.ynet.co.il/news/article/rkxo7tsexx",
-      "pubDate": "2026-12-08T15:19:10.000Z",
-      "summary": "בלי 61 אצבעות מובטחות כרגע, ועם הרבה סימני שאלה: מי יימנע, מי יתנגד - ומה יקרה אם ח\"כים יחליטו לשבור משמעת? שחקו עם המספרים וגלו את תרחישי ההצבעה בכנסת לקראת השבעת ממשלת איזנקוט",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/SJFVbcrxml/SJFVbcrxml_0_0_850_479_0_medium.jpg",
-      "source": "Ynet — חדשות",
-      "sourceUrl": "https://www.ynet.co.il/news",
+      "title": "מרקו רקוניאץ' הוא שחקן הכדורגל שחשוד במעשה מגונה במטפל",
+      "link": "https://www.mako.co.il/news-law/2026_q4/Article-4c693a107e552a1032.htm",
+      "pubDate": "2026-12-08T15:20:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "טרקטורונים נגנבו בחצי דקה ועימות לילי בווילה: מכת פריצות בגן יבנה",
+      "link": "https://www.mako.co.il/men-men_news/Article-f5a99a0683652a1032.htm",
+      "pubDate": "2026-12-08T15:17:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
       "columns": [
         1
       ]
@@ -1379,6 +1763,30 @@
       "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2015/06/25/6130936/6130936_1_105_1000_563_0_medium.jpg",
       "source": "Ynet — כלכלה",
       "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "פיצוץ בחולון: תושב יפו נעצר בחשד להשלכת רימון רסס",
+      "link": "https://www.mako.co.il/men-men_news/Article-541113a862652a1032.htm",
+      "pubDate": "2026-12-08T15:06:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "לתקן אחרי מירי רגב: האתגר של קרן טרנר במשרד התחבורה",
+      "link": "https://www.mako.co.il/news-money/2026_q4/Article-e3ee13a862652a1032.htm",
+      "pubDate": "2026-12-08T15:04:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
       "columns": [
         2
       ]
@@ -1432,6 +1840,18 @@
       ]
     },
     {
+      "title": "פטור מלא והזדמנות לשבירת הגוש: הפרשנויות למתווה שעל השולחן",
+      "link": "https://www.mako.co.il/news-columns/2026_q4/liveblog-e8a813a862652a1032.htm",
+      "pubDate": "2026-12-08T14:55:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ]
+    },
+    {
       "title": "\"מהירים פי 40 מ-Opus\": הסטארטאפ הישראלי Othello גייס 10 מיליון דולר",
       "link": "https://www.geektime.co.il/othello-seed-funding-10m-real-time-sales-ai/",
       "pubDate": "2026-12-08T14:51:10.000Z",
@@ -1441,6 +1861,18 @@
       "sourceUrl": "https://www.geektime.co.il",
       "columns": [
         4
+      ]
+    },
+    {
+      "title": "דרמה באוטובוס ברמת גן: נגע בנוסעות, ניסה לברוח ונעצר בזכות הנהג",
+      "link": "https://www.mako.co.il/men-men_news/Article-9622a31291652a1032.htm",
+      "pubDate": "2026-12-08T14:50:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
       ]
     },
     {
@@ -1456,6 +1888,18 @@
       ]
     },
     {
+      "title": "הדרך להבטיח ממשלה רחבה היא להתחיל בממשלה צרה",
+      "link": "https://www.mako.co.il/news-columns/2026_q4/Article-beea805731652a1026.htm",
+      "pubDate": "2026-12-08T14:47:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ]
+    },
+    {
       "title": "Nov. 28-29 Daily Cable News Ratings: Low Viewership to End Holiday Weekend",
       "link": "https://www.adweek.com/tvnewser/nov-28-29-2026-daily-cable-news-ratings/",
       "pubDate": "2026-12-08T14:43:14.000Z",
@@ -1468,15 +1912,15 @@
       ]
     },
     {
-      "title": "עד שתצטרף גם ש\"ס: המשא ומתן על המשרד שתקבל יהדות התורה",
-      "link": "https://www.ynet.co.il/news/article/byvviyheml",
-      "pubDate": "2026-12-08T14:32:18.000Z",
-      "summary": "בישר חשבו לשמור את המשרד לשירותי דת ללא מינוי קבוע של שר עד שתצטרף אולי גם ש\"ס לממשלה שיקימו, אך כעת נבחנת במו\"מ עם יהדות התורה האפשרות שנציג שלה יכהן בתפקיד עד אז. וגם: הוועדה שעשויה לקבל המפלגה מגוש השינוי",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/24/r1D11LIXyQx/r1D11LIXyQx_0_0_850_479_0_medium.jpg",
-      "source": "Ynet — חדשות",
-      "sourceUrl": "https://www.ynet.co.il/news",
+      "title": "אותו סכום, הרבה פחות חברות: מה קורה לתעשיית הסייבר הישראלית",
+      "link": "https://www.mako.co.il/news-money/tech12/Article-2fb8a31291652a1032.htm",
+      "pubDate": "2026-12-08T14:41:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
       "columns": [
-        1
+        2
       ]
     },
     {
@@ -1504,30 +1948,6 @@
       ]
     },
     {
-      "title": "מתווה הפטור שהודלף: בלי מכסות, אין סנקציות מוגדרות | הפרטים - ותגובת ישר",
-      "link": "https://www.ynet.co.il/news/article/hks0011qrg7l",
-      "pubDate": "2026-12-08T14:26:08.000Z",
-      "summary": "במתווה שהודלף נכתב כי ועדה ציבורית-ממשלתית תגבש בתוך חודשיים, על יסוד נתוני צה\"ל, מתווה לתיקון חוק שירות ביטחון. הצעת החוק תובא לקריאה ראשונה בתוך 120 ימים מהשבעת הממשלה, וחקיקת חוק-היסוד תושלם בתוך 90 ימים. המסמך מופץ לאישור אדמו\"רים, אך בישר אומרים: \"מה שפורסם - אינו מדויק\"",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/26/rkFf6W8yXx/rkFf6W8yXx_2_0_1599_901_0_medium.jpg",
-      "source": "Ynet — חדשות",
-      "sourceUrl": "https://www.ynet.co.il/news",
-      "columns": [
-        1
-      ]
-    },
-    {
-      "title": "על ממשלת איזנקוט והמפלגות הערביות",
-      "link": "https://www.ynet.co.il/news/article/hyn1tkhgml",
-      "pubDate": "2026-12-08T14:15:51.000Z",
-      "summary": "כל שיתוף של מפלגה ערבית בפוליטיקה הישראלית יתרום תרומה אדירה לחיזוק בטחוננו וגם לשיקום מעמדנו הבינלאומי. במקום זאת, אנו נתקלים בדחייה טוטלית שלמרבה הצער מותירה טעם לא נעים",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/rkmN400ZhJXx/rkmN400ZhJXx_0_0_2560_1442_0_medium.jpg",
-      "source": "Ynet — חדשות",
-      "sourceUrl": "https://www.ynet.co.il/news",
-      "columns": [
-        1
-      ]
-    },
-    {
       "title": "Unistellar Envision review: Smart binoculars at a stupid price",
       "link": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
       "pubDate": "2026-12-08T14:12:55.000Z",
@@ -1537,18 +1957,6 @@
       "sourceUrl": "https://arstechnica.com",
       "columns": [
         4
-      ]
-    },
-    {
-      "title": "משפחות מ-7/10 במפגן למען איזנקוט: \"מכונת הרעל סימנה אותו\"",
-      "link": "https://www.ynet.co.il/news/article/b1kc11tsl7l",
-      "pubDate": "2026-12-08T14:11:26.000Z",
-      "summary": "נציגי משפחות ואנשי מילואים קיימו הצהרה בכיכר רבין, לקראת עצרת גדולה במוצ\"ש בכיכר החטופים. עינב צנגאוקר: \"שרעבי, טרופר ופרץ - אם המכונה שברה אתכם, חובתכם להתפטר\". איל אשל: \"ניתן גיבוי לממשלת חירום\". המפכ\"ל לשעבר קראדי: \"יש הסתה כלפי איזנקוט ואנשים ללא בושה מוציאים מכרז למותו\"",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/BJrSx5BlQx/BJrSx5BlQx_0_148_1680_946_0_medium.jpg",
-      "source": "Ynet — חדשות",
-      "sourceUrl": "https://www.ynet.co.il/news",
-      "columns": [
-        1
       ]
     },
     {
@@ -1564,6 +1972,30 @@
       ]
     },
     {
+      "title": "חשיפת N12: מתווה הפטור מגיוס שנדון",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-289a1c42df552a1026.htm",
+      "pubDate": "2026-12-08T14:06:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "מחשבון: כמה תרוויחו אם מדרגות המס ישתנו",
+      "link": "https://www.mako.co.il/news-money/calculators/Article-28413a107e552a1032.htm",
+      "pubDate": "2026-12-08T14:01:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ]
+    },
+    {
       "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
       "link": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
       "pubDate": "2026-12-08T14:00:17.000Z",
@@ -1573,6 +2005,18 @@
       "sourceUrl": "https://arstechnica.com",
       "columns": [
         4
+      ]
+    },
+    {
+      "title": "דו\"ח: חברות הסייבר הישראליות גייסו 5.1 מיליארד דולר מתחילת השנה",
+      "link": "https://www.mako.co.il/news-business/hi_tech/Article-3ebf304caa552a1032.htm",
+      "pubDate": "2026-12-08T14:00:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
       ]
     },
     {
@@ -1588,6 +2032,30 @@
       ]
     },
     {
+      "title": "משפחות 7 באוקטובר בהצהרה בכיכר רבין: \"לא לשתוק\"",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-bdf4cc624e552a1026.htm",
+      "pubDate": "2026-12-08T13:57:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "גבר נעצר: חשוד שביצע מעשה מגונה בנשים באוטובוס",
+      "link": "https://www.mako.co.il/news-law/2026_q4/Article-358216f4ad552a1026.htm",
+      "pubDate": "2026-12-08T13:50:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
       "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
       "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
       "pubDate": "2026-12-08T13:31:48.000Z",
@@ -1597,6 +2065,18 @@
       "sourceUrl": "https://thehackernews.com",
       "columns": [
         4
+      ]
+    },
+    {
+      "title": "אירוע חריג בכלא: \"עבריין הבריח טלפון והעלה פוסטים לפייסבוק\"",
+      "link": "https://www.mako.co.il/men-men_news/Article-8017abc03d552a1026.htm",
+      "pubDate": "2026-12-08T13:31:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
       ]
     },
     {
@@ -1619,6 +2099,18 @@
       "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/B1SQUdBlQx/B1SQUdBlQx_202_0_1280_720_0_medium.jpg",
       "source": "Ynet — כלכלה",
       "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "אבטחת הסייבר צריכה להתנהג כחיסון",
+      "link": "https://www.mako.co.il/news-business/duns_100-tech/Article-f09f90a43c552a1032.htm",
+      "pubDate": "2026-12-08T13:14:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
       "columns": [
         2
       ]
@@ -1732,6 +2224,30 @@
       ]
     },
     {
+      "title": "משרד האוצר מציג: התוכנית שתהפוך את מדיניות המיסים בישראל",
+      "link": "https://www.mako.co.il/news-money/2026_q4/Article-8ca2304caa552a1032.htm",
+      "pubDate": "2026-12-08T12:54:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "תמונות ראשונות מרהיבות מטלסקופ החלל של נאס\"א",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-4de0304caa552a1032.htm",
+      "pubDate": "2026-12-08T12:53:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
       "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
       "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
       "pubDate": "2026-12-08T12:50:20.000Z",
@@ -1756,6 +2272,18 @@
       ]
     },
     {
+      "title": "התחזות לקונים ותאונה מבוימת: אזהרה מפני עוקץ בכפרים פלסטיניים",
+      "link": "https://www.mako.co.il/men-men_news/Article-a81d1cf50a552a1026.htm",
+      "pubDate": "2026-12-08T12:34:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
       "title": "לגור בתל אביב היום במחיר של פעם",
       "link": "https://www.ynet.co.il/economy/article/byjpm2zjml",
       "pubDate": "2026-12-08T12:31:50.000Z",
@@ -1765,6 +2293,42 @@
       "sourceUrl": "https://www.ynet.co.il/economy",
       "columns": [
         2
+      ]
+    },
+    {
+      "title": "חוק לא מייצר חיילים: הפשרה ההגיונית היחידה לגיוס חרדים",
+      "link": "https://www.mako.co.il/news-columns/2026_q4/Article-9bc6499094552a1032.htm",
+      "pubDate": "2026-12-08T12:31:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "10 מיליון שקל לחיסול: פרטים חדשים מהעימות של ערן חייא ועד המדינה",
+      "link": "https://www.mako.co.il/men-men_news/Article-14d1320d09552a1026.htm",
+      "pubDate": "2026-12-08T12:24:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "הצהרת הרבנים, והמטרה: חתימה על הסכם - עוד הלילה",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-eaade0be27552a1032.htm",
+      "pubDate": "2026-12-08T12:06:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
       ]
     },
     {
@@ -1792,6 +2356,30 @@
       ]
     },
     {
+      "title": "קרנות ההשתלמות המנצחות והמפסידות בנובמבר, ומה צפוי בדצמבר?",
+      "link": "https://www.mako.co.il/news-money/2026_q4/Article-4e425a48f5552a1032.htm",
+      "pubDate": "2026-12-08T11:54:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "על חשבון המדינה: כך ניבי זגורי חוסך מאות אלפי שקלים",
+      "link": "https://www.mako.co.il/men-men_news/Article-043e907b57552a1026.htm",
+      "pubDate": "2026-12-08T11:48:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
       "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
       "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
       "pubDate": "2026-12-08T11:39:46.000Z",
@@ -1816,7 +2404,7 @@
       ]
     },
     {
-      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "title": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
       "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
       "pubDate": "2026-12-08T11:35:20.000Z",
       "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
@@ -1849,6 +2437,18 @@
       "sourceUrl": "https://www.ynet.co.il/economy",
       "columns": [
         2
+      ]
+    },
+    {
+      "title": "ליאו מסי חושף: \"התקשיתי למצוא שוב את האושר\"",
+      "link": "https://www.mako.co.il/news-sport/world_soccer-2026_q4/Article-04a75b4c05552a1026.htm",
+      "pubDate": "2026-12-08T11:22:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — ספורט (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/Sports",
+      "columns": [
+        5
       ]
     },
     {
@@ -1924,6 +2524,18 @@
       ]
     },
     {
+      "title": "אופטימיות במפלגה הדמוקרטית מהאפשרות לחילופי שלטון בישראל",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-016c7b64b3552a1032.htm",
+      "pubDate": "2026-12-08T10:39:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
       "title": "תביעה: הקופה התרשלה - הבת נולדה עם ניוון שרירים",
       "link": "https://www.ynet.co.il/economy/article/s1fq6lhlqg",
       "pubDate": "2026-12-08T10:37:13.000Z",
@@ -1948,6 +2560,18 @@
       ]
     },
     {
+      "title": "אחרי האור הירוק לחרדים: חלוקת התיקים המסתמנת",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-54d351c7e8452a1032.htm",
+      "pubDate": "2026-12-08T10:13:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
       "title": "מותג בגדי התינוקות של גרבר מגיע לישראל",
       "link": "https://www.ynet.co.il/economy/article/bygxahrexg",
       "pubDate": "2026-12-08T10:07:45.000Z",
@@ -1955,6 +2579,18 @@
       "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/SJADGUSg7l/SJADGUSg7l_0_110_1017_573_0_medium.jpg",
       "source": "Ynet — כלכלה",
       "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "מליסרון: התנגדות העירייה הוסרה, נערכים לפתיחת הקניון בשבת",
+      "link": "https://www.mako.co.il/news-money/consumer/Article-0260be7491552a1026.htm",
+      "pubDate": "2026-12-08T10:06:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
       "columns": [
         2
       ]
@@ -1984,6 +2620,18 @@
       ]
     },
     {
+      "title": "שרון שרעבי מסתייג מהקמת ממשלה גם בקולות רע\"ם",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-e4cf7809f0552a1026.htm",
+      "pubDate": "2026-12-08T09:55:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
       "title": "\"נמצא חיובי לקנאביס\": שחקן עירוני קריית אתא הושעה זמנית",
       "link": "https://www.ynet.co.il/sport/israelibasketball/article/hycqbubxxl",
       "pubDate": "2026-12-08T09:53:39.000Z",
@@ -1993,6 +2641,18 @@
       "sourceUrl": "https://www.ynet.co.il/sport",
       "columns": [
         5
+      ]
+    },
+    {
+      "title": "רמזו למפקחת שלמנהל יש רומן עם מורה - וישלמו מאות אלפי שקלים",
+      "link": "https://www.mako.co.il/news-israel/2026_q4/Article-e3df5386a2352a1026.htm",
+      "pubDate": "2026-12-08T09:48:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
       ]
     },
     {
@@ -2020,6 +2680,30 @@
       ]
     },
     {
+      "title": "בגלל ויכוח על תרסיס ריחני: 28 שנות מאסר לרוצח בן זוגה של אחותו",
+      "link": "https://www.mako.co.il/men-men_news/Article-0e278b0b1f452a1026.htm",
+      "pubDate": "2026-12-08T09:27:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "הבית לא מושלם? לפעמים דווקא המגבלות הן ההזדמנות העיצובית הכי טובה",
+      "link": "https://www.mako.co.il/news-money/real_estate-floor12/Article-956037732f452a1032.htm",
+      "pubDate": "2026-12-08T09:22:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ]
+    },
+    {
       "title": "מחיקויים זולים לשווי של 135 מיליארד דולר: זה האיש העשיר באירופה",
       "link": "https://www.ynet.co.il/economy/article/by2jl1vexg",
       "pubDate": "2026-12-08T09:21:58.000Z",
@@ -2027,6 +2711,42 @@
       "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/07/H1g6fyNeXe/H1g6fyNeXe_290_17_1225_690_0_medium.jpg",
       "source": "Ynet — כלכלה",
       "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "הילדים עזבו? כך תהפכו את הבית למקום שמתאים לחיים החדשים שלכם",
+      "link": "https://www.mako.co.il/news-money/real_estate-floor12/Article-79fc37732f452a1032.htm",
+      "pubDate": "2026-12-08T09:20:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "כולל הצדעה במועל יד: הנין של מוסוליני כבש בליגה האיטלקית",
+      "link": "https://www.mako.co.il/news-sport/world_soccer-2026_q4/Article-57f86b943e452a1026.htm",
+      "pubDate": "2026-12-08T09:20:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — ספורט (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/Sports",
+      "columns": [
+        5
+      ]
+    },
+    {
+      "title": "מי באמת מייעץ לכם על המשכנתה? הטעויות שעלולות לעלות עשרות אלפי שק",
+      "link": "https://www.mako.co.il/news-money/real_estate-floor12/Article-c583f1fd6e452a1032.htm",
+      "pubDate": "2026-12-08T09:16:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
       "columns": [
         2
       ]
@@ -2044,6 +2764,54 @@
       ]
     },
     {
+      "title": "השקעה בנכס מקנה בעלות עליו? לא בטוח בכלל",
+      "link": "https://www.mako.co.il/news-money/real_estate-floor12/Article-79fbf1fd6e452a1032.htm",
+      "pubDate": "2026-12-08T09:09:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "חסרי דת, נישואים אזרחיים: מדריך להליך שרוב הציבור לא מכיר",
+      "link": "https://www.mako.co.il/news-business/duns_100-podcasts/Article-7bb41c203e452a1032.htm",
+      "pubDate": "2026-12-08T09:03:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "תופעת הטבע ההיסטורית שעלולה לייקר את המזון בישראל",
+      "link": "https://www.mako.co.il/finances-news/Article-6b081c203e452a1032.htm",
+      "pubDate": "2026-12-08T09:01:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ]
+    },
+    {
+      "title": "שופינג בסוף השבוע: הקניון הגדול בפתח תקווה יאפשר פתיחה בשבת",
+      "link": "https://www.mako.co.il/finances-news/Article-3c6b5b4c05552a1026.htm",
+      "pubDate": "2026-12-08T09:00:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ]
+    },
+    {
       "title": "Uber’s Quiet Holiday Ad Puts Women Drivers and Riders in the Spotlight",
       "link": "https://www.adweek.com/creativity/ubers-quiet-holiday-ad-puts-women-drivers-and-riders-in-the-spotlight/",
       "pubDate": "2026-12-08T09:00:00.000Z",
@@ -2056,6 +2824,18 @@
       ]
     },
     {
+      "title": "כמעט מחצית מהמשקיעים שמכרו דירה הפסידו: האם מיתוס הנדל\"ן הבטוח נס",
+      "link": "https://www.mako.co.il/news-money/real_estate-floor12/Article-e8322b5aad452a1032.htm",
+      "pubDate": "2026-12-08T08:58:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ]
+    },
+    {
       "title": "וואטסאפ תזהיר מהודעות חשודות ותציג מאיזו מדינה הן נשלחו",
       "link": "https://www.mako.co.il/nexter-news/Article-ec712b5aad452a1032.htm",
       "pubDate": "2026-12-08T08:58:00.000Z",
@@ -2065,6 +2845,18 @@
       "sourceUrl": "https://www.mako.co.il/nexter",
       "columns": [
         4
+      ]
+    },
+    {
+      "title": "מרעיון לחברה משגשגת: איך מובילים עסק בעולם של אי ודאות?",
+      "link": "https://www.mako.co.il/news-business/duns_100-podcasts/Article-8d4e2b5aad452a1032.htm",
+      "pubDate": "2026-12-08T08:57:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
       ]
     },
     {
@@ -2092,6 +2884,30 @@
       ]
     },
     {
+      "title": "דרמה בגרמניה: הימין הקיצוני השתלט על מחוז לראשונה מאז הנאצים",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-aa3b51c7e8452a1032.htm",
+      "pubDate": "2026-12-08T08:46:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ]
+    },
+    {
+      "title": "מצאתם אהבה בגילאי 60 ו-70 והילדים חושדים? זה מה שאפשר לעשות",
+      "link": "https://www.mako.co.il/news-business/duns_100-podcasts/Article-263a73ea1d452a1026.htm",
+      "pubDate": "2026-12-08T08:44:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ]
+    },
+    {
       "title": "Woolworths shuts down website, online shopping after new breach",
       "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
       "pubDate": "2026-12-08T08:38:40.000Z",
@@ -2102,283 +2918,31 @@
       "columns": [
         4
       ]
-    },
-    {
-      "title": "\"הסעיף הסודי\" נחשף וגורר את ישראל לסערת NVIDIA",
-      "link": "https://www.geektime.co.il/report-claims-nvidia-has-secret-agreement-over-mellanox/",
-      "pubDate": "2026-12-08T08:15:10.000Z",
-      "summary": "צילום: גיקטיים בשבועות האחרונים NVIDIA היתה במוקד של הכותרות בעולם סביב שערוריות ג'נסן הואנג וקשריו עם אליס הואנג, החשודה לכאורה בריגול עבור סין . במקביל לשערוריות הללו, הגיעו החקירות של הממשל האמריקאי, וכעת גם מתחילים להיחשף סודות נוספים של החברה, כשהפעם גם הפעילות הישראלית של החברה נמצאת על המוקד. ההסכם הסודי של NVIDIA סביב ישראל ב-CBS News פרסמו לראשונה תחקיר המרחיב על \"הסכם סודי\" לכאורה שנחתם בין NVIDIA לבין הממשל הסיני, אשר לטענתם אפשר מעקף לכאורה של ההגבלות האמריקאיות על הייצוא לסין. לדברי",
-      "image": null,
-      "source": "גיקטיים",
-      "sourceUrl": "https://www.geektime.co.il",
-      "columns": [
-        4
-      ]
-    },
-    {
-      "title": "\"הדבק האולטימטיבי שלנו\": המחמאות לדני וולף אחרי ההצגה מול הבולס",
-      "link": "https://www.ynet.co.il/sport/worldbasketball/article/h1cuh7bx7l",
-      "pubDate": "2026-12-08T08:00:00.000Z",
-      "summary": "בעקבות משחק שיא של 22 נקודות ו-10 ריבאונדים, הישראלי זכה למחמאות מחבריו לקבוצה ובסיום התייחס לשיפור של ברוקלין, לנקמה בשיקגו (\"התבוסה נגדם הוסיפה לנו מוטיביציה\") ולשיפור ביכולת הקליעה שלו: \"הקרדיט שייך לחבריי לקבוצה\"",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/SkwqwXrg7x/SkwqwXrg7x_340_0_2088_1176_0_medium.jpg",
-      "source": "Ynet — ספורט",
-      "sourceUrl": "https://www.ynet.co.il/sport",
-      "columns": [
-        5
-      ]
-    },
-    {
-      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-      "pubDate": "2026-12-08T07:44:42.000Z",
-      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "columns": [
-        4
-      ]
-    },
-    {
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-      "pubDate": "2026-12-08T07:36:09.000Z",
-      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
-      "image": null,
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com",
-      "columns": [
-        4
-      ]
-    },
-    {
-      "title": "וואטסאפ חושפת כלי חדש שיגן עליכם מעקיצות",
-      "link": "https://www.geektime.co.il/whatsapp-scam-alert-new-feature/",
-      "pubDate": "2026-12-08T07:26:39.000Z",
-      "summary": "תמונה: וואטסאפ כולנו מכירים את ההודעות האלו: \"החבילה שלך ממתינה במכס\" או הצעה מפתה להכנסה פסיבית מהבית ממספר לא מוכר. וואטסאפ החליטה לשים לזה סוף ומשיקה כלי הגנה חדש שיזהה ניסיונות עוקץ בזמן אמת. החלק המעניין? החברה מבטיחה לעשות את זה בלי לשבור את ההצפנה מקצה לקצה שלה. וואטסאפ הודיעה היום (ג') כי השיקה כלי חדש בשם Scam Alert, שיתריע בפניכם אם תקבלו הודעה חשודה ממספר שאתם לא מכירים: בין אם זו הודעה שמבטיחה לכם כסף קל, הכנסה פסיבית או הודעה שמבקשת מכם לשלם על חבילה שלא הזמנתם או תשלום חשבון חשמל. ",
-      "image": null,
-      "source": "גיקטיים",
-      "sourceUrl": "https://www.geektime.co.il",
-      "columns": [
-        4
-      ]
-    },
-    {
-      "title": "מסי מודה: \"התקשיתי למצוא מחדש שמחה בכדורגל\"",
-      "link": "https://www.ynet.co.il/sport/worldsoccer/article/bjp2hxrgmg",
-      "pubDate": "2026-12-08T07:11:00.000Z",
-      "summary": "כוכב אינטר מיאמי התייחס בריאיון ל-ESPN לעונה הקשה שעברה עליו, למות אביו בחודש אוגוסט האחרון - ולהשפעה של האובדן על יכולתו המקצועית: \"לא הצלחתי להיות מרוכז ב-100 אחוז\"",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/rJ1gTQSx7l/rJ1gTQSx7l_0_222_2224_1252_0_medium.jpg",
-      "source": "Ynet — ספורט",
-      "sourceUrl": "https://www.ynet.co.il/sport",
-      "columns": [
-        5
-      ]
-    },
-    {
-      "title": "4 מיליון דולר מכירות בלי איש מכירות אחד: Apptor AI נחשף ומגייס 7 מיליון דולר",
-      "link": "https://www.geektime.co.il/apptor-ai-raises-7m-seed/",
-      "pubDate": "2026-12-08T07:01:47.000Z",
-      "summary": "צוות Apptor. תמונה: Apptor כדי לנהל קשרים עם הלקוחות שלהן, חברות מחזיקות היום ערימה של מערכות נפרדות שלא ממש מדברות אחת עם השנייה – אחת לניהול הדאטה, כלומר CDP, אחת לבנייה של user journeys, אחת לשליחת מיילים והודעות כמו Klaviyo או Braze, ולאחרונה גם תוספי AI לכתיבת טקסטים או מודעות פרסומת. התוצאה היא צוותים ששורפים זמן על הגדרת חוקים וסגמנטים ידניים, ובסוף הלקוח מקבל מסר גנרי שנשלח לעוד מאות אלפי אנשים. כאן נכנס לתמונה הסטארטאפ הישראלי Apptor AI שנחשף היום (ג'). \"אנחנו לא עוד שכבה\" בשיחה עם גיקט",
-      "image": null,
-      "source": "גיקטיים",
-      "sourceUrl": "https://www.geektime.co.il",
-      "columns": [
-        4
-      ]
-    },
-    {
-      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-      "pubDate": "2026-12-08T06:10:57.000Z",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "columns": [
-        4
-      ]
-    },
-    {
-      "title": "הבוט ענה בתוך שתי שניות. אז למה הלקוח לא חזר?",
-      "link": "https://shivuk.me/articles/40270",
-      "pubDate": "2026-12-08T06:07:53.000Z",
-      "summary": "מאת ד״ר יניב שנהב | חוויית לקוח, שירות ומותגים המודעה מבטיחה ״אנחנו כאן בשבילכם, בכל רגע״. לקוחה שהזמינה מוצר פגום נכנסת לצ׳אט ומקבלת מענה בתוך שתי שניות: ״אני מבין את התסכול שלך״. מיד אחר כך מגיע תפריט. היא בוחרת ״החזרה״, נדרשת להזין שוב מספר הזמנה, מקבלת קישור למידע שכבר קראה ולבסוף מוצאת את עצמה באותו תפריט. בדוח המוקד, זמן התגובה הראשון מצוין. בחוויה של הלקוחה, המותג נעלם בדיוק כשהייתה זקוקה לו. עבור מנהלי שיווק, זה אינו רק סיפור של מחלקת שירות. זו שאלת מיתוג: מה שווה ההבטחה שלנו כשהממשק מתנ",
-      "image": "https://shivuk.me/wp-content/uploads/2026/11/445-2-768x432.webp",
-      "source": "מנהלי שיווק מצייצים",
-      "sourceUrl": "https://shivuk.me",
-      "columns": [
-        3
-      ]
-    },
-    {
-      "title": "איפה יתגורר איזנקוט אחרי שיהפוך לראש הממשלה וכמה זה יעלה למשלם המיסים?",
-      "link": "https://www.ynet.co.il/economy/article/yokra14982433",
-      "pubDate": "2026-12-08T06:02:13.000Z",
-      "summary": "המעון בבלפור נמצא בשיפוצים כבר חמש שנים ואם גדי איזנקוט ירכיב ממשלה – סוגיית האבטחה תהפוך יותר מורכבת כיוון שהוא ורעייתו מתגוררים בבניין משותף בהרצליה",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/02/Skq20vpJQe/Skq20vpJQe_0_0_2560_1442_0_medium.jpg",
-      "source": "Ynet — כלכלה",
-      "sourceUrl": "https://www.ynet.co.il/economy",
-      "columns": [
-        2
-      ]
-    },
-    {
-      "title": "עטרה בילר מנתחת // באמיתי טורקי: אותנטיות במבחן ההצלחה",
-      "link": "https://shivuk.me/articles/atara/40428",
-      "pubDate": "2026-12-08T05:18:32.000Z",
-      "summary": "בעולם שבו כמעט כל מותג מבקש לנכס לעצמו את ערכי החדשנות, הקדמה והשינוי, יש משהו מרענן במותג שמדבר דווקא על הדברים שצריכים להישאר כמו פעם. וזה בדיוק מה שעושה הפרסומת החדשה לקפה טורקי של עלית, בכיכובו של ליאור רז. הליהוק של רז מדויק מבחינה אסטרטגית. האיש עבר תמורות דרמטיות בחייו. ״פאודה״, באמצעות נטפליקס, הפכה אותו לכוכב בסדר גודל בינלאומי, וגם בישראל דרך כוכבו הרבה מעבר לתפקידים שהוא מגלם. ובכל זאת, משהו בדמותו של ליאור רז משדר נאמנות לאיש שהיה לפני שכל זה קרה. המתח בין שני הקטבים הללו הוא חומר הג",
-      "image": "https://shivuk.me/wp-content/uploads/2026/12/94444-768x443.webp",
-      "source": "מנהלי שיווק מצייצים",
-      "sourceUrl": "https://shivuk.me",
-      "columns": [
-        3
-      ]
-    },
-    {
-      "title": "שיא עונתי ושיא קריירה: דאבל-דאבל לדני וולף בניצחון של הנטס על הבולס",
-      "link": "https://www.ynet.co.il/sport/worldbasketball/article/rjlsawbl7x",
-      "pubDate": "2026-12-08T05:00:39.000Z",
-      "summary": "הישראלי רשם את ההופעה הטובה ביותר שלו מאז שהגיע לליגה הטובה בעולם כשלהט עם 22 נקודות ו-10 ריבאונדים בניצחון 91:118 על שיקגו בחוץ. ברבע השלישי הוא היה האיש המרכזי בריצה של ברוקלין, כשצלף 3 שלשות רצופות ב-70 שניות",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/r1LHA11HgXl/r1LHA11HgXl_261_278_2740_1543_0_medium.jpg",
-      "source": "Ynet — ספורט",
-      "sourceUrl": "https://www.ynet.co.il/sport",
-      "columns": [
-        5
-      ]
-    },
-    {
-      "title": "למרות הביקורת: איטודיס ידריך את הפועל ת\"א מול וילרבאן",
-      "link": "https://www.ynet.co.il/sport/israelibasketball/article/syf6ksexme",
-      "pubDate": "2026-12-08T05:00:00.000Z",
-      "summary": "ההפסד המפתיע באילת החריף את המשבר והגביר את הלחץ על המאמן היווני. איטודיס ימריא עם הקבוצה לסופיה ויכין אותה למשחק מול הצרפתים ביורוליג, בעוד בהנהלה החליטו לדלל את הסגל: עוז בלייזר ויוג'ין ג'רמן בדרך החוצה",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/09/Byuui8syRzg/Byuui8syRzg_0_163_3000_1689_0_medium.jpg",
-      "source": "Ynet — ספורט",
-      "sourceUrl": "https://www.ynet.co.il/sport",
-      "columns": [
-        5
-      ]
-    },
-    {
-      "title": "הפועל תל אביב והפציעה בשריר החשק | תוכן גולשים",
-      "link": "https://www.ynet.co.il/sport/article/sjcjpkel7e",
-      "pubDate": "2026-12-08T05:00:00.000Z",
-      "summary": "הגיע הזמן שהשחקנים יתחילו לשחק כקבוצה ולא כאוסף של יחידים הפוזלים לעבר החוזה הבא שלהם. אולי כדאי שגם הם יפנימו כי כל הפסד עלול לעלות להם כסף, הן בהיעדר בונוסים והן בפגיעה בערכו של החוזה הבא. גם לכם יש מה להגיד? שלחו לנו טורים לכתובת: kick@ynet.co.il",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/07/H1fYsdVlXx/H1fYsdVlXx_0_272_2806_1580_0_medium.jpg",
-      "source": "Ynet — ספורט",
-      "sourceUrl": "https://www.ynet.co.il/sport",
-      "columns": [
-        5
-      ]
-    },
-    {
-      "title": "47 נקודות לקרי בקאמבק מהפציעה, בארנס הפציץ 54",
-      "link": "https://www.ynet.co.il/sport/article/one541070",
-      "pubDate": "2026-12-08T04:45:04.000Z",
-      "summary": "כוכב הווריירס שב אחרי 9 משחקים והפגיז ב-119:120 הדרמטי על הפליקנס, שחקן טורונטו השווה שיא מועדון, שיא עונתי להליברטון בניצחון של אינדיאנה",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/one1902817/one1902817_0_0_800_444_0_medium.jpg",
-      "source": "Ynet — ספורט",
-      "sourceUrl": "https://www.ynet.co.il/sport",
-      "columns": [
-        5
-      ]
-    },
-    {
-      "title": "פרסום ראשון | אלמוג כהן הציע את התפטרותו מאימון בית\"ר ירושלים, אברמוב סירב בתוקף",
-      "link": "https://www.ynet.co.il/sport/israelisoccer/article/h1mn11jngxe",
-      "pubDate": "2026-12-08T04:45:00.000Z",
-      "summary": "אחרי ההפסד להפועל באר-שבע והקריאות \"תתפטר\" בטדי, כהן הבהיר לבעלים כי הוא מוכן לקחת אחריות ולעזוב. אברמוב גיבה אותו בהודעת מועדון רשמית, אולם מפלה נוספת מול הפועל ת\"א בשני הקרוב צפויה להוביל לשינוי על הקווים. כהן כבר הבהיר כי הוא לא מתכוון לשוב לעמדת המנהל המקצועי",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/17/H10DgdYYMl/H10DgdYYMl_0_0_850_479_0_medium.jpg",
-      "source": "Ynet — ספורט",
-      "sourceUrl": "https://www.ynet.co.il/sport",
-      "columns": [
-        5
-      ]
-    },
-    {
-      "title": "הפועל ת\"א מתוסכלת מהתיקו בסכנין - ומתנאי המגרש: \"זה היה כדורמים, הכל שלוליות\"",
-      "link": "https://www.ynet.co.il/sport/israelisoccer/article/hjy9ri4lmx",
-      "pubDate": "2026-12-08T04:45:00.000Z",
-      "summary": "האדומים איבדו נקודות בפעם השנייה בשלושת המחזורים האחרונים וסיימו את הסיבוב הראשון רחוקים ארבע נקודות מהפסגה. במועדון זעמו גם על תוספת הזמן הקצרה, כשברדה כבר חושב על המפגש מול בית\"ר ירושלים בטדי",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/07/Syx4QPi4lXl/Syx4QPi4lXl_350_248_2181_1228_0_medium.jpg",
-      "source": "Ynet — ספורט",
-      "sourceUrl": "https://www.ynet.co.il/sport",
-      "columns": [
-        5
-      ]
-    },
-    {
-      "title": "הקבלנים מזהירים: החסמים בגיוס עובדים זרים לבנייה - יעלו לרוכשי הדירות ביוקר",
-      "link": "https://www.ynet.co.il/economy/article/rygb59eexe",
-      "pubDate": "2026-12-08T04:30:13.000Z",
-      "summary": "פרסום ראשון: לקראת דיון בוועדת המנכ\"לים היום, דורשת התאחדות הקבלנים לחדש את הגיוס הפרטי של עובדי בניין מהודו ומסרי לנקה, להפחית את מכסת שעות השכר ולהקל על העסקתם בענף הבנייה והתשתיות. לטענתה, גם מכסות העובדים הזרים שכבר אישרה המדינה לא נותנות מענה למחסור בכוח אדם מקצועי",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/07/15/ByCPQQ48gx/ByCPQQ48gx_0_0_3000_2000_0_medium.jpg",
-      "source": "Ynet — כלכלה",
-      "sourceUrl": "https://www.ynet.co.il/economy",
-      "columns": [
-        2
-      ]
-    },
-    {
-      "title": "היהודים באים: \"אנחנו עדיין לא מבינים את גודל הגל שעומד להגיע לישראל\"",
-      "link": "https://www.ynet.co.il/economy/article/yokra14979083",
-      "pubDate": "2026-12-08T04:28:34.000Z",
-      "summary": "האנטישמיות הגוברת בעולם דוחפת יותר יהודים בתפוצות לחפש בית בישראל, לא רק להשקעה. ברבעון הראשון השנה זינק מספר הדירות שרכשו בארץ בעלי דרכון צרפתי, ומאז המהומות בפריז נפתחו מאות תיקי עלייה. גם משפחות אמריקניות מצטרפות למגמה ורוכשות דירות בירושלים, ת\"א ואפילו קריית מלאכי, ולא מדובר רק בבעלי הון אלא גם במשפחות מהמעמד הבינוני. מי הם הרוכשים החדשים?",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/07/yk14982337/yk14982337_0_0_705_339_0_medium.jpg",
-      "source": "Ynet — כלכלה",
-      "sourceUrl": "https://www.ynet.co.il/economy",
-      "columns": [
-        2
-      ]
-    },
-    {
-      "title": "ממדאני מתכוון להפוך את ניו יורק לפריז. מה יהיה המחיר?",
-      "link": "https://www.ynet.co.il/economy/article/ry8o9amemg",
-      "pubDate": "2026-12-08T04:26:59.000Z",
-      "summary": "מראשי הערים של פריז, לונדון, אמסטרדם ואפילו בוגוטה ומקסיקו סיטי, ביקש ראש עיריית ניו יורק עצות כיצד לשפר את רחובותיה. התוצאה: תוכנית שאפתנית בגיבוי תקציבי עתק, שכוללת מאות רחובות שייסגרו למכוניות, שכונות שבהן תוגבל תנועת כלי הרכב ומעבר ממשאיות לאופני משלוחים. וכל זה קורה בשבוע שבו הוכה אדם למוות ברכבת התחתית",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/07/HJ8isWExXg/HJ8isWExXg_0_0_1600_900_0_medium.jpg",
-      "source": "Ynet — כלכלה",
-      "sourceUrl": "https://www.ynet.co.il/economy",
-      "columns": [
-        2
-      ]
-    },
-    {
-      "title": "שיא בדוחות אבל גם בנפגעים: באיזו עיר חילקו הכי הרבה קנסות לרוכבי קורקינטים?",
-      "link": "https://www.ynet.co.il/economy/article/yokra14982623",
-      "pubDate": "2026-12-08T04:24:39.000Z",
-      "summary": "בכל שנה יש יותר נפגעים בתאונות עם קורקינטים חשמליים, ומתחילת השנה נהרגו 16 רוכבים. הנתונים המדאיגים האלו מגיעים דווקא על רקע החמרת האכיפה מצד המשטרה והעיריות. אלו הערים המובילות במספר הדוחות",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2022/09/04/Sylt3tYGls/Sylt3tYGls_164_295_1248_703_0_medium.jpg",
-      "source": "Ynet — כלכלה",
-      "sourceUrl": "https://www.ynet.co.il/economy",
-      "columns": [
-        2
-      ]
     }
   ],
   "perSource": [
     {
       "name": "mako / N12 — חדשות (sitemap)",
       "feedUrl": "https://www.mako.co.il/SiteMap/Mako-News-SitemapIndex.xml",
-      "totalItems": 0,
+      "totalItems": 88,
       "itemsWithoutDate": 0,
-      "itemsInWindow": 0,
+      "itemsInWindow": 36,
       "error": null
     },
     {
       "name": "mako / N12 — מגזין ודעות (sitemap)",
       "feedUrl": "https://www.mako.co.il/SiteMap/Mako-News-SitemapIndex.xml",
-      "totalItems": 0,
+      "totalItems": 5,
       "itemsWithoutDate": 0,
-      "itemsInWindow": 0,
+      "itemsInWindow": 4,
       "error": null
     },
     {
       "name": "mako / N12 — כלכלה (sitemap)",
       "feedUrl": "https://www.mako.co.il/SiteMap/Mako-News-SitemapIndex.xml",
-      "totalItems": 0,
+      "totalItems": 37,
       "itemsWithoutDate": 0,
-      "itemsInWindow": 0,
+      "itemsInWindow": 20,
       "error": null
     },
     {
@@ -2386,7 +2950,7 @@
       "feedUrl": "https://rcs.mako.co.il/rss/cd0c4e8fc83b8310VgnVCM2000002a0c10acRCRD.xml",
       "totalItems": 20,
       "itemsWithoutDate": 0,
-      "itemsInWindow": 6,
+      "itemsInWindow": 8,
       "error": null
     },
     {
@@ -2394,7 +2958,7 @@
       "feedUrl": "https://shivuk.me/feed",
       "totalItems": 15,
       "itemsWithoutDate": 0,
-      "itemsInWindow": 2,
+      "itemsInWindow": 1,
       "error": null
     },
     {
@@ -2402,7 +2966,7 @@
       "feedUrl": "https://www.ice.co.il/rss",
       "totalItems": 20,
       "itemsWithoutDate": 0,
-      "itemsInWindow": 19,
+      "itemsInWindow": 0,
       "error": null
     },
     {
@@ -2426,7 +2990,7 @@
       "feedUrl": "https://www.geektime.co.il/feed",
       "totalItems": 30,
       "itemsWithoutDate": 0,
-      "itemsInWindow": 12,
+      "itemsInWindow": 11,
       "error": null
     },
     {
@@ -2466,7 +3030,7 @@
       "feedUrl": "https://feeds.feedburner.com/TheHackersNews",
       "totalItems": 50,
       "itemsWithoutDate": 0,
-      "itemsInWindow": 9,
+      "itemsInWindow": 12,
       "error": null
     },
     {
@@ -2498,15 +3062,15 @@
       "feedUrl": "https://www.ynet.co.il/Integration/StoryRss3.xml",
       "totalItems": 30,
       "itemsWithoutDate": 0,
-      "itemsInWindow": 28,
+      "itemsInWindow": 27,
       "error": null
     },
     {
       "name": "mako / N12 — ספורט (sitemap)",
       "feedUrl": "https://www.mako.co.il/SiteMap/Mako-News-SitemapIndex.xml",
-      "totalItems": 0,
+      "totalItems": 8,
       "itemsWithoutDate": 0,
-      "itemsInWindow": 0,
+      "itemsInWindow": 4,
       "error": null
     }
   ]
