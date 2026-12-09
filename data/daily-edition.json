@@ -1,4 +1,408 @@
 {
-  "generatedAt": "2026-12-09T03:20:51.407Z",
-  "columns": []
+  "generatedAt": "2026-12-09T08:34:51.956Z",
+  "columns": [
+    {
+      "column": 1,
+      "name": "חדשות / אקטואליה",
+      "brief": "המערכת הפוליטית בישראל ניצבת בפני הכרעה, כאשר הכנסת נערכת להשבעת הממשלה החדשה בראשות גדי איזנקוט, הצפויה להתקיים מחר. זאת ברקע מאמצי הרגע האחרון לסיכום ההסכמים מול יהדות התורה, התפטרותו של חבר הכנסת חילי טרופר מסיעת \"ישר\", והכוונות להעלות להצבעה את ביטול השינויים בהרכב הוועדה לבחירת שופטים. מנגד, ראש הממשלה בנימין נתניהו קרא לתומכיו להפגין בהמוניהם מול המשכן והצהיר כי במידת הצורך יוביל אופוזיציה נמרצת.\n\nבזירה הבין-לאומית, הסנאט האמריקני סיכל על חודו של קול יוזמה לבלום את הסכם הגרעין בין ארצות הברית לסעודיה, שהבית הלבן שב והבהיר כי מימושו מותנה בנורמליזציה עם ישראל. במקביל בקונגרס, הוסרו סעיפים להידוק שיתוף הפעולה הביטחוני-טכנולוגי עם ישראל בעקבות קמפיין התנגדות של ארגונים פרו-פלסטיניים. \n\nבמזרח התיכון נרשמה הסלמה ביטחונית בשני מוקדים: תקיפת טילים וכטב\"מים של החות'ים לעבר ריאד פגעה במגדל \"מרכז הממלכה\" ופצעה 13 בני אדם, בעוד בלבנון חסמו פעילי חיזבאללה את הגישה לביירות במחאה על החלטת הממשלה לחקור הברחות חומרי נפץ. \n\nבגזרת הלחימה בעזה נרשם אירוע משמעתי חריג, כאשר מפקד פלוגה בגבעתי נשפט לארבעה ימי מחבוש לאחר שדרך את נשקו בעימות מול חייליו. בתוך כך, בגרמניה נרשם תקדים פוליטי עם השתלטות הימין הקיצוני על מחוז מקומי, לראשונה מאז נפילת המשטר הנאצי.",
+      "cards": [
+        {
+          "title": "ההשבעה מחר ב-14:00 | צוותי הקואליציה המסתמנת ייפגשו ל\"יישור קו סופי\"",
+          "summary": "ישר ויהדות התורה סיימו דיונים ליליים בלי חתימה, ואיזנקוט מקווה לסגור הסכם הבוקר, אך בינתיים הודיע רשמית יו\"ר הכנסת על שעת ההשבעה. יממה לפני כן יצטרך איזנקוט להניח את ההסכמים בכנסת. עדיין לא בטוח כיצד יצביע אליסף פרץ, ובישר פונים לבדיקות אחרונות שאין הפתעות",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/B1AvgKLxmg/B1AvgKLxmg_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/hjmd9pieqx",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-09T06:10:35.000Z"
+        },
+        {
+          "title": "נתניהו לא מוותר, אבל מצהיר: \"אשאר גם באופוזיציה\"",
+          "summary": "ראש הממשלה קרא לתומכיו להתייצב \"עם מטריות ומעילים\" בהפגנה מול הכנסת שצפויה מחר. בנוגע להמשך דרכו אמר: \"אני אוביל כאן אופוזיציה נמרצת, אבל בוא נעשה הכל כדי שלא נצטרך לעשות את זה\". וגם: המסר של נתניהו ליהדות התורה",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/07/H15DRP4eQx/H15DRP4eQx_0_215_714_402_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/ryui82hgqe",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-08T16:58:18.000Z"
+        },
+        {
+          "title": "על חודו של קול: סוכל ניסיון הדמוקרטים לבלום את הסכם הגרעין עם סעודיה",
+          "summary": "3 רפובליקנים הצטרפו למאמצי המפלגה הדמוקרטית לבלום את ההסכם שעליו חתם הנשיא טראמפ, שיאפשר לסעודיה להעשיר אורניום בשטחה בעתיד. מתנגדיו מזהירים מפני מירוץ חימוש גרעיני במזרח התיכון. הבית הלבן שב והבהיר: מימוש ההסכם מותנה בנורמליזציה עם ישראל",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/11/18/rk11gt49gbl/rk11gt49gbl_0_17_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/s1vctxug7l",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-09T01:52:07.000Z"
+        },
+        {
+          "title": "החות'ים איימו - ותקפו: 13 נפצעו במגדל \"מרכז הממלכה\" בריאד",
+          "summary": "במהלך הלילה ארגון הטרור התימני שיגר טילים וכטב\"מים לעבר סעודיה, ובפעם השישית מאז נובמבר פגע בבניין ברובע אולאיה המרכזי בריאד - ה\"בורג' אל-ממלכה\". שישה מהפצועים הם אזרחים זרים, בהם פלסטיני",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/HJTmFUUgme/HJTmFUUgme_0_591_1140_642_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/rydger8lqx",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-09T04:46:58.000Z"
+        },
+        {
+          "title": "חיזבאללה מסלים - וביירות נצורה: \"שלטון החסות מפוצץ את לבנון\"",
+          "summary": "ביום התשיעי של המחאה נגד החלטת ממשלת לבנון לחקור את הברחות חומרי הנפץ של חיזבאללה, חסמו פעילי ארגון הטרור כבישים רבים המובילים לבירה עם צמיגים בוערים וערימות חול. למרות האיומים, הנשיא עאון לא נסוג: \"אין דרך חזרה\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/rkkV5K8lQe/rkkV5K8lQe_337_211_2271_1278_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/s1p8mdlxxe",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-09T08:22:59.000Z"
+        },
+        {
+          "title": "דרמה בגרמניה: הימין הקיצוני השתלט על מחוז לראשונה מאז הנאצים",
+          "summary": "",
+          "image": null,
+          "link": "https://www.mako.co.il/news-world/2026_q4/Article-aa3b51c7e8452a1032.htm",
+          "source": "mako / N12 — חדשות (sitemap)",
+          "pubDate": "2026-12-08T08:46:00.000Z"
+        },
+        {
+          "title": "\"לראשונה ניצחנו את איפא\"ק\": הסעיפים להידוק היחסים עם ישראל - הוסרו בקונגרס",
+          "summary": "סעיפים ביוזמה שעסקה בפיתוח משותף של אמצעי לחימה ובאימוץ טכנולוגיות ישראליות, הפכו לקמפיין נגד \"פיקוד משותף\" או \"איחוד כוחות\" - שמעולם לא היו על הפרק. ארגונים פרו-פלסטיניים הציגו אותם כ\"מיזוג\" בין הצבאות, ובסוף גם חלק מהתומכים נסוגו",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/02/25/S1yIn0oObx/S1yIn0oObx_0_69_3000_1688_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/h1xo00pue7g",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-09T07:34:57.000Z"
+        },
+        {
+          "title": "לקראת השבעת הממשלה: חילי טרופר התפטר מהכנסת",
+          "summary": "חבר הכנסת מישר, שאמר \"מי שלא מתאים לו צריך להחזיר את המנדט\", התפטר מהכנסת. איזנקוט הביע צער והדגיש כי טרופר פעל באופן ראוי וכפי שסוכם מראש עם מי שלא יקבל את החלטות הסיעה. טרופר: \"הדילמות אמיתיות. מאחל הצלחה לאיזנקוט\". כעת מעריכים בגוש השינוי: השבעת הממשלה - בחמישי בשעה 13:30",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/03/S1ZsBCyP00Gl/S1ZsBCyP00Gl_20_41_659_371_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/bjtf9tbgxx",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-08T18:26:58.000Z"
+        },
+        {
+          "title": "תקרית חמורה בקו הצהוב בעזה: מ\"פ בגבעתי דרך את נשקו בעימות עם חייליו",
+          "summary": "בצה\"ל אמרו כי מפקד הפלוגה בגדוד שקד דרך את נשקו לכיוון הרצפה. המח\"ט שפט את הקצין ל-4 ימי מחבוש",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/ryxbwpynk7g/ryxbwpynk7g_0_0_2048_1152_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/byxqgyugxx",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-08T20:13:59.000Z"
+        },
+        {
+          "title": "החוק לביטול שינוי הרכב הוועדה לבחירת שופטים יעלה במליאה",
+          "summary": "",
+          "image": null,
+          "link": "https://www.mako.co.il/news-politics/2026_q4/Article-cbb0e14a9d952a1026.htm",
+          "source": "mako / N12 — חדשות (sitemap)",
+          "pubDate": "2026-12-09T08:33:00.000Z"
+        }
+      ]
+    },
+    {
+      "column": 2,
+      "name": "כלכלה / עסקים",
+      "brief": "במוקד התפתחויות המאקרו בישראל, משרד האוצר מקדם שורת צעדים דרמטיים לבלימת הגירעון: ועדת מומחים ממליצה לבטל את הפטור ממע\"מ על פירות וירקות, באילת ועל יבוא אישי, לצד צמצום נקודות זיכוי להורים, במטרה למנוע זינוק של שיעור המע\"מ ל-20%. הדברים מתפרסמים כאשר הגירעון המצטבר נותר על 3.3% תודות לזינוק בהכנסות ממיסים בנובמבר, חרף הוצאות ביטחון שהגיעו ל-167 מיליארד שקל מתחילת השנה. \n\nבגזרת יוקר המחיה, נרשם ניסיון לרכך את גל ההתייקרויות של ינואר: שר האנרגיה פועל למשוך דיבידנד מרווחי חברת החשמל כדי לקזז את עליית התעריפים הצפויה, בעוד מחירי המים והארנונה צפויים לעלות. במקביל, רשות התחרות הטילה קנס של 3.5 מיליון שקל על חברת \"רולטיים\", יבואנית סמסונייט וטיסו, לאחר שפעלה לחסימת יבוא מקביל ברשתות קמעונאיות.\n\nבשווקים הפיננסיים נרשמה מגמה חיובית: הבורסה בתל אביב ננעלה בעליות שערים, בהובלת מניות הבנקים והביטוח, לצד היחלשות של הדולר. בזירת ההייטק, חברות הסייבר הישראליות הציגו עוצמה עם גיוסים בהיקף של 5.1 מיליארד דולר מתחילת השנה. בענף המסחר נרשמה התפתחות משמעותית עם ההחלטה לפתוח את \"הקניון הגדול\" בפתח תקווה בשבתות באישור שקט של העירייה, מהלך שעורר סערה פוליטית מיידית.",
+      "cards": [
+        {
+          "title": "מע\"מ על פירות וירקות וסוף לפטור באילת: פורסמה תוכנית האוצר שתשפיע על כולנו",
+          "summary": "חשיפת ynet: הוועדה לבחינת מיסוי הכנסות הפרט מעבודה ממליצה לבטל את הפטור ממע\"מ על פירות וירקות, באילת, לתיירים ועל יבוא אישי, לבטל את נקודות הזיכוי לילדים בגילי 18-13 ואת הטבות המס ליישובים, ולהטיל מס מינימלי. כנגד זאת היא מציעה להפחית את המס השולי לחמישון העליון בכ-10 נקודות אחוז. אם הפטורים לא יבוטלו יהיה צורך להעלות את המע\"מ ל-19% ואף ל-20%",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/SJM1i00SxXg/SJM1i00SxXg_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/bj4jo00rl7g",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-12-08T12:42:07.000Z"
+        },
+        {
+          "title": "הגירעון נותר על 3.3%: הכנסות המדינה ממיסים זינקו בנובמבר",
+          "summary": "הגירעון המצטבר ב-12 החודשים האחרונים נותר ללא שינוי לעומת אוקטובר. בחודש נובמבר נרשם גירעון של 3.5 מיליארד שקל. הוצאות מערכת הביטחון זינקו ל-167 מיליארד שקל מתחילת השנה",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2024/03/21/r1xDt2t06/r1xDt2t06_140_211_538_303_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/hynklpsexe",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-12-08T11:15:24.000Z"
+        },
+        {
+          "title": "המהלך שיכול להוביל לביטול או הפחתת התייקרות החשמל בעוד חודש",
+          "summary": "שר האנרגיה אלי כהן פנה לרשות החברות בדרישה לחלק דיבידנד מרווחי השיא של החברה, במטרה למחוק או לחתוך במחצית את גל ההתייקרות הצפוי בינואר. מחירי המים והארנונה צפויים להתייקר, ולעלות למשק בית מאות שקלים בשנה",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/yk14983962/yk14983962_27_0_692_409_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/yokra14983931",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-12-09T05:06:32.000Z"
+        },
+        {
+          "title": "דו\"ח: חברות הסייבר הישראליות גייסו 5.1 מיליארד דולר מתחילת השנה",
+          "summary": "",
+          "image": null,
+          "link": "https://www.mako.co.il/news-business/hi_tech/Article-3ebf304caa552a1032.htm",
+          "source": "mako / N12 — כלכלה (sitemap)",
+          "pubDate": "2026-12-08T14:00:00.000Z"
+        },
+        {
+          "title": "על רקע ההתקרבות להקמת ממשלה: הבורסה בת\"א נסגרה בעליות",
+          "summary": "יום אחרי הירידות החדות, המדדים המובילים בבורסה עלו מעט. מדדי הביטוח, הבנקים והפיננסים הובילו את העליות. הדולר נחלש",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2019/04/28/9210527/9210527_0_102_1000_563_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/sjjiuprxme",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-12-08T11:26:09.000Z"
+        },
+        {
+          "title": "הקניון הגדול בפ\"ת ייפתח בשבת, ובש\"ס זועמים: \"הסלמה של פריצת הסטטוס קוו\"",
+          "summary": "עיריית פ\"ת הודיעה למליסרון, בעלת קניוני עופר, שלא תבצע אכיפה באזור העסקים שבו פועל הקניון. לפי מליסרון, הבקשה לפתיחה בסופי שבוע הגיעה על רקע \"זיהוי הצורך והביקוש בקרב קהל המבקרים ובעלי העסקים\". בש\"ס הגיבו: \"חרפה ופגיעה חמורה בקדושת השבת ובזהותה היהודית של מדינת ישראל\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/19/HyBUpfnAGg/HyBUpfnAGg_0_43_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/sjgtasrgxl",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-12-08T12:59:13.000Z"
+        },
+        {
+          "title": "קנס ליבואנית סמסונייט וטיסו: ניסתה לפגוע ביבוא מקביל במשביר ואושר עד",
+          "summary": "רולטיים, יבואנית מזוודות סמסונייט ושעוני טיסו, נקנסה בכ-3.5 מיליון שקל בעקבות פעולות שנקטה להפסקת יבוא מקביל של מוצריה: העבירה ליצרנים מידע על מכירות",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/HJOIDvSxXx/HJOIDvSxXx_25_270_710_400_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/r1a3wdblqx",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-12-08T11:31:48.000Z"
+        },
+        {
+          "title": "רכש דירות ב-43 מיליון ש' ורצה ניכוי מע\"מ: \"זה עסק\"",
+          "summary": "תושב ארה\"ב תכנן לגבות מתיירים עד 200 אלף דולר על שהות בחגים בדירות יוקרה בירושלים. אבל שופט קבע: לא הוכח שהחל להקים עסק השכרה לטווח קצר",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/03/HJx88nAyQl/HJx88nAyQl_0_0_1000_563_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/r1la5iseml",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-12-08T10:33:42.000Z"
+        },
+        {
+          "title": "מיישרת קו עם המתחרות: סולתם החלה למכור מכשירי חשמל",
+          "summary": "הרשת החלה למכור כפיילוט חמישה מכשירי חשמל קטנים למטבח תחת המותג סולתם, בהשקעה של מיליון שקל. היא מצטרפת בכך לרשתות כמו פוקס הום, 4שף ופוד אפיל. איך המחירים?",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/By7UzYBl7e/By7UzYBl7e_0_128_1600_901_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/s163wfsx7g",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-12-08T13:21:47.000Z"
+        },
+        {
+          "title": "מותג בגדי התינוקות של גרבר מגיע לישראל",
+          "summary": "בגדי תינוקות ופעוטות של מותג המזון לתינוקות של נסטלה יימכרו ברשתות סטורי, גוד פארם וכן בחנות פופ-אפ בקניון רמת אביב. המחירים: 220-30 שקל",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/SJADGUSg7l/SJADGUSg7l_0_110_1017_573_0_medium.jpg",
+          "link": "https://www.ynet.co.il/economy/article/bygxahrexg",
+          "source": "Ynet — כלכלה",
+          "pubDate": "2026-12-08T10:07:45.000Z"
+        }
+      ]
+    },
+    {
+      "column": 3,
+      "name": "שיווק / פרסום",
+      "brief": "אובר (Uber) פותחת את עונת החגים עם קמפיין גלובלי שקט וממוקד, המלווה בפסקול של בילי אייליש ומציג נסיעה לילית בערב חג המולד. המהלך הפרסומי נועד לקדם את פיצ'ר \"העדפת נשים\" (Women Preferences), המחבר בין נהגות לנוסעות, וממחיש כיצד המותג ממנף תקופת שיא צרכנית כדי להדגיש ערכים של ביטחון אישי לצד תועלת מוצרית.\n\nבזירת המדיה האמריקאית, סיכומי הרייטינג של רשתות החדשות בכבלים מסוף שבוע של חג ההודיה ותחילת דצמבר משקפים ירידה עונתית בצפייה, אך שומרים על הסטטוס-קוו: פוקס ניוז ממשיכה להוביל בבטחה את הטבלה בכלל המדדים ובראשם התוכנית The Five. במקביל, CNN ו-MS NOW מנהלות קרב צמוד על המקום השני בצפייה הכוללת ובקרב הדמוגרפיה המסחרית (25–54), עם הישג נקודתי לתוכניתה של רייצ'ל מאדו (MS NOW) ברצועת תשע בערב.\n\nבגזרה המקומית, מחלבות גד בוחרות בשיווק חווייתי (Experiential Marketing) לצורך הרחבת סדרת גבינות השמנת NEW YORK והשקת טעם זיתי קלמטה. החברה פותחת פופ־אפ קולינרי בן שלושה ימים בתל אביב בשיתוף \"שמירז בייגל שופ\" והשפית מיכל אפשטיין. המהלך נשען על תפריט מנות ייעודי המשלב את מוצרי הסדרה, במטרה לחבר את ההשקה המסחרית לחוויית בילוי ואווירה ניו יורקית מוחשית.",
+      "cards": [
+        {
+          "title": "איך משיקים טעם חדש של גבינה? גד ושמירז פותחים פופ־אפ ניו יורקי // תמר ציונוב",
+          "summary": "מחלבות גד מרחיבות את סדרת גבינות השמנת NEW YORK עם טעם חדש של זיתי קלמטה, והופכות את ההשקה להזדמנות לצאת לאכול. בשיתוף שמירז בייגל שופ של השפית מיכל אפשטיין, הן משיקות פופ־אפ שמחבר את המוצר החדש לבייגלים, לתפריט מיוחד ולאווירה ניו יורקית. הפופ־אפ יפעל בשמירז בתל אביב בין 8 ל־10 בדצמבר, עם חמש מנות שפותחו בשיתוף אפשטיין ומשלבות את גבינות הסדרה. לצד בייגלים עם סלמון מעושן או קרפצ׳ו טונה, יוגשו גם כדורי בייגל מטוגנים במילוי גבינת שמנת וריבת תות וקינוח בהשראת עוגת הגבינה הניו יורקית. הטעם החדש יקבל ",
+          "image": "https://shivuk.me/wp-content/uploads/2026/12/0078-768x495.webp",
+          "link": "https://shivuk.me/news/%d7%a6%d7%a8%d7%9b%d7%a0%d7%95%d7%aa/40436",
+          "source": "מנהלי שיווק מצייצים",
+          "pubDate": "2026-12-09T05:00:18.000Z"
+        },
+        {
+          "title": "Week of Nov 23 Cable News Ratings: Thanksgiving Holiday Lowers Viewership",
+          "summary": "Fox News remained on top across the board during this slow news period.",
+          "image": null,
+          "link": "https://www.adweek.com/tvnewser/week-of-nov-23-2026-cable-news-ratings/",
+          "source": "Adweek",
+          "pubDate": "2026-12-08T16:55:55.000Z"
+        },
+        {
+          "title": "Tuesday, Dec. 1 Daily Cable News Ratings: MS NOW Second in Total Viewers, CNN No. 2 in Demo",
+          "summary": "Fox News remained the No. 1 network in total viewers.",
+          "image": null,
+          "link": "https://www.adweek.com/tvnewser/tuesday-dec-1-2026-daily-cable-news-ratings/",
+          "source": "Adweek",
+          "pubDate": "2026-12-08T15:34:34.000Z"
+        },
+        {
+          "title": "Monday, Nov. 30 Daily Cable News Ratings: The Five is No. 1",
+          "summary": "MS NOW's The Rachel Maddow Show won the 9 p.m. ET hour.",
+          "image": null,
+          "link": "https://www.adweek.com/tvnewser/monday-nov-30-2026-daily-cable-news-ratings/",
+          "source": "Adweek",
+          "pubDate": "2026-12-08T14:49:56.000Z"
+        },
+        {
+          "title": "Nov. 28-29 Daily Cable News Ratings: Low Viewership to End Holiday Weekend",
+          "summary": "Fox News and CNN tie for first in Saturday total day demo.",
+          "image": null,
+          "link": "https://www.adweek.com/tvnewser/nov-28-29-2026-daily-cable-news-ratings/",
+          "source": "Adweek",
+          "pubDate": "2026-12-08T14:43:14.000Z"
+        },
+        {
+          "title": "Uber’s Quiet Holiday Ad Puts Women Drivers and Riders in the Spotlight",
+          "summary": "Set to a Billie Eilish track, Uber's ad promotes Women Preferences through a Christmas Eve ride home.",
+          "image": null,
+          "link": "https://www.adweek.com/creativity/ubers-quiet-holiday-ad-puts-women-drivers-and-riders-in-the-spotlight/",
+          "source": "Adweek",
+          "pubDate": "2026-12-08T09:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "column": 4,
+      "name": "טק / טכנולוגיה",
+      "brief": "בכירי תעשיית הטכנולוגיה והרגולטורים מחדדים את מאבקי השליטה בבינה המלאכותית. נשיא מיקרוסופט, בראד סמית', קרא להתערבות חקיקתית מהירה והזהיר כי האנושות \"איבדה שליטה\" על פיתוחי ה-AI מול עומסי סייבר חסרי תקדים, בעוד אנת'רופיק כבר החלה לחסום את מודלי קלוד מניסיונות פיצוח של מערכות הצפנה. במקביל, חזית משפטית חדשה נפתחה כשהניו יורק טיימס תבע את SpaceX בטענה שבוט ה-AI גרוק גונב ומעבד דיווחי חדשות בזמן אמת כדי לשמר משתמשים ברשת X.\n\nבמוקד מלחמת השבבים העולמית ניצבת אנבידיה: דיווח חשף כי החברה התחייבה בעבר לבייג'ינג שלא להעביר לארה\"ב טכנולוגיה קריטית של מלאנוקס הישראלית — מהלך שסייע ל-DeepSeek הסינית לעקוף מגבלות חומרה. בד בבד, הרשויות בארה\"ב הגישו כתב אישום נגד שלושה מעורבים בהברחת מעבדי אנבידיה בניגוד למשטרי הפיקוח.\n\nבתחום אבטחת המידע, חברת HashiCorp קראה למשתמשיה לעצור זמנית עדכונים אוטומטיים של כלי התשתית Terraform ו-Vault בעקבות מתקפת סייבר על מערכות הפיתוח שלה, לצד עדכון אבטחה חריג בהיקפו ששחררה מיקרוסופט לתיקון מעל 1,500 פרצות. גוגל שחררה בטא ראשונה לאנדרואיד 18 עם הגנות מתקדמות לתשלומי NFC. בזירה הרגולטורית, בריטניה החליטה להחמיר משמעותית והודיעה כי תאסור החל ממאי 2027 חשבונות ברשתות חברתיות למשתמשים מתחת לגיל 16, תחת איום בקנסות של עד 10% מהכנסות החברות.",
+      "cards": [
+        {
+          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+          "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has e",
+          "image": null,
+          "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "source": "The Verge",
+          "pubDate": "2026-12-08T18:21:20.000Z"
+        },
+        {
+          "title": "בריטניה תאסור חשבונות ברשתות החברתיות מתחת לגיל 16 החל ממאי 2027",
+          "summary": "גם יוטיוב, דיסקורד ופינטרסט צפויות להיכלל בהגבלות, שיחייבו אימות גיל מחמיר. חברות שלא יצייתו יסתכנו בקנסות של עד 18 מיליון פאונד או 10% מההכנסות העולמיות הרלוונטיות, לפי הגבוה",
+          "image": "https://img.mako.co.il/2026/02/24/shutterstock_751635550_re_autoOrient_a.jpg",
+          "link": "https://www.mako.co.il/nexter-news/Article-f626d0626b552a1026.htm",
+          "source": "mako / N12 — דיגיטל (Nexter)",
+          "pubDate": "2026-12-08T13:03:00.000Z"
+        },
+        {
+          "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+          "summary": "Around midnight on Monday, The New York Times sued SpaceX, alleging that its chatbot, Grok, was designed to steal breaking news in real time and reconstruct articles to keep users glued to X at NYT’s expense. It’s all part of Elon Musk’s blatant bid to replace traditional news sources with his social media products, the NYT alleged. Since 2023, Musk has shown “open contempt for copyright law,” while making it clear that he expects that all AI is trained on copyrighted data, NYT alleged. He has e",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
+          "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+          "source": "Ars Technica",
+          "pubDate": "2026-12-08T19:22:29.000Z"
+        },
+        {
+          "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+          "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+          "image": null,
+          "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "source": "TechCrunch",
+          "pubDate": "2026-12-08T17:00:38.000Z"
+        },
+        {
+          "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+          "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7px50tsNerWBUgmLDiw8AP4DtPWXFoeoYqtSe50GO7I7pmrlV5vC5NXyf63OLq4aXX1O9jjzV5hcTw-ID6L7xAfJRijOQAQfEscd0NUL8ZSaeu_Gl3CLS36kMQz21ju8ewE8DBy0-AyCiOjyTNyToPfiWX4AjtsIwEnnBZcHmQY3nh5EOhYnK3bvlG3U/s1600/claude-ai.png",
+          "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+          "source": "The Hacker News",
+          "pubDate": "2026-12-09T04:52:38.000Z"
+        },
+        {
+          "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+          "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6TBFctNA0gx_Jl0UVoCPbtTxIP9IjujFLFJpHNa6kjBpt6K2aLmPPA7JI1y8m2D4KkwmrzFezNOKNu0QacTcXLd0qwpLwwu5NwXc6VgvzI_8rQhMbPqNPF5ZtPKixb-wJ8f3eRmLo2tRsAlK7LRSHsKIcQW8_9DVBs0nbVaxSDVa3NFuoZAt-IQPiOWEh/s1600/android-18.png",
+          "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+          "source": "The Hacker News",
+          "pubDate": "2026-12-08T10:49:13.000Z"
+        },
+        {
+          "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+          "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+          "image": null,
+          "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+          "source": "BleepingComputer",
+          "pubDate": "2026-12-08T19:03:53.000Z"
+        },
+        {
+          "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+          "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg",
+          "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+          "source": "The Hacker News",
+          "pubDate": "2026-12-08T08:48:17.000Z"
+        },
+        {
+          "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+          "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+          "image": null,
+          "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "source": "TechCrunch",
+          "pubDate": "2026-12-08T17:00:00.000Z"
+        },
+        {
+          "title": "דיווח: אנבידיה התחייבה לסין שלא להעביר לארה\"ב טכנולוגיה קריטית של מלאנוקס הישראלית",
+          "summary": "לפי CBS News, חלק מתנאי רכישת החברה הישראלית נשמרו בסוד במשך שנים. טכנולוגיית התקשורת שלה אפשרה לדיפסיק לפצות על מגבלות השבבים. במקביל תביעה חדשה הוגשה נגד אנבידיה לאחר שהחזירה את ג'נסן הואנג",
+          "image": "https://img.mako.co.il/2025/09/15/W_grid_SDFVSV_autoOrient_a.jpg",
+          "link": "https://www.mako.co.il/nexter-news/Article-8c292b5aad452a1032.htm",
+          "source": "mako / N12 — דיגיטל (Nexter)",
+          "pubDate": "2026-12-08T08:53:00.000Z"
+        }
+      ]
+    },
+    {
+      "column": 5,
+      "name": "ספורט",
+      "brief": "רעידת אדמה נרשמה אמש בכדורגל האירופי, כאשר באיירן מינכן הובסה 5:3 באליאנץ ארנה מול סלביה פראג – הפסד סנסציוני שקטע רצף היסטורי של 40 משחקי בית ללא הפסד במפעל. במקביל באנגליה, ארסנל הבטיחה את עתידו של דקלן רייס עם הארכת חוזה ארוכת טווח עד 2031 בשכר שיא של 350 אלף ליש\"ט בשבוע. בארצות הברית נקבע גמר גביע ה-NBA, בו תפגוש בוסטון סלטיקס – לאחר ניצחון 97:111 על אטלנטה ו-33 נקודות של ג'ייסון טייטום – את סן אנטוניו ספרס, שהעפילה בזכות הופעה דומיננטית של ויקטור וומבניאמה מול ממפיס (91:109).\n\nבעולם האתלטיקה היכה אבל כבד בעקבות הירצחה של האתלטית האתיופית פרהיווט גססה בת ה-20 בביתה; בעלה, החשוד במעשה, נמצא ללא רוח חיים לצד מכתב שבו הודה לכאורה ברצח. בהולנד, בית המשפט גזר עונשי עבודות שירות בלבד על שני מורשעים בתקיפת אוהדי מכבי תל אביב ובפרסום הסתה אנטישמית באמסטרדם.\n\nבמוקד הזירה המקומית עומדת ההתאחדות לכדורגל: שינו זוארץ נבחר לקדנציה נוספת בת ארבע שנים כיו\"ר, ובהנהלה החליטו להעניק קדימות למינוי מאמן זר לנבחרת הלאומית. זאת במקביל לתביעה על סך 588 אלף שקלים שהגיש המאמן היוצא, אלון חזן, בטענה שפוטר ללא שימוע. לבסוף, הותר לפרסום כי חלוץ מכבי פתח תקווה, מרקו רקוניאץ', חשוד בביצוע מעשה מגונה במטפל במהלך טיפול, ותיק החקירה צפוי לעבור לפרקליטות.",
+      "cards": [
+        {
+          "title": "כולל השפלה היסטורית - הערב בו באיירן הפכה לבדיחה: \"מביך ברמות\"",
+          "summary": "הבווארים ספגו 5:3 סנסציוני מסלביה פראג באליאנץ ארנה, והרצף של 40 משחקים בית ללא הפסד במפעל הגיע לסיומו. קומפני הודה: \"התחושה הייתה שכל בעיטה שלהם נכנסת\". הפרשנים בגרמניה חתכו: \"עשו מאיתנו צחוק\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/By3JS8LeQl/By3JS8LeQl_484_49_2251_1268_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/worldsoccer/article/sy1hbu8eme",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-12-09T04:30:00.000Z"
+        },
+        {
+          "title": "אחת מהן תזכה לראשונה בתואר הזה: בוסטון וסן אנטוניו עלו לגמר גביע ה-NBA",
+          "summary": "ג'ייסון טייטום להט עם 33 נקודות ו-7 שלשות, והסלטיקס ניצחו 97:111 את ההוקס בדרך להופעה ראשונה בגמר המפעל. הופעה מפלצתית של וומבי סידרה לספרס 91:109 בממפיס",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/Skw009L8lXl/Skw009L8lXl_0_25_800_451_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/worldbasketball/article/rktc00ullqg",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-12-09T04:30:07.000Z"
+        },
+        {
+          "title": "שינו זוארץ נבחר לקדנציה נוספת כיו\"ר ההתאחדות לכדורגל",
+          "summary": "29 חברי ההתאחדות העניקו אמון מחודש ליו\"ר המכהן, שהגיע לבחירות כמועמד יחיד וימשיך בתפקיד בארבע השנים הבאות: \"יש לנו עוד כל כך הרבה מה לעשות ועוד יותר הרבה עבור מי לעשות זאת\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/06/09/SyfGP447lg/SyfGP447lg_0_188_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/israelisoccer/article/r1g1rnblxg",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-12-08T16:54:02.000Z"
+        },
+        {
+          "title": "פניית הפרסה של ההתאחדות: קדימות למאמן זר לנבחרת ישראל | פרסום ראשון",
+          "summary": "אחרי הכישלון בקמפיין ליגת האומות והעובדה שמוקדמות היורו ייפתחו רק בספטמבר, בהתאחדות מעדיפים לבחון תחילה מועמדים מחו\"ל",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/07/26/S1ijsofvgg/S1ijsofvgg_375_154_2145_1208_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/israelisoccer/article/hjsasillxl",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-12-09T04:30:00.000Z"
+        },
+        {
+          "title": "מקומם: אלה העונשים שהוטלו על תוקפי אוהדי מכבי ת\"א באמסטרדם",
+          "summary": "כשנתיים לאחר המהומות סביב המשחק מול איאקס, בית המשפט בהולנד גזר עונשי עבודות שירות על שני נאשמים שהיו מעורבים בתקיפת אוהדי הקבוצה הישראלית. אחד מהם בעט באוהד שכבר שכב על הקרקע, והשני הסית לאלימות בקבוצת וואטסאפ ושלח הודעות אנטישמיות",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2024/11/08/SyyQLUs11yx/SyyQLUs11yx_0_0_3000_1688_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/israelisoccer/article/bkgi11jhg7e",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-12-08T15:31:00.000Z"
+        },
+        {
+          "title": "דקלן רייס חתם על חוזה ארוך טווח בארסנל",
+          "summary": "הקשר בן ה-27 האריך את ההסכם עם האלופה עד 2031. תנאיו יושוו לאלה של בוקאיו סאקה, שמרוויח 350 אלף ליש\"ט",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/04/08/B1NmLbQAyg/B1NmLbQAyg_0_155_2687_1513_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/worldsoccer/article/b1nvyphexg",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-12-08T11:35:38.000Z"
+        },
+        {
+          "title": "מזעזע: האתלטית האתיופית נרצחה בביתה - וגופתה הוחבאה מתחת למיטה",
+          "summary": "פרהיווט גססה בת ה-20, שזכתה במדליית ארד באליפות העולם עד גיל 20, נרצחה. בעלה, החשוד המרכזי בפרשה, נמצא מת לצד מכתב שבו הודה לכאורה במעשה",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/S1F4kuUlme/S1F4kuUlme_0_0_720_406_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/article/hy4oydleme",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-12-09T06:11:12.000Z"
+        },
+        {
+          "title": "אלון חזן תובע את ההתאחדות לכדורגל: דורש 588 אלף שקל בטענה שפוטר ללא שימוע",
+          "summary": "ב\"כלכליסט\" מפרסמים כי מאמן נבחרת ישראל לשעבר הגיש תביעה נגד ההתאחדות, בטענה שפוטר במרץ 2024 ללא שימוע, למרות שקיבל הבטחה להמשך העסקתו. בהתאחדות דוחים את הטענות: \"דרישה כספית מופרכת וחסרת כל בסיס\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2024/03/17/S1sASVVA6/S1sASVVA6_0_321_2378_1339_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/israelisoccer/article/hj1130ksl7e",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-12-08T14:08:56.000Z"
+        },
+        {
+          "title": "מכה להפועל חולון: אדאמה סאנוגו לא הורשה להיכנס לבולגריה - וחזר לישראל",
+          "summary": "הסנטר לא קיבל אישור כניסה לבולגריה בשל בעיית ויזה, ולמרות ניסיונות של המועדון ושל גורמים רשמיים בישראל ובבולגריה להסדיר את הנושא, כל הפניות נענו בשלילה",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/07/rkxN6tmEjMg/rkxN6tmEjMg_0_0_1200_676_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/israelibasketball/article/hyx8xqleqe",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-12-09T08:26:39.000Z"
+        },
+        {
+          "title": "הותר לפרסום: מרקו רקוניאץ' חשוד במעשה מגונה במטפל",
+          "summary": "בית המשפט התיר לפרסם את שמו של הכדורגלן, ששיחק העונה במכבי פ\"ת. המעסה הגיש נגדו תלונה במשטרה, בטענה כי הטריד אותו מינית וביצע בו מעשה מגונה במהלך טיפול. החקירה הסתיימה והתיק צפוי לעבור לפרקליטות",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/rkzCRoHgml/rkzCRoHgml_0_0_600_451_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/israelisoccer/article/hkpfcihgmx",
+          "source": "Ynet — ספורט",
+          "pubDate": "2026-12-08T16:26:21.000Z"
+        }
+      ]
+    }
+  ]
 }
