@@ -93,7 +93,7 @@ export async function getOrCreateSummary(link, env, todaysEdition) {
   }
 
   const prompt = buildSummaryPrompt({ title, teaser, articleText });
-  const summary = await generateText(prompt, { apiKey: env.GEMINI_API_KEY });
+  const summary = await generateText(prompt, { apiKey: env.GEMINI_API_KEY, timeoutMs: 50000 });
 
   const record = {
     title,
