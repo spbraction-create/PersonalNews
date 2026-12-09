@@ -167,6 +167,17 @@ async function main() {
 
   await reportFailures(failedColumns, edition.columns.length);
 
+  // כל הטורים נפלו (למשל קרדיט Gemini שנגמר, שגיאה 402): לא דורסים את הגיליון התקין של אתמול
+  // בקובץ ריק, ומכשילים את הריצה כדי שה-Action יהיה אדום ו-GitHub ישלח התראה. (נתפס ב-9.12.2026:
+  // חודשיים של גיליון ריק בלי שאף אחד ידע, כי הריצה הציגה ✓ ירוק.)
+  if (edition.columns.length === 0 && failedColumns.length > 0) {
+    console.log(
+      `::error title=הגיליון היומי ריק::כל ${failedColumns.length} הטורים נכשלו. הגיליון הקודם נשאר באתר. הסיבה הראשונה: ${failedColumns[0].error.slice(0, 200)}`
+    );
+    process.exitCode = 1;
+    return;
+  }
+
   await writeFile(EDITION_PATH, `${JSON.stringify(edition, null, 2)}\n`, "utf8");
 
   const existingWeekly = await readQueue(WEEKLY_QUEUE_PATH);
