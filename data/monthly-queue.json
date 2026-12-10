@@ -1,5 +1,500 @@
 {
-  "generatedAt": "2026-12-09T08:44:48.705Z",
+  "generatedAt": "2026-12-10T03:31:07.656Z",
   "note": "תור מצטבר לשער ירחון — נצרך ומתאפס על ידי scripts/edit-monthly.js.",
-  "items": []
+  "items": [
+    {
+      "title": "התפנית החדה שמתכננת ממשלת איזנקוט - וההיערכות לאירוע היסטורי ב-2033",
+      "link": "https://www.ynet.co.il/news/article/rk6crxwxqe",
+      "pubDate": "2026-12-09T20:59:13.000Z",
+      "summary": "לא רק מאבק בפשיעה הלאומנית ביו\"ש: ההסכמים הקואליציוניים חושפים גם כוונה אסטרטגית לאתחל מחדש את היחסים עם העולם הנוצרי בימים שבהם גם גדולי ידידיה של ישראל מותחים עליה ביקורת. שגריר \"נוצרים מאוחדים למען ישראל\": \"הושטת יד חשובה\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/B1DIH3hJXx/B1DIH3hJXx_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "גם בישראל דרושה רשות לחקירת השחיתות השלטונית",
+      "link": "https://www.mako.co.il/news-columns/2026_q4/Article-70063a71bc952a1026.htm",
+      "pubDate": "2026-12-09T09:19:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "התחקיר שחשף: כך סין מסייעת לאיראן לשקם את תעשיית הנשק",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-f76689b709952a1032.htm",
+      "pubDate": "2026-12-09T07:04:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "הפנסיה שלכם באמת מסודרת? כך נתקעות ההפקדות בדרך לחשבון שלכם",
+      "link": "https://www.ynet.co.il/economy/article/yokra14984672",
+      "pubDate": "2026-12-09T22:00:00.000Z",
+      "summary": "ניתוח של חברת הפינטק PielaPay, שעובדת עם אלפי מעסיקים, מצא יותר מ-100 סוגי שגיאות בתהליך ההפקדה, החל מ\"משהו השתבש\" בלי שום הסבר ועד דיווח שלא תואם את הפוליסה. רוב התקלות לא נובעות מטעויות הקלדה. הבעיה היא שמערכות המעסיקים וחברות הביטוח לא מסונכרנות, ולפעמים אף אחד לא שם לב",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/12/08/B1zRr0MEfbe/B1zRr0MEfbe_0_0_1000_667_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "כשאין בן משפחה מתאים: מי ימונה לייפוי כוח מתמשך?",
+      "link": "https://www.ynet.co.il/economy/article/hyrhcmplxx",
+      "pubDate": "2026-12-09T18:34:34.000Z",
+      "summary": "לפני שבוחרים מי ינהל את הכסף וידאג לטיפול, חשוב לבדוק התאמה, להסדיר את שכרו ולהיערך לכך שלא יוכל להמשיך. בכפוף לחוק אפשר לבחור חבר או איש מקצוע",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2022/04/11/Sk7iDEsb4q/Sk7iDEsb4q_0_6_1000_563_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "הדרך לעתיד כלכלי: כך תוכלו לבנות אסטרטגיית השקעה לטווח ארוך - המדריך המלא",
+      "link": "https://www.ynet.co.il/economy/interactive/wallstreet/article/sj5wcjpeql",
+      "pubDate": "2026-12-09T15:21:41.000Z",
+      "summary": "חולמים על עצמאות כלכלית אבל הולכים לאיבוד בין גרפים, מניות וכותרות כלכליות מלחיצות? הסוד האמיתי של משקיעים מצליחים אינו טמון בניסיון לתזמן את השוק או למצוא את המניה שתזנק מחר בבוקר, אלא בתכנון שיטתי, פיזור סיכונים והתמדה לאורך שנים. איך מגדירים מטרות פיננסיות, למה פיזור הוא החבר הכי טוב שלכם, ואיך \"תוכנית ההשקעה הקבועה\" של אינטראקטיב ישראל מאפשרת לכם להפוך את בניית ההון לתהליך אוטומטי ונטול רגשות? המדריך המלא שיעשה לכם סדר בדרך לעתיד כלכלי בטוח.",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/S1RaR1vlXx/S1RaR1vlXx_0_0_1200_674_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "אנשי השנה: השיעור שלא מלמדים אותנו - ההצלחה מתחילה מבפנים",
+      "link": "https://www.ynet.co.il/economy/article/sy4lxhie7g",
+      "pubDate": "2026-12-09T10:56:21.000Z",
+      "summary": "הוא גדל ביפו ג’, סיים שני תארים בכלכלה ומצא את עצמו בגיל 28 סובל בעבודה במשרד הייעוץ שבו עבד. סדנה אחת בת שלושה ימים לימדה את עופר לוי שהמפתח לכל הצלחה הוא היכולת לנהל את העולם הפנימי. מאז הקים את אתר הלימודים הגדול בישראל GOOL שסייע כבר ל-700,000 סטודנטים ותלמידי תיכון, והפך את קידום עולם ההתפתחות האישית לפרויקט חייו. מאת: סער לב",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/Bkb7mh8g7x/Bkb7mh8g7x_0_0_2271_1279_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "אנשי השנה: מחברת הנדסה מקומית לקבוצת ענק - \"אנחנו נכנסים לשנת 2027 עם מנופי צמיחה אדירים\"",
+      "link": "https://www.ynet.co.il/economy/article/r1ulghiemg",
+      "pubDate": "2026-12-09T10:52:12.000Z",
+      "summary": "נמרוד וייס, מנכ\"ל משותף בקבוצת גליל, חושף כיצד מעבירים חברה משפחתית לדור הבא, להיכן צועד עולם ההנדסה הישראלי, מדוע פרויקט ענק של 280 מיליון דולר ברואנדה הוא רק ההתחלה, למה לא צריך לפחד מבינה מלאכותית בעולם שבו חסרות ידיים הנדסיות, וכיצד הפכה החברה לאחת המובילות בארץ עם נוכחות גלובלית קבועה. מאת: סער לוי",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/ryLzMn8gXe/ryLzMn8gXe_0_69_1654_932_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "אנשי השנה: עסקה שמתחילה בהיכרות מקומית - אותו רחוב, אותו מספר חדרים. אז למה המחיר שונה?",
+      "link": "https://www.ynet.co.il/economy/article/skdhbh8lmx",
+      "pubDate": "2026-12-09T10:48:04.000Z",
+      "summary": "ניר פיינה, הבעלים של פיינה נכסים ותושב גליל ים, מסביר מה המספרים במודעות אינם מגלים, איך התמחות בשכונה אחת מסייעת לקונים ולמוכרים, ומדוע ליווי מקצועי כולל גם אמירת דברים שפחות נעים לשמוע. מאת: אורי גפן",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/B1iM11n8eXx/B1iM11n8eXx_0_436_1662_936_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "אנשי השנה: חוד החנית של ההתחדשות העירונית - כך צומחת אנגל אינווסט בלב הסערה של שוק הנדל\"ן",
+      "link": "https://www.ynet.co.il/economy/article/byzil38g7x",
+      "pubDate": "2026-12-09T10:44:02.000Z",
+      "summary": "מרט יודלביץ’, מנכ\"ל חברת אנגל אינווסט התחדשות עירונית, שתציין בשנה הבאה 20 שנה להיווסדה, מנתח את שוק הנדל\"ן התנודתי של השנים האחרונות, משרטט את הפתרונות האפקטיביים ביותר, מסביר מדוע החברה התרחבה גם לפריפריה, כיצד מתאימים את הבנייה לאופי האוכלוסייה ומגלה כיצד החלטה אחת מינפה את אנגל אינווסט. מאת: סער לוי",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/r1VQx2LlXe/r1VQx2LlXe_0_27_619_349_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "אנשי השנה: הנדסה בשירות הרפואה - \"אנחנו יודעים בדיוק איפה מטוס נמצא בשמיים. למה לא תמיד יודעים איפה מכשיר נמצא בתוך הריאה?\"",
+      "link": "https://www.ynet.co.il/economy/article/rkzsjj8gme",
+      "pubDate": "2026-12-09T10:24:17.000Z",
+      "summary": "ההדמיה כבר מזהה נגע זעיר בריאה, אבל לראות אותו לא אומר שאפשר להגיע אליו ולדגום אותו. לימור פריגן, בוגרת הנדסה כימית מהטכניון ובעלת MBA, הקימה עם יניב קירמה את LumenGuides - המפתחת מערכת ניווט רובוטית ברונכוסקופית מולטי-סנסורית להגעה לנגעים קטנים והיקפיים ולביצוע ביופסיה, ללא קרינה במהלך הניווט. מאת: אורי גפן",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/ryUIsoLlQx/ryUIsoLlQx_1_703_1772_998_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "אנשי השנה: הבית בל\"ב רעננה - \"גם לצעירים עם מוגבלויות קשות יש זכות לחיות בקהילה\"",
+      "link": "https://www.ynet.co.il/economy/article/syyvcj8l7x",
+      "pubDate": "2026-12-09T10:19:23.000Z",
+      "summary": "מזה 35 שנה מטפלת ישראלה רינגהאם-לוי בבנה טומי, המתמודד עם מוגבלות שכלית קשה ואפילפסיה. כעת היא מובילה את הקמתו של בית יוצא דופן ברעננה, שיאפשר לצעירים עם מוגבלויות קשות וסיעודיים לחיות בקהילה, סמוך למשפחותיהם, במקום במוסדות מרוחקים. מאחורי היוזמה עומדים הורים שמבקשים להבטיח לילדיהם עתיד בטוח, גם כשכבר לא יוכלו לטפל בהם בעצמם. הבנייה בעיצומה, והעמותה עושה כעת מאמץ לגייס את הסכום החסר להשלמתה. מאת: אורי גפן",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/SJeIci8xme/SJeIci8xme_0_476_2000_1126_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "\"מי שפותח בשבת שם שלט אין כניסה לחצי מהעם\"",
+      "link": "https://www.ynet.co.il/economy/article/hjo1lcixxx",
+      "pubDate": "2026-12-09T10:18:35.000Z",
+      "summary": "רונן גנון שוקל לפתוח מחדש את איי די דיזיין, למכור מכוניות באוטו דיפו ובתים ניידים באייס. \"אייס תהפוך לקוסטקו הישראלית\". על הסגירה בשבת הוא אומר: \"אם מולטי ריטייל הפסידה כסף, זה בגלל שהיא פתחה בשבת\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/BJJJ3qLl7l/BJJJ3qLl7l_0_0_3000_1689_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "אנשי השנה: כשחלום הפנסיה - הופך למאבק",
+      "link": "https://www.ynet.co.il/economy/article/s1xyyoug7g",
+      "pubDate": "2026-12-09T10:13:25.000Z",
+      "summary": "עו\"ד ירון טבצ’ניק מציע לחוסכי הפנסיה לא להסתמך על הנחות שגויות ולהעמיק כדי לא למצוא עצמם מול שוקת שבורה ברגע הקריטי. עם ניסיון של 25 שנה, הוא מסביר מדוע גם לחוסך יש אחריות על עתידו הכלכלי ועל הצורך החיוני להתייעץ עם מי שמבין בכך כלכלית ומשפטית. מאת: אורי גפן",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/HyHoOoUeXx/HyHoOoUeXx_1_81_945_532_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "אנשי השנה: האדם שמאחורי המכונה - \"ישראל צריכה להיות מעצמה בהכשרת כוח אדם טכנולוגי\"",
+      "link": "https://www.ynet.co.il/economy/article/hks1djlemg",
+      "pubDate": "2026-12-09T10:07:55.000Z",
+      "summary": "יעקב דור, מנכ\"ל המכללה הטכנולוגית להנדסאים באר שבע ומרכז פורום המכללות הטכנולוגיות הארצי, נאבק במשך שנים לטובת הכרה בחשיבות החסינות הטכנולוגית והחברתית של המדינה. כעת הוא מסמן יעדים משמעותיים: הקמת מועצה להשכלה טכנולוגית גבוהה והשוואת מעמד לימודי הנדסאי כשווי ערך לתואר אקדמי. סיפורו של הצעיר שעלה לארץ ושינה את התפיסה הטכנולוגית בישראל. מאת: סער לוי",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/SkKjPoUxXx/SkKjPoUxXx_1_321_1181_665_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "אנשי השנה: נחישות משפטית. חשיבה עסקית. גישה אנושית - \"מעולם לא פחדתי להתעמת כשמשהו נכון או צודק\"",
+      "link": "https://www.ynet.co.il/economy/article/rjs88olx7x",
+      "pubDate": "2026-12-09T10:03:42.000Z",
+      "summary": "מה עושים כשבעלי מניות מסתכסכים ושותפויות מתפרקות? כיצד נאבקים על זכויות הלקוח בלי לפגוע בעסק שבנו יחד? עו\"ד יעקב בטש, מייסד משרד עורכי דין בטש ושות’, המשלב משפט וכלכלה, מספר על ניהול סכסוכים מסחריים בקור רוח, על היתרון שבשילוב משפט וכלכלה, על חלומו הגדול וגם מה צופן לנו העתיד העסקי. מאת: אורי גפן",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/SkZ58oUemg/SkZ58oUemg_0_476_2000_1126_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "אנשי השנה: כבר לא \"רק\" ענקית גנריקה עולמית - טבע ממציאה את עצמה מחדש כחברת ביופארמה בהילוך גבוה",
+      "link": "https://www.ynet.co.il/economy/article/syqo4ollme",
+      "pubDate": "2026-12-09T09:53:56.000Z",
+      "summary": "יוסי אופק, מנכ\"ל טבע ישראל ומנהל אשכול מדינות אפריקה, המזרח התיכון ואוקראינה, מספר בגאווה על המהפך הדרמטי של טבע, שמציגה בשנים האחרונות צמיחה מרשימה ו-\"צנרת\" של תרופות חדשניות הנמצאות בשלבים מתקדמים של פיתוח, שהחזירו את אמון חברות דירוג האשראי, האנליסטים והמשקיעים בחברה. עכשיו הוא מנתח את התפנית החדה שהובילה להצלחה, ההתמקדות בתרופות חדשניות והדחיפה שנותנת החברה לסטארט אפים ישראלים לצד המחויבות לשיקום החוסן הנפשי של החברה הישראלית. מאת: סער לוי",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/Hk1GVjLl7l/Hk1GVjLl7l_1_191_3000_1689_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "אנשי השנה: מקדימים תרופה - \"כמו שמדברים על ביטחון תזונתי, צריך לדבר גם על ביטחון תרופתי\"",
+      "link": "https://www.ynet.co.il/economy/article/hkqczj8xxg",
+      "pubDate": "2026-12-09T09:43:58.000Z",
+      "summary": "חברים לרפואה החלה כמיזם קטן והפכה לארגון הגדול בישראל לסיוע בתרופות. כיום היא מסייעת לאלפי חולים בישראל לקבל תרופות שידם אינה משגת, כולל כאלה שאינן בסל הבריאות. המנכ\"ל ברוך ליברמן, שייסד את העמותה יחד עם הרב יחיאל לנדמן ז\"ל, מספר כיצד עובד המערך הלוגיסטי שמספק תרופות ללא תשלום למאות אלפי אנשים, כיצד כל אחד מאיתנו יכול להיות המזור לאדם אחר, ומסביר: \"לא ייתכן שאדם ימות כי אין לו כסף לתרופה\". מאת: אורי גפן",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/rkEbzjIl7e/rkEbzjIl7e_1_108_1772_998_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "אנשי השנה: כמו אוויר לנשימה - לשלוט על האסתמה בגיל צעיר",
+      "link": "https://www.ynet.co.il/economy/article/h1cieiulqx",
+      "pubDate": "2026-12-09T09:39:14.000Z",
+      "summary": "פרופ’ בנימין וולוביץ מאמין שחולה האסתמה יכול לנהל את חייו במקום שהמחלה תנהל אותו. כדי שזה יקרה, יש צורך בזיהוי מוקדם של המחלה, מעורבות וטיפול של ההורים והיכרות עם תסמיני המחלה. עם ניסיון ומחקר של מעל 50 שנה, הוא מסביר את הצורך לקרוא למחלה בשם אסתמה של ילדים ולא בשמות \"אחרים\", ואיך משתלב המחקר עם הידע המעשי שלו במטרה לאפשר חיים טובים יותר לחולה. מאת: אורי גפן",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/Byc3xjLxQg/Byc3xjLxQg_0_0_1890_1225_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "הונאות ה-AI שגונבות מיליארדים מהציבור",
+      "link": "https://www.mako.co.il/news-money/tech12/Article-df76b726a3752a1026.htm",
+      "pubDate": "2026-12-09T04:30:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "פי 2.7 מהממוצע: היעד שבו הישראלים מוציאים הכי הרבה כסף",
+      "link": "https://www.ice.co.il/tourism/news/article/1140871",
+      "pubDate": "2026-12-09T22:43:48.000Z",
+      "summary": "נתוני הצריכה של מטיילים ישראלים בחו\"ל, מחדדים את השינויים בהרגלי הנסיעות של השנה החולפת. תאילנד מובילה את עשרת היעדים הפופולריים, כשאחריה יוון, הונגריה, יפן (שמובילה בהוצאה הממוצעת לאדם), איטליה, ארה\"ב, איחוד האמירויות, קפריסין, בריטניה ווייטנאם",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_429/rsz_615_346_12ice19112023.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "כמה שעות עבדה שרה נתניהו? המספרים מאחורי המשרה נחשפים",
+      "link": "https://www.ice.co.il/research/news/article/1140893",
+      "pubDate": "2026-12-09T21:22:34.000Z",
+      "summary": "כחצי שנה לאחר שסיימה את עבודתה כפסיכולוגית נחשפים נתונים נוספים על העסקתה של שרה נתניהו בעיריית ירושלים. השוואה בין השנים מגלה תמונה מורכבת יותר מכפי שנדמה",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_638/rsz_615_346_09599.jpg.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "רגע, גרבר עושים גם בגדים?",
+      "link": "https://shivuk.me/meet/oneonone/40441",
+      "pubDate": "2026-12-09T14:10:07.000Z",
+      "summary": "לפני כשלוש שנים, במהלך ביקור בניו יורק, נכנסה לבנת לביא לסניף של Target בחיפוש אחר מתנה לאחותה שעמדה ללדת. בין מדפי בגדי התינוקות משכה את תשומת ליבה קולקציה של בגדי גוף בגווני פסטל, שעליה התנוסס לוגו מוכר במיוחד – התינוק של גרבר. ״הסתכלתי על זה ואמרתי לעצמי: מה, גרבר עושים בגדי תינוקות? כשהגעתי לארץ והבאתי את המתנה לאחותי, היא הגיבה בדיוק באותה צורה״, מספרת לביא. ההפתעה הכפולה הזו הפכה להזדמנות עסקית. איך קורה שמותג שנהנה ממודעות כל כך גבוהה בקרב הורים בישראל, מחזיק בקטגוריית מוצרים שלמה שהצרכן ",
+      "image": "https://shivuk.me/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-11-48-52-768x576.webp",
+      "source": "מנהלי שיווק מצייצים",
+      "sourceUrl": "https://shivuk.me",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "Read All of ADWEEK’s OpenAI Coverage from 2026",
+      "link": "https://www.adweek.com/media/read-all-of-adweeks-openai-coverage-from-2026/",
+      "pubDate": "2026-12-09T09:16:57.000Z",
+      "summary": "ADWEEK's 2026 coverage of OpenAI's ad push, from the first pilot to Madison Avenue deals, executive hires and an IPO filing.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "The 10 Biggest Brand Controversies of 2026: Neutrogena, Novig, Target & More",
+      "link": "https://www.adweek.com/brand-marketing/the-10-biggest-brand-controversies-of-2026-neutrogena-novig-target-more/",
+      "pubDate": "2026-12-09T06:00:00.000Z",
+      "summary": "From marketing missteps to product recalls, these brand stumbles defined the year.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "Dune: Part Three ends the trilogy in breathtaking form",
+      "link": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+      "pubDate": "2026-12-09T22:00:00.000Z",
+      "summary": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two made Paul Atreides' universe feel like prime examples of what is captivating about classic cinema. Dune: Part Three is an even more intricate and enthralling movie than its predecessors. At times, it can be difficult to follow all of the threads that Villeneuve is ",
+      "image": null,
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "AI’s Jevons paradox may be losing steam",
+      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "pubDate": "2026-12-09T20:04:30.000Z",
+      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+      "image": null,
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+      "link": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+      "pubDate": "2026-12-09T19:50:20.000Z",
+      "summary": "CAPE CANAVERAL, Fla.—The chief executive of Blue Origin, Dave Limp, carefully led a handful of reporters through Launch Complex-36A on Tuesday afternoon. We stepped gingerly through construction hazards at the launch site where, a little more than six months ago, the largest rocket explosion in US history destroyed the New Glenn launch vehicle and much of its pad infrastructure. Today the revamped site is unrecognizable from the accident's grisly aftermath. It had the controlled chaos of a busy ",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945-1152x648.jpeg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "pubDate": "2026-12-09T19:11:57.000Z",
+      "summary": "Most dog breeds we know today were formalized in the 19th century, first in Britain and then across Europe. Kennel clubs started demanding that dogs not only do a job, but also look the part. A deer-hunting dog suddenly had to be a certain height, have a certain coat color, and look nearly identical to every other dog of its kind. To get there, breeders crossed lineages freely and rarely kept track of what they mixed. \"It became very confusing, and there are no really reliable records describing",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238018189-1152x648.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "pubDate": "2026-12-09T15:01:11.000Z",
+      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+      "image": null,
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+      "link": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
+      "pubDate": "2026-12-09T12:00:04.000Z",
+      "summary": "Access to a vast array of music has never been easier, with numerous streaming services offering over 100 million songs to anyone within reach of a Wi-Fi connection or a cell tower for about $13 a month. But sales of physical media are increasing, too, particularly for the outdated yet beloved vinyl record. Let’s face it: Storing audio as microscopic grooves on a 12-inch-diameter slab of modified dinosaur juice isn’t exactly rational . Vinyl records take up a considerable amount of space compare",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_6145-1152x648.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "pubDate": "2026-12-09T11:30:00.000Z",
+      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQRxRqvETkLk5RdYeVQAySzpiv4gKKNQPGYgtTZ4A4Yg1QfksbeISaCIlIQjMLTNsUtVDGEqpcTbcX3C_rmD9eEIilp0n7wPgozlKKbODmOXVJsx-IgzXVSsnqXUymOLxogv1ZkxMiR-twTBoi-wURRIGsSZk3br1L5kkMRJS9plVmVyV6T1OXHBVfuUg/s1600/breach.png",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "תעשיית הדיפנס-טק מגייסת: מהם התפקידים הכי מבוקשים כרגע?",
+      "link": "https://www.geektime.co.il/the-future-of-defense-tech-in-the-ai-era-webinar-22122026/",
+      "pubDate": "2026-12-09T10:02:10.000Z",
+      "summary": "הזדמנויות מקצועיות חדשות בתעשייה (צילום: Dreamstime) עולם ה-Defense Tech עובר שינוי משמעותי. האיומים הביטחוניים משתנים במהירות, טכנולוגיות AI נכנסות לתחומים שבעבר נשענו על מערכות מסורתיות, והגבול בין הייטק אזרחי לטכנולוגיות ביטחוניות הולך ומיטשטש. אחד התחומים המסקרנים ביותר הוא הגנה מפני רחפנים, או Counter-UAS, שבו אתגרים מבצעיים מורכבים דורשים שילוב של סייבר, עיבוד אותות, תקשורת, תוכנה וניהול מוצר חדשני. כל אלה יוצרים ביקוש למומחים בתחומי תוכנה, סייבר, תקשורת, אלגוריתמים ו-AI, ופותחים הזדמנויות",
+      "image": null,
+      "source": "גיקטיים",
+      "sourceUrl": "https://www.geektime.co.il",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "בדקנו את משקפי מטא החדשים של ריי-באן - והסמארטפון עדיין מנצח",
+      "link": "https://www.mako.co.il/nexter-reviews/Article-109f430a1d552a1032.htm",
+      "pubDate": "2026-12-09T06:49:00.000Z",
+      "summary": "חברת אירוקה החלה לייבא את המשקפיים החכמים של מטא, מה שאפשר לנו לבדוק את הדור החדש שלהם. צילום חד, שמע מוצלח ומצלמה שקשה יותר להבחין בה: דור ה-Gen 3 מציע בעיקר ליטושים, בלי לחדש הרבה מהדור הקודם. במחיר שמתחיל ב-1,590 שקל, קשה להמליץ על שדרוג מהדגם הקודם, אבל אם אתם מחפשים משקפיים חדשים - אולי זה בשבילכם",
+      "image": "https://img.mako.co.il/2026/12/08/AutoCms_357A8B819_autoOrient_a.jpg",
+      "source": "mako / N12 — דיגיטל (Nexter)",
+      "sourceUrl": "https://www.mako.co.il/nexter",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "שלושה דורות של הישגים: המשפחה המיוחדת שבה הספורט עובר בתורשה",
+      "link": "https://www.ynet.co.il/sport/article/hjc2zrpeql",
+      "pubDate": "2026-12-09T23:30:00.000Z",
+      "summary": "הסבא ניצח את איראן בטהרן והעלה את ישראל לאליפות העולם בכדורמים, האבא בחן את גבולות הסיבולת בתחרות איש הברזל בהוואי, והנכדה הניפה גביע כקפטנית נבחרת הנערות בכדורסל. שלושה דורות במשפחת קניץ מספרים איך גדלים בבית של ספורטאים הישגיים בלי להרגיש מחויבים לשחזר את ההצלחות של ההורים",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/r1m47SDl7e/r1m47SDl7e_0_297_1793_1010_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "אגרוף הברזל של קסטרו: האיש שהפך את קובה למעצמה אולימפית",
+      "link": "https://www.ynet.co.il/sport/article/rjjegarxxg",
+      "pubDate": "2026-12-09T14:05:57.000Z",
+      "summary": "כילד הוא ציחצח את נעליהם של תיירים אמריקאים, וכמאמן חינך את גדולי המתאגרפים בקובה לוותר על מיליוני דולרים למען המולדת. אלסידס סגארה, שהלך לעולמו בגיל 90, שילב בין שיטות האימון הסובייטיות לקצב הקובני, הוביל את חניכיו ל-47 מדליות אולימפיות והפך את הזירה לחלון הראווה של המהפכה הקומוניסטית. אלא שלנאמנות הזאת היה גם מחיר כבד",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/HkO2F0Slmx/HkO2F0Slmx_0_274_2003_1128_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "\"אם היה איתנו, הוא היה אחד המאמנים הבכירים\": הטורניר המרגש לזכרו של עידן",
+      "link": "https://www.ynet.co.il/sport/israelibasketball/article/bykdztugql",
+      "pubDate": "2026-12-09T11:57:46.000Z",
+      "summary": "עידן רוכין ז\"ל, ששיחק בילדותו במכבי ירושלים ובהמשך אימן במחלקת הנוער של הפועל ירושלים, נפטר מסרטן מעט לפני שמלאו לו 21. ארבע קבוצות ילדים השתתפו השבוע בטורניר שייסד אביו ירון לזכרו. מכבי רחובות גברה בגמר על הפועל עמק יזרעאל, ועמית ליבני נבחר למצטיין הטורניר",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/rko011TUgml/rko011TUgml_0_220_1600_901_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "בלעדי | לורנזו בראון: \"כבר שקלתי לפרוש. בירושלים חזרתי ליהנות מכדורסל\"",
+      "link": "https://www.ynet.co.il/sport/article/b1dtctrlql",
+      "pubDate": "2026-12-09T08:00:26.000Z",
+      "summary": "הכעס על פנאתינייקוס (\"עתמאן? אי אפשר לדבר איתו\"), רגע השפל במילאנו (\"נפצעתי ואמרו לי: 'אם לא תשחק, אפשר להיפטר ממך'\"), הבחירה לגור בת\"א (\"אשתי מכירה פה את כולם, אין לי בעיה לנהוג הרבה\") וההערכה לסשה אוברדוביץ' (\"יצר אצלנו מנטליות מנצחת\"). כוכב הפועל ירושלים לורנזו בראון פותח הכל וסוגר כמה חשבונות: \"היו אנשים שרצו שאאבד את זה, אבל הקארמה תמיד חוזרת לנשוך אותך מאחור\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/rktHCaHgXl/rktHCaHgXl_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    }
+  ]
 }
