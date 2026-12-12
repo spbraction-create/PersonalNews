@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T03:28:40.438Z",
+  "generatedAt": "2026-12-12T03:27:02.178Z",
   "note": "תור מצטבר לשער ירחון — נצרך ומתאפס על ידי scripts/edit-monthly.js.",
   "items": [
     {
@@ -801,6 +801,279 @@
       "pubDate": "2026-12-10T15:05:21.000Z",
       "summary": "גם חמש שנים אחרי הפרידה מהכוכב הפורטוגלי, יובנטוס – יריבת הפועל באר־שבע הערב (19:45) – עוד לא התאוששה מההרפתקה שריסקה אותה כלכלית ומקצועית",
       "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2022/09/19/SkztXM811i/SkztXM811i_0_16_1024_577_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "זוכי דירה בהנחה הופתעו: הדרך של הקבלן להקפיץ את מחיר",
+      "link": "https://www.mako.co.il/news-money/real_estate/Article-5f94a20cc2462a1032.htm",
+      "pubDate": "2026-12-11T08:37:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "Callen’s Renan Molin Designs Campaigns and Backpacks",
+      "link": "https://www.adweek.com/agencies/callens-renan-molin-designs-campaigns-and-backpacks/",
+      "pubDate": "2026-12-11T15:02:29.000Z",
+      "summary": "The Austin agency's head of art also designs the accessories and clothes of his atelier Beatnik & Sons.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "הקול של ימי שישי: כך הפך שדר ערוץ הספורט שי נובלמן לכוכב רשת",
+      "link": "https://www.ice.co.il/social/news/article/1141101",
+      "pubDate": "2026-12-11T14:25:15.000Z",
+      "summary": "דווקא ממגרשי הליגה הלאומית וליגה א', שדר ערוץ הספורט שי נובלמן הפך לתופעה בטיקטוק. קטעים משידוריו זוכים לאהדה רבה, והצופים כבר קוראים: תנו לו לשדר את ליגת האלופות",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_639/rsz_615_346_צילום מסך 2026-12-11 142057.png",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "ג'ף בזוס נכנס לליברפול: מה באמת מושך את עשירי העולם בכדורגל?",
+      "link": "https://www.ice.co.il/sport_news/news/article/1140996",
+      "pubDate": "2026-12-11T13:03:01.000Z",
+      "summary": "מייסד אמזון, אדוארדו סברין ומשפחת מיטאל מצטרפים לקונסורציום שמשקיע כ־2 מיליארד ליש\"ט ב־38% מליברפול לפי שווי של 5.3 מיליארד ליש\"ט: המהלך חושף איך הכסף הגדול מסתכל על הכדורגל – ואיפה עובר הגבול מול האוהדים",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_637/rsz_615_346_215207122026.png",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "Why Ulta Beauty Is Leading With a Human AI Strategy ft. Kelly Mahoney",
+      "link": "https://www.adweek.com/brand-marketing/why-ulta-beauty-is-leading-with-a-human-ai-strategy-ft-kelly-mahoney/",
+      "pubDate": "2026-12-11T12:30:38.000Z",
+      "summary": "Plus, why TikTok Shop made more sense when Ulta stopped treating it like a distribution channel.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "כמה מוציא ישראלי ביום בקפריסין? 52% יותר מתייר בריטי",
+      "link": "https://www.ice.co.il/tourism/news/article/1141086",
+      "pubDate": "2026-12-11T11:41:39.000Z",
+      "summary": "בחופשה של ארבעה ימים, הפער בין זוג ישראלי לזוג בריטי מגיע לכ-527 אירו לפי נתוני ספטמבר. מה הישראלים אוהבים לקנות ולמי יצאה בסוף חופשה יקרה יותר?",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_634/rsz_615_346_164452211202852.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "נקודת הזהב היהודית הטמונה בכל יהודי ויהודייה | פרשת השבוע",
+      "link": "https://www.ice.co.il/judaism/news/article/1141085",
+      "pubDate": "2026-12-11T11:36:11.000Z",
+      "summary": "נכד שהצביע לליברמן וסבא שהזדעזע מהממשלה החדשה: מה הקשר בין קואליציית המשרתים, נבואות החורבן ומנורת החנוכה, ומה מתגלה בעם ישראל דווקא ברגעי המשבר הגדולים ביותר?",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_639/rsz_615_346_34555555.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "Mythical’s Jacob Moncrief: ‘We’re Getting the Same RFPs as Major Digital Publishers’",
+      "link": "https://www.adweek.com/media/mythicals-jacob-moncrief-were-getting-the-same-rfps-as-major-digital-publishers/",
+      "pubDate": "2026-12-11T11:25:18.000Z",
+      "summary": "A version of this story was originally published in On Background with Mark Stenberg, a free weekly newsletter that explores the key themes shaping the media industry. You can sign [&hellip;]",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+      "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "pubDate": "2026-12-11T22:44:19.000Z",
+      "summary": "From hefty hospital bills to pricey prescription drugs and skyrocketing insurance premiums, Americans struggled to afford healthcare this year—and CEOs of healthcare companies continued to amass stunning wealth. An analysis published by Stat on Friday found that in fiscal year 2025, CEOs of 237 top health care companies made an average of $17 million, up from an average of $14.3 million in 2024, marking a 19 percent increase in their compensation. Among the CEOs, 96 made at least $10 million and",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-1152x648.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "pubDate": "2026-12-11T21:30:00.000Z",
+      "summary": "Don’t buy one unless you can see the “EX” label on the card and package. | Image: Cameron Faulkner / The Verge Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase in transfer speeds over regular microS",
+      "image": null,
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+      "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+      "pubDate": "2026-12-11T19:25:36.000Z",
+      "summary": "Delivery drones are dropping off thousands of Amazon and Walmart packages every day in a growing number of US neighborhoods. But the scale and impact of these operations can be difficult to grasp, even as some residents complain of noise disturbances likened to flying lawnmowers or leaf blowers. That big picture could become clearer after the Federal Aviation Administration received a record number of drone noise complaints in 2026. Some people have even begun building their own drone detectors ",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Prime-Air-MK30-drone-dropping-package-1152x648.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
+      "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+      "pubDate": "2026-12-11T18:13:47.000Z",
+      "summary": "Yesterday, we published a review of the Rivian R2 , an excellent new midsize electric SUV. However, I knew my take—that the R2 is a very strong rival for the BMW iX3 —would draw plenty of flak, and for one reason: The R2 doesn't support Apple CarPlay. CarPlay was announced in 2014 , promising to bring the familiar apps and services of our smartphones to the car's infotainment screen. Native infotainment interfaces had earned a poor reputation, so the appeal of a regularly updated platform with a",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2027-Rivian-R2-23-of-30-1152x648-1797007525.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
+      "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+      "pubDate": "2026-12-11T16:25:10.000Z",
+      "summary": "Credit: Lowlands Science/CC-BY 4.0 Credit: Lowlands Science/CC-BY 4.0 It's common wisdom that mosquitoes seem to swarm around certain people more than others. If you are among the unlucky group who are irresistible to the tiny bloodsuckers, take heart: scientists are on the case, trying to identify what factors are most attractive to mosquitoes. According to a new paper published in the journal PLOS Neglected Tropical Diseases, those factors include beer-drinking, cannabis-use, sharing a bed, an",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/mosquito1-1152x648-1796664032.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "pubDate": "2026-12-11T15:01:11.000Z",
+      "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
+      "image": null,
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "pubDate": "2026-12-11T12:40:00.000Z",
+      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgpo42tsZt0MMTFKzUF27Uy1hMHsEg2AcZO3FqiwnoOIrLsfiZp37W4eOOkCnZaru9ZHDAThfhIKUYEWrmXLffZUr6bTuzRDdAQp7clMElq65aYRcz3dz3pbvL-GnzPEZ2qrJKI-MQctbpYXRdgRmrQqQPBhd1v74mUu6iwScTm2AyEP8mmUayYStJHgo/s1600/pentera.jpg",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "אלבום מהטיול בלי לסנן אפילו תמונה אחת: הכלי שיחסוך לכם שעות של עבודה",
+      "link": "https://www.mako.co.il/nexter-news/Article-8a99bcae41052a1032.htm",
+      "pubDate": "2026-12-11T05:00:00.000Z",
+      "summary": "בכל פעם שאנחנו חוזרים מחו\"ל אנחנו מבטיחים לעצמנו שהפעם באמת נכין אלבום, אבל פעם אחר פעם אלפי התמונות שצילמנו נשארות בסופו של דבר בטלפון ובמחשב. אחרי שלוש שנים שבהן חיכו לו אלפי תמונות מהטיול באיסלנד, תמיר גור מצא דרך יצירתית להיעזר ב-AI כדי להוריד את המשימה הזאת מהראש, ועל הדרך הפך את הפתרון למיזם שיאפשר גם לכם לעשות את זה בקלות",
+      "image": "https://img.mako.co.il/2026/12/07/AutoCms_804AD096E_autoOrient_a.jpg",
+      "source": "mako / N12 — דיגיטל (Nexter)",
+      "sourceUrl": "https://www.mako.co.il/nexter",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "לא מחכים לאקזיט: כך שוק הסקנדרי הופך עובדי הייטק למיליונרים",
+      "link": "https://www.mako.co.il/nexter-news/Article-1f2ececf0f132a1032.htm",
+      "pubDate": "2026-12-11T04:00:00.000Z",
+      "summary": "חברות הטכנולוגיה נשארות פרטיות שנים ארוכות יותר, והתחרות על עובדי AI וסייבר מול ענקיות הטק מתעצמת. התוצאה: עסקאות סקנדרי שבהן עובדים מוכרים מניות קיימות למשקיעים והופכים למיליונרים עוד לפני ההנפקה. מנכ\"ל פלטפורמת Elephant מסביר איך זה עובד ולמה לא כולם יכולים לממש",
+      "image": "https://img.mako.co.il/2026/12/01/AutoCms_59950DD26_autoOrient_a.jpg",
+      "source": "mako / N12 — דיגיטל (Nexter)",
+      "sourceUrl": "https://www.mako.co.il/nexter",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "עזב תפקיד בכיר בגוגל, ויתר על משקיעים – ומגלגל עשרות מיליוני דולרים",
+      "link": "https://www.mako.co.il/nexter-news/Article-404c32ab7c052a1032.htm",
+      "pubDate": "2026-12-11T04:00:00.000Z",
+      "summary": "יונתן ירקוני (39), לשעבר אחראי מכירות ה-AI בגוגל, הקים עם חברו מהצבא גיא מליאר את חברת ארצ'ר (Archer) – שמטמיעה סוכני בינה מלאכותית בארגונים כמו מובילאיי, סולאראדג' ו-AT&T. בריאיון ל-mako הוא מסביר למה החליטו לוותר על גיוס הון חיצוני, איך החברה צמחה פי 3 בכל שנה, ומדוע מפתחים הופכים לאנשי מוצר",
+      "image": "https://img.mako.co.il/2026/12/07/AutoCms_16FD5C3D5_autoOrient_a.jpg",
+      "source": "mako / N12 — דיגיטל (Nexter)",
+      "sourceUrl": "https://www.mako.co.il/nexter",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "לא רק מדליות: שבע משימות לשר הספורט החדש | תוכן גולשים",
+      "link": "https://www.ynet.co.il/sport/article/skwvnadgqe",
+      "pubDate": "2026-12-11T14:00:00.000Z",
+      "summary": "המהפכה האמיתית בספורט הישראלי לא צריכה להתחיל באצטדיונים הגדולים, אלא בגני הילדים, בבתי הספר ובמגרשים השכונתיים. לשר הנכנס יש הזדמנות לשנות את סדר העדיפויות ולבנות תרבות ספורט שתשרת לא רק את האלופים הבאים, אלא את החברה כולה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/r1b1WjlnyXl/r1b1WjlnyXl_0_0_2560_1416_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "בלי פילטרים ובלי חשבון: הכוכבת הגדולה של הטניס העולמי",
+      "link": "https://www.ynet.co.il/sport/article/s1ne6wnxme",
+      "pubDate": "2026-12-11T10:00:15.000Z",
+      "summary": "היא מרסקת מחבטים, מגיעה לטקסים בלבוש נועז, מככבת על שער \"ווג\" ולא חוששת להתעמת עם הקהל. אפילו ההפסד לניק קיריוס ב\"קרב המינים\" לא גרם לה להוריד פרופיל. בזמן שעולם הספורט עדיין מתקשה להכיל נשים מוחצנות, יצריות ושאפתניות, ארינה סבאלנקה מסרבת לשחק לפי הכללים – וזאת בדיוק הסיבה שהיא כוכבת כל כך גדולה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/07/HyIhKIExmx/HyIhKIExmx_0_191_2000_1126_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "כבר לא עומד על הקו: שחקן שדה עם כפפות | תוכן גולשים",
+      "link": "https://www.ynet.co.il/sport/article/ryr8e18xmx",
+      "pubDate": "2026-12-11T05:00:00.000Z",
+      "summary": "פעם הספיקו רפלקסים טובים, זינוקים מרהיבים ושליטה ברחבה כדי להפוך לשוער גדול. היום, בעידן הלחץ הגבוה והנעת הכדור מאחור, מועדוני הצמרת מחפשים שחקן מסוג אחר לגמרי, שנדרש לא רק למנוע שערים אלא גם לבנות התקפות. אלא שלקדמה הטקטית יש גם מחיר. גם לכם יש מה להגיד? שלחו לנו טורים לכתובת: kick@ynet.co.il",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/01/04/HyVpkQ9wVZl/HyVpkQ9wVZl_0_0_3000_1660_0_medium.jpg",
       "source": "Ynet — ספורט",
       "sourceUrl": "https://www.ynet.co.il/sport",
       "columns": [
