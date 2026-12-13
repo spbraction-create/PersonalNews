@@ -1,422 +1,351 @@
 {
-  "generatedAt": "2026-12-12T03:20:59.625Z",
+  "generatedAt": "2026-12-13T03:20:54.406Z",
   "columns": [
     {
       "column": 1,
       "name": "חדשות / אקטואליה",
-      "brief": "חילופי השלטון בישראל עומדים במוקד עם כניסתו של גדי איזנקוט לתפקיד ראש הממשלה לאחר פגישת חפיפה עם בנימין נתניהו. נשיא ארצות הברית, דונלד טראמפ, בירך על המהלך, ציין כי הגיע הזמן לסיום כהונת נתניהו והזמין את איזנקוט לבית הלבן, בעוד שגריר ישראל בוושינגטון, יחיאל לייטר, הודיע על התפטרותו. במקביל, המתיחות הפוליטית מתגברת לקראת הפגנות מוצאי שבת בתל אביב, שם ייערכו מחאות נגדיות של תומכי נתניהו מול משפחות נפגעי שבעה באוקטובר. \n\nבממשלה החדשה נרשמים שינויי מדיניות מידיים: שר הביטחון אביגדור ליברמן החזיר את השימוש בצווי מעצר מנהליים ביהודה ושומרון, והציף את המחסור בכוח אדם בצה\"ל לצד ההיערכות מול איראן. במקביל, שר החוץ יאיר לפיד הפך את החלטות קודמו והזמין לביקור את שרת החוץ של האיחוד האירופי, קאיה קאלאס. ברקע, השופטים בדימוס אסתר חיות ועוזי פוגלמן סומנו כמועמדים לראשות ועדת החקירה הממלכתית.\n\nבזירה הבין-לאומית, המלחמה באוקראינה החריפה עם חיסול גנרל בכיר במכונית תופת בקייב ועשרים הרוגים מפגיעת טיל באוטובוס בזפוריז'יה, לצד מסיבת עיתונאים מרתונית של ולדימיר פוטין. בארצות הברית, מאבטח נרצח במרכז אסלאמי במילווקי בידי חמוש שענד צלב קרס וחוסל בזירה, ובבריטניה נפתחה בדיקה בעקבות פרצת אבטחה רחבת היקף שחשפה פרטי דרכונים של מאות אלפי בני אדם, בהם בכירים ומפורסמים.",
+      "brief": "במוקד העשייה הממשלתית בישראל, הממשלה צפויה לאשר ביום שני את הקמת ועדת החקירה הממלכתית לאירועי 7 באוקטובר, שאת חבריה ימנה נשיא בית המשפט העליון יצחק עמית. במקביל, נרשמו עימותים קשים, הצתות ומעצרים בחסימות צירים ממושכות בתל אביב במסגרת מחאת הימין נגד ממשלת איזנקוט, בעוד השר לביטחון פנים יאיר גולן נערך לשינויים בדרג הבכיר של המשטרה. בציר המדיני, איזנקוט מינה את הדיפלומט הוותיק רון פרושאור לשגריר בוושינגטון ונערך לפגישה עם הנשיא טראמפ בשבועות הקרובים, במקביל למגעים שמקיימים השרים לפיד וליברמן עם בכירי הממשל האמריקני.\n\nבזירה הבין-לאומית והאזורית, דיווחים מצביעים על כך שעסקת הגרעין בין ארצות הברית לערב הסעודית מותנית בקידום הסכמי אברהם, לצד דיווח על בחינת מבצע צבאי אמריקני בקובה. בוושינגטון אושר תקציב זמני שדחה את העימות מול הדמוקרטים למרץ והותיר את טראמפ ללא מגבלות על פעולה צבאית נגד איראן, המצויה בעצמה בעיצומו של משבר ושיתוק פנימי מתמשך. \n\nבביטחון השוטף, הרמטכ\"ל הבהיר לשר הביטחון ליברמן כי צה\"ל זקוק לתוספת כוח אדם מיידית. במקביל, כוחות כפיר חשפו והשמידו בוואדי סלוקי שבדרום לבנון מנהרת שהייה של חיזבאללה באורך עשרות מטרים, על רקע ביקורת מצד גורמי שטח בצה\"ל על היעדר אכיפה מצד כוחות האו\"ם באזור.",
       "cards": [
         {
-          "title": "טראמפ: סיום כהונת נתניהו? הגיע הזמן, איזנקוט יתנהל טוב יותר מול העולם",
-          "summary": "נשיא ארצות הברית התייחס לחילופי ראש הממשלה בישראל, ובירך. \"זה מפנה משמעותי עבור המדינה\", אמר. הוא כבר שוחח עם איזנקוט והזמין אותו לבית הלבן",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/07/28/B1sCeLUSMl/B1sCeLUSMl_0_47_1601_901_0_medium.jpg",
-          "link": "https://www.ynet.co.il/news/article/sjol2ufgmg",
+          "title": "עמית ימנה את חבריה: הממשלה תאשר את ההצעה להקמת ועדת חקירה ממלכתית ל-7/10",
+          "summary": "ביום שני צפויה הממשלה לאשר את ההצעה להקמת ועדת חקירה לאירועי הטבח, המתווה מתבסס על זה שפרסמה ישר במהלך מערכת הבחירות. נשיא העליון צפוי למנות את יו\"ר הוועדה ואת חבריה, הממשלה תמליץ לו להיוועץ במשנה סולברג",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/ByUvb2ueQl/ByUvb2ueQl_0_71_1280_721_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/bywodzsgxg",
           "source": "Ynet — חדשות",
-          "pubDate": "2026-12-11T11:36:23.000Z"
+          "pubDate": "2026-12-12T19:15:12.000Z"
         },
         {
-          "title": "חיסולים בקייב, 20 נרצחים במתקפה על אוטובוס - ומבוכת פוטין: \"שכח את ההמנון\"",
-          "summary": "בפיצוץ מכונית תופת במרכז בירת אוקראינה נהרגו ארבעה: גנרל בכיר, שני קצינים ואדם נוסף. החשוד: \"קשור לרוסיה, חצה את הגבול עם פולין והוברח דרך בלארוס\". טראמפ הכריז על הפסקות אש בשנה החדשה, הקרמלין: \"פוטין יזם\". בזפוריז'יה טיל פגע באוטובוס, זלנסקי: \"מטורף וברברי, הם ידעו במה הם פוגעים\". פוטין השיב לשאלות במשך 4 שעות, קטע עיתונאים ונשאל מתי רקד לאחרונה: \"אני לא יודע\"",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/Hy45qoYeml/Hy45qoYeml_0_0_850_479_0_medium.jpg",
-          "link": "https://www.ynet.co.il/news/article/b1sqwjfe7l",
+          "title": "שעות של כאוס בת\"א: הובערו מדורות באיילון, נשמעו קריאות \"מוות לערבים\", שוטרים נפצעו",
+          "summary": "המוני פעילי ימין שמוחים נגד ממשלת איזנקוט חסמו במשך כ-5 שעות את נתיבי איילון עד שפונו, ואחר כך העלו באש פחים בגשר השלום. אבוקות וזיקוקים הושלכו, נופצה שמשת רכב ונשמעו קריאות הסתה ובהן \"טיבי מת\", \"שגולן ימות\". בן גביר ואלמוג כהן נרטבו ממכת\"זית, 30 נעצרו. רימוני הלם הושלכו, המשטרה דחתה טענות לאכיפה בררנית: \"אבנים וגדרות הושלכו על השוטרים, 5 נפצעו\". גם עיתונאים הותקפו. נתניהו: \"רק התחלנו\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/HyigxSixXl/HyigxSixXl_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/hkmoc11sexg",
           "source": "Ynet — חדשות",
-          "pubDate": "2026-12-11T22:41:47.000Z"
+          "pubDate": "2026-12-13T00:32:50.000Z"
         },
         {
-          "title": "המועמדים לראשות ועדת החקירה הממלכתית: חיות ופוגלמן | פרסום ראשון",
+          "title": "איזנקוט הכריע: שגריר ישראל החדש בארה\"ב - רון פרושאור",
+          "summary": "רה\"מ החדש מינה לתפקיד מחליפו של יחיאל לייטר כשגריר בוושינגטון את אחד הדיפלומטים הישראלים המנוסים ביותר: לפרושאור, השגריר בגרמניה שהיה בעבר מנכ\"ל משרד החוץ והשגריר באו\"ם, ניסיון של 4 עשורים בשירות החוץ. איזנקוט: \"המטרה - לחזק עוד יותר את הקשרים עם ארה\"ב\". פרושאור: \"זו משימת חיי\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/rk11nJWjgme/rk11nJWjgme_0_251_853_481_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/bjck1bje7g",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-12T17:09:39.000Z"
+        },
+        {
+          "title": "הרמטכ\"ל לשר הביטחון ליברמן: \"אנחנו צריכים עוד חיילים\"",
           "summary": "",
           "image": null,
-          "link": "https://www.mako.co.il/news-politics/2026_q4/Article-f688057a36662a1032.htm",
+          "link": "https://www.mako.co.il/news-military/2026_q4/Article-54c257df85b62a1026.htm",
           "source": "mako / N12 — חדשות (sitemap)",
-          "pubDate": "2026-12-11T19:47:00.000Z"
+          "pubDate": "2026-12-12T19:34:00.000Z"
         },
         {
-          "title": "לפיד הופך החלטות של קודמו: שרת החוץ האירופית תבקר בישראל, השגריר יוחזר להולנד",
-          "summary": "יאיר לפיד מתחיל להוביל שינויים במדיניות החוץ של ישראל, פחות מיממה אחרי כניסתו למשרד החוץ: קאיה קאלאס, שהשוותה בין היחס של ישראל לפלסטינים לבין משטר האפרטהייד בדרום אפריקה, תוזמן לביקור אחרי שהוחרמה בידי סער. השגריר צבי ופני, שהתבטא בחריפות נגד בן גביר וסמוטריץ', ישוב לשגרירות בהאג",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/B1TuJ5YgQx/B1TuJ5YgQx_0_0_850_479_0_medium.jpg",
-          "link": "https://www.ynet.co.il/news/article/bkfuityxqg",
-          "source": "Ynet — חדשות",
-          "pubDate": "2026-12-11T15:03:34.000Z"
-        },
-        {
-          "title": "שב ללשכה: ליברמן מחזיר את צווי המעצר המנהליים | אלה הסוגיות הבוערות שהעלה הרמטכ\"ל",
-          "summary": "אחרי שיחה עם זמיר, ליברמן צלל עם פורום מטכ\"ל להכרעות הבוערות: היערכות להתלקחות מחודשת מול איראן והפיכת החלטת קודמו כ\"ץ לבטל צווים נגד פורעים יהודים ביו\"ש. \"קומץ אנרכיסטים פוגעים במפעל ההתיישבות\", טען השר. הרמטכ\"ל דיבר על המחסור בחיילים, מול חוק הפטור המתגבש. ליברמן: \"יש הזדמנות ונכונות אמיתית לשינוי ולגיטימציה גוברת בציבור החרדי לגיוס לצה\"ל\"",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/BJ4J17Fl7e/BJ4J17Fl7e_154_0_1295_730_0_medium.jpg",
-          "link": "https://www.ynet.co.il/news/article/ryahyrflmx",
-          "source": "Ynet — חדשות",
-          "pubDate": "2026-12-11T11:03:48.000Z"
-        },
-        {
-          "title": "אחרי כשעתיים: הסתיימה פגישת החפיפה בין נתניהו לאיזנקוט",
-          "summary": "ראש הממשלה הנכנס ורה\"מ היוצא נפגשו בלשכה כמעט שעתיים, בנוכחות המזכיר הצבאי וראש המל\"ל. גם כשנתניהו העביר את התפקיד לבנט ב-2021 לא נערך טקס חילופים רשמי, ופגישת החפיפה נמשכה אז כחצי שעה בלבד. בזמן הפגישה פנה נתניהו לתומכיו ותקף את הממשלה, לקראת סופה הודיע השגריר בארה\"ב לייטר על התפטרותו. אלה ההמלצות של נתניהו לאיזנקוט - ומסר התמיכה",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/BJ007hwFxme/BJ007hwFxme_0_0_850_479_0_medium.jpg",
-          "link": "https://www.ynet.co.il/news/article/rkojivtgqg",
-          "source": "Ynet — חדשות",
-          "pubDate": "2026-12-11T12:19:10.000Z"
-        },
-        {
-          "title": "שגריר ישראל בארה\"ב הגיש לאיזנקוט את התפטרותו: \"מאחל בהצלחה למחליף\"",
-          "summary": "השגריר בוושינגטון יחיאל לייטר, שמונה בידי רה\"מ היוצא נתניהו, הודיע לאיזנקוט כי בכוונתו לסיים את תפקידו בשבועות הקרובים. \"יש צורך באיש אמון בתפקיד רגיש זה\", אמר לראש הממשלה הנכנס",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/24/SyA00kwfcMl/SyA00kwfcMl_0_0_3000_1689_0_medium.jpg",
-          "link": "https://www.ynet.co.il/news/article/ryf21tfgmg",
-          "source": "Ynet — חדשות",
-          "pubDate": "2026-12-11T13:59:06.000Z"
-        },
-        {
-          "title": "\"הצלת המדינה\" בקפלן, \"כן לשינוי\" בכיכר החטופים | ההפגנות הנגדיות בת\"א - ומפת החסימות",
-          "summary": "רה\"מ היוצא קרא לתומכיו להגיע במוצ\"ש ולהפגין נגד ממשלת איזנקוט במקום שהפך למעוז מתנגדיו בשנים האחרונות. הדבר עורר התנגדות מצד משפחות שנפגעו ב-7/10, שיקיימו עצרת סמוך לשם: \"ניסיון לבזות אותנו, אין קו אדום שנתניהו לא יחצה\". המשטרה הודיעה על חסימות צירי תנועה בעיר החל מ-17:30",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/S1Fz5otgQl/S1Fz5otgQl_0_0_850_479_0_medium.jpg",
-          "link": "https://www.ynet.co.il/news/article/hyeyxdtxqx",
-          "source": "Ynet — חדשות",
-          "pubDate": "2026-12-11T17:22:18.000Z"
-        },
-        {
-          "title": "הרוג ב\"מתקפה מכוונת\" במסגד בארה\"ב: היורה ענד צלב קרס, ו\"חוסל על ידי גיבור\"",
-          "summary": "משטרת מילווקי שבמדינת וויסקונסין עדכנה כי אדם אחד נהרג ונוסף נפצע מהירי במרכז איסלאמי \"דאווה\". בבית החולים נקבע מותו של היורה, קיידן פיטרר בן ה-19 - שנשא כמה כלי נשק, לבש אפוד שעליו צלב קרס - וחוסל על ידי עד ראייה ב\"מעשה הירואי\". הנרצח - השומר במסגד ביומו הראשון בעבודה",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/BJNtQWcxQl/BJNtQWcxQl_0_0_850_479_0_medium.jpg",
-          "link": "https://www.ynet.co.il/news/article/ryxoprtl7l",
-          "source": "Ynet — חדשות",
-          "pubDate": "2026-12-11T23:07:16.000Z"
-        },
-        {
-          "title": "מייגן והארי, סם אלטמן וביל גייטס: פרצת הענק שחשפה מידע מ-800 אלף דרכונים",
-          "summary": "ממשלת בריטניה פתחה ב\"בדיקה דחופה\" של טענות שלפיהן פרטי דרכונים של מאות אלפי בני אדם הודלפו בשל פרצה במערכות הגירה של 6 מדינות. בין אלו שפרטיהם דלפו: מייסד OpenAI וראשי ממשלות בריטניה בעבר",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/Bk8kmBKeQe/Bk8kmBKeQe_0_240_599_338_0_medium.jpg",
-          "link": "https://www.ynet.co.il/news/article/syfl0nyxqg",
-          "source": "Ynet — חדשות",
-          "pubDate": "2026-12-11T09:40:56.000Z"
-        }
-      ]
-    },
-    {
-      "column": 2,
-      "name": "כלכלה / עסקים",
-      "brief": "התפתחויות בצמרת הכלכלית בישראל: בעקבות כניסתה של לירן אבישר בן חורין לתפקיד שרת האוצר, הודיע משרד יחסי הציבור \"בן חורין-אלכסנדרוביץ'\", שבבעלות בעלה איתי בן חורין, על הפסקת ההתקשרות עם שלושה מלקוחות הענק שלו — בהם שטראוס ובנק מזרחי טפחות — במטרה למנוע חשש לניגוד עניינים. \n\nבמגזר העסקי-ביטחוני נרשם זעזוע עם מתן צו הקפאת הליכים זמני לחברת \"ב. פלג אדריכלים ומתכנני ערים\". המשרד, המעסיק עשרות עובדים ומתכנן פרויקטים רגישים עבור משרד הביטחון, רפאל, הכנסת ורכבת ישראל, צבר חובות של מעל 30 מיליון שקל. במסגרת ההליך הגיש המשרד תביעה כספית נגד השב\"כ, שלטענתו חייב לו כ-5 מיליון שקל.\n\nבזירה הבין-לאומית, הרשויות בארצות הברית הגישו כתב אישום נגד שחר חסן, ישראלי-אמריקני מניו ג'רזי, החשוד בניהול רשת הונאה וגניבת זהויות מתוחכמת שגזלה מעל 5.2 מיליון דולר ממאות קורבנות למימון חיי פאר. \n\nבגזרת הטכנולוגיה והצרכנות, סוכן ה-AI הפופולרי צפוי להפסיק את פעילותו באפליקציית וואטסאפ בישראל. במקביל, בפסיקה חריגה בתחום עבירות הצווארון הלבן, נמנע בית המשפט מלהטיל עונש מאסר על מנהל כספים שהעלים הכנסות בהיקף של יותר מ-2 מיליון שקל, לאחר שהאיש מכר את בית משפחתו והשיב את מלוא החוב לקופת המדינה.",
-      "cards": [
-        {
-          "title": "מהשב\"כ ועד רפאל: משרד האדריכלים שעובד עם גופי הביטחון ונקלע לחובות עתק",
-          "summary": "בית המשפט הוציא אתמול צו הקפאת הליכים זמני למשרד ב. פלג אדריכלים ומתכנני ערים, שלפי הבקשה צבר חובות של יותר מ-30 מיליון שקל. המשרד מעסיק 58 עובדים, ועל לקוחותיו נמנים גם משרד הביטחון, הכנסת ורכבת ישראל. לטענת החברה, השב\"כ חייב לה כ-5 מיליון שקל, והיא הגישה נגדו תביעה כספית",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/10/08/SyZIaLlVpge/SyZIaLlVpge_0_154_1500_844_0_medium.jpg",
-          "link": "https://www.ynet.co.il/economy/article/ryki6ufexe",
-          "source": "Ynet — כלכלה",
-          "pubDate": "2026-12-11T11:29:44.000Z"
-        },
-        {
-          "title": "עם כניסת אבישר בן חורין לאוצר: בעלה מסיים התקשרות עם שלושה לקוחות",
+          "title": "ממשל טראמפ עשוי לאשר בשבועות הקרובים מבצע צבאי בקובה | דיווח",
           "summary": "",
           "image": null,
-          "link": "https://www.mako.co.il/finances-news/Article-c98cefae8b462a1026.htm",
-          "source": "mako / N12 — כלכלה (sitemap)",
-          "pubDate": "2026-12-11T10:53:00.000Z"
+          "link": "https://www.mako.co.il/news-world/2026_q4/Article-9b19a0acc3962a1032.htm",
+          "source": "mako / N12 — חדשות (sitemap)",
+          "pubDate": "2026-12-12T13:05:00.000Z"
         },
         {
-          "title": "משרד בן חורין אלכסנדרוביץ סיים לעבוד עם 3 חברות ענק",
+          "title": "דיווח: עסקת הגרעין הסעודית מותנית בהסכמי אברהם",
           "summary": "",
           "image": null,
-          "link": "https://www.mako.co.il/news-money/2026_q4/Article-ccdbb9c274462a1032.htm",
-          "source": "mako / N12 — כלכלה (sitemap)",
-          "pubDate": "2026-12-11T09:06:00.000Z"
+          "link": "https://www.mako.co.il/news-world/2026_q4/Article-a2deaa2491862a1032.htm",
+          "source": "mako / N12 — חדשות (sitemap)",
+          "pubDate": "2026-12-12T10:15:00.000Z"
         },
         {
-          "title": "סוכן ה-AI הפופולרי יפסיק לעבוד בוואטסאפ בישראל",
+          "title": "נשק, חשמל ומזון לשנים: מנהרת חיזבאללה שנחשפה בסלוקי - והאו\"ם ש\"עצם עיניים\"",
+          "summary": "בעומק השטח הלבנוני, בסבך ההררי של ואדי סלוקי, חשפו לוחמי כפיר מנהרה באורך 70 מטר שנועדה לשהייה ממושכת של מחבלים - והייתה לפי ההערכות פעילה גם ב-2025. בשיחות עם ynet משחזרים המפקדים את הגילוי המפתיע ואת המבצע המורכב להשמדת התוואי, ומגיבים לדוח האו\"ם: \"נתנו פרס לחיזבאללה\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/rkEoSVNilXx/rkEoSVNilXx_0_435_961_541_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/yokra14987920",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-12T22:00:00.000Z"
+        },
+        {
+          "title": "איזנקוט לא ממהר לטוס לארה\"ב: 3 הצירים בשיחות עם האמריקנים",
+          "summary": "נשיא ארה\"ב הזמין את רה\"מ החדש לפגישה, שעדיין לא ברור אם תתקיים בבית הלבן או במאר-א-לאגו. הוא צפוי לטוס בשבועות הקרובים, אחרי ש\"יעלה את המדינה על המסלול\", כלשון מקורביו. גם לפיד ורוביו צפויים להיפגש \"בקרוב\", וממלא מקום רה\"מ ליברמן שוחח עם סגנו של טראמפ, ג'יי די ואנס",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/By5DqEuxQe/By5DqEuxQe_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/hkafycqgql",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-12T21:54:07.000Z"
+        },
+        {
+          "title": "מחאת הסנאטורית קטועת הרגליים - וההכרעה שנדחתה: טראמפ לא יוגבל מול איראן",
+          "summary": "הדמוקרטים דרשו בדיוני התקציב מול הבית הלבן לאסור על טראמפ לנהל פעולות התקפיות נגד איראן - אבל רגע לפני השבתת הממשל תמכו בתקציב זמני שדוחה את המשבר למרץ, כשטראמפ בינתיים לא מוגבל. הפרוגרסיבים התגאו ש\"לא נתנו אפילו סנט אחד נוסף לביטחון\", הסנאטורית תמי דקוורת' שאיבדה את רגליה בעיראק צעדה במחאה עם רגליים תותבות על מדרגות הקפיטול: \"הבטחתי להיאבק במלחמת ברירה\". באיראן המשבר נמשך: עוד יום שיתוק, בתי ספר ייסגרו ל-10 יום",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/rykpUljl7x/rykpUljl7x_0_0_850_479_0_medium.jpg",
+          "link": "https://www.ynet.co.il/news/article/hjallcql7l",
+          "source": "Ynet — חדשות",
+          "pubDate": "2026-12-12T16:20:15.000Z"
+        },
+        {
+          "title": "יאיר גולן השר לביטחון פנים: השינויים שמתכנן בדרג הבכיר",
           "summary": "",
           "image": null,
-          "link": "https://www.mako.co.il/news-money/2026_q4/Article-36c877c525462a1026.htm",
-          "source": "mako / N12 — כלכלה (sitemap)",
-          "pubDate": "2026-12-11T09:00:00.000Z"
-        },
-        {
-          "title": "אחרי מינוי אשתו לשרת האוצר: בן חורין מוותר רשמית על שטראוס ומזרחי טפחות",
-          "summary": "משרד היח\"צ בן חורין-אלכסנדרוביץ, שאיתי בן חורין הוא אחד מבעליו, הודיע על הפרידה מטעמי חשש לניגוד עניינים נוכח העובדה שאשתו מונתה לשרת האוצר. המשרד עשוי להיפרד מלקוחות נוספים אחרי ההסכם עליו תחתום לירן אבישר בן חורין",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2012/07/08/4028027/4028027_123_127_849_478_0_medium.jpg",
-          "link": "https://www.ynet.co.il/economy/article/syyr0qtgmg",
-          "source": "Ynet — כלכלה",
-          "pubDate": "2026-12-11T08:11:27.000Z"
-        },
-        {
-          "title": "\"נער הליווי\" והישראלי שחשוד בהונאת מאות אמריקנים במיליוני דולרים",
-          "summary": "שחר חסן, ישראלי-אמריקני מניו ג'רזי, נאשם בניהול רשת של יותר מ-12 שותפים שגנבה זהויות והוציאה במרמה יותר מ-5.2 מיליון דולר. לפי מסמכי בית המשפט, הוא מימן בכסף מכוניות יוקרה, 17 טיסות לחו\"ל והצעת נישואים. הפרשה נחשפה כששותף נתפס בשדה התעופה וטען שהוא נער ליווי, ובחיפוש בדירה נמצאו אקדחים בסל כביסה",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/HyQXIg7Fx7e/HyQXIg7Fx7e_0_0_336_190_0_medium.jpg",
-          "link": "https://www.ynet.co.il/economy/article/h1vvizkemx",
-          "source": "Ynet — כלכלה",
-          "pubDate": "2026-12-11T07:08:27.000Z"
-        },
-        {
-          "title": "העלים יותר מ-2 מיליון שקל הכנסות - ולא ייכנס לכלא",
-          "summary": "הבעל ביצע את המעשים במסגרת אחריותו על הכספים בפעוטון של אשתו. עוד לפני האישום הוא מכר את בית המשפחה והחזיר את הכסף. ביהמ\"ש התחשב בו",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2018/11/25/8903841/8903841_0_0_1000_563_0_medium.jpg",
-          "link": "https://www.ynet.co.il/economy/article/h1m7tcdxxg",
-          "source": "Ynet — כלכלה",
-          "pubDate": "2026-12-11T07:07:56.000Z"
-        },
-        {
-          "title": "דירוג פוליסות חיסכון - הטובים והחלשים בחודש שעבר ומתחילת השנה",
-          "summary": "",
-          "image": null,
-          "link": "https://www.mako.co.il/news-money/2026_q4/Article-08d1d56bbb062a1026.htm",
-          "source": "mako / N12 — כלכלה (sitemap)",
-          "pubDate": "2026-12-11T06:34:00.000Z"
+          "link": "https://www.mako.co.il/news-politics/2026_q4/Article-ec082b90a6662a1026.htm",
+          "source": "mako / N12 — חדשות (sitemap)",
+          "pubDate": "2026-12-12T06:00:00.000Z"
         }
       ]
     },
     {
       "column": 3,
       "name": "שיווק / פרסום",
-      "brief": "טלטלה בעולם זכויות השידור והמדיה הגלובלי: נטפליקס הבטיחה את זכויות השידור של מונדיאל פיפ\"א, במהלך שגרר ביקורת חריפה מצד פוקס ספורטס — שטוענת כי המומנטום של הטורניר בסכנה — ומסמן שלב מכריע בנדידת אירועי הספורט הגדולים מהטלוויזיה המסורתית לסטרימינג. במקביל, תחום ה-Retail Media ממשיך להפגין צמיחה מואצת: ענקית שיפוץ הבית האמריקאית לואו'ס (Lowe’s) צופה כי רשת הפרסום שלה תחצה השנה הכנסות של 500 מיליון דולר, כחלק מיעד אסטרטגי לבניית זרוע מדיה של מיליארד דולר.\n\nבזירה המקומית, שוק התקשורת עומד בפני שינוי היסטורי: בזק הגיעה להסכמות מול משרדי התקשורת והאוצר ורשות התחרות בנוגע לביטול ההפרדה המבנית בינה לבין yes, מהלך שסולל דרך לאיחוד פעילויות מלא. הבשורה הזניקה את מניית בזק ב-5.42% והובילה למהפך חיובי במסחר בבורסה בתל אביב. \n\nבארה\"ב, תעשיית החדשות המשודרת מתמודדת עם אתגרים תפעוליים לצד התנודות ברייטינג: רשת NBC News נאלצה להסתמך בימים האחרונים על מערכות גיבוי עקב מתקפת סייבר, בעוד רשת CNN אבלה על מותו של מפיק השטח כרים חדאר.",
+      "brief": "בעולם העסקי והטכנולוגי, מנכ\"ל פאלו אלטו, ניקש ארורה, חשף בכנס ברקליס נתונים מעסקת הענק ושינויי המבנה בסייברארק: שיעור הרווחיות התפעולית של החברה זינק ל-27%–28% לצד האצת הצמיחה, תוך סימון מנועי צמיחה מבוססי בינה מלאכותית. במקביל, חברת סייברוואן הישראלית הודיעה על ביטול עסקת הרכישה של יצרנית הכטב\"מים הביטחונית גריפן — מהלך שתוכנן לפי שווי של כ-30 מיליון אירו — וזאת בעקבות ממצאי בדיקת הנאותות. בזירת התקשורת והצרכנות המקומית, חברת 019 מובייל הודיעה על פיצוי ללקוחותיה בדמות הכפלת נפח הגלישה למשך חודש, בעקבות תקלת הסלולר הרוחבית ששיתקה את שירותיה לאחרונה.\n\nבזירה הציבורית והתקשורתית, השבעת ממשלת איזנקוט גררה מחאות שהידרדרו לאלימות: כתב חדשות 13 הותקף במהלך סיקור הפגנת ימין, וצוותי חדשות 12 נתקלו אף הם בקשיי שידור חריגים בשטח. המחלוקת הפוליטית מעמיקה גם בערוצי השידור, במקביל לעדויות של אנשי תרבות — בהם הזמרת אחינועם ניני — על המחיר המקצועי והכלכלי הכבד שהם משלמים בזירה הבינלאומית מאז אירועי 7 באוקטובר.\n\nבמסך הטלוויזיה, קשת 12 חתמה את העונה החמישית של \"הזמר במסכה\" עם זכייתו של ליאור כלפון (שנחשף כפיל), בעוד שברשת 13 הוכרע שלב טרום-האיחוד ב\"הישרדות\" עם הדחתו של עומר טל.",
       "cards": [
         {
-          "title": "Lowe’s Is Targeting a $1 Billion Ad Business",
-          "summary": "Lowe’s Media Network will surpass $500 million this year.",
-          "image": null,
-          "link": "https://www.adweek.com/commerce/lowes-is-targeting-a-1-billion-ad-business/",
-          "source": "Adweek",
-          "pubDate": "2026-12-11T12:47:23.000Z"
-        },
-        {
-          "title": "Netflix Wins World Cup Rights from FIFA, Drawing Fox Rebuke",
-          "summary": "Fox Sports says World Cup momentum is now \"in jeopardy\"",
-          "image": null,
-          "link": "https://www.adweek.com/convergent-tv/netflix-wins-world-cup-rights-from-fifa-drawing-fox-rebuke/",
-          "source": "Adweek",
-          "pubDate": "2026-12-11T15:41:50.000Z"
-        },
-        {
-          "title": "רעידת אדמה בשוק התקשורת: בזק ו-yes בדרך לאיחוד",
-          "summary": "בזק הגיעה להסכמות עם משרד התקשורת, משרד האוצר ורשות התחרות בנוגע לביטול ההפרדה המבנית בינה לבין yes | כל הפרטים",
-          "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_624/rsz_615_346_074106102016454.jpg",
-          "link": "https://www.ice.co.il/finance/news/article/1141088",
+          "title": "גמר הזמר במסכה 2026: המנצח הגדול של העונה - ליאור כלפון",
+          "summary": "אחרי כמעט חודשיים של ביצועים, ניחושים וחשיפות מפתיעות, העונה החמישית של פצצת הרייטינג של קשת 12 \"הזמר במסכה\" מגיעה הערב לסיומה. מלך הקסטות הגיע למקום השלישי, כאשר מאחוריו הזמר אברהם טל. העוף המוזר הגיע למקום השני שמאחוריו יוגב מלכה, ופיל בחנות חרסינה המנצח הגדול - ליאור כלפון",
+          "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_639/rsz_615_346_WhatsApp Image 2026-12-12 at 23.24.55.jpeg",
+          "link": "https://www.ice.co.il/tv/news/article/1141132",
           "source": "אייס",
-          "pubDate": "2026-12-11T11:51:33.000Z"
+          "pubDate": "2026-12-12T23:24:00.000Z"
         },
         {
-          "title": "Tuesday, Dec. 8 Daily Cable News Ratings: Gutfeld! Takes Primetime Demo",
-          "summary": "CNN's The Source with Kaitlan Collins won the 9 p.m. ET hour in the demo.",
-          "image": null,
-          "link": "https://www.adweek.com/tvnewser/tuesday-dec-8-2026-daily-cable-news-ratings/",
-          "source": "Adweek",
-          "pubDate": "2026-12-11T13:31:21.000Z"
-        },
-        {
-          "title": "Week of Nov 30 Evening News Ratings: World News Tonight Holds Audience",
-          "summary": "CBS Evening News suffered double-digit drops in the prized demo.",
-          "image": null,
-          "link": "https://www.adweek.com/tvnewser/week-of-nov-30-2026-evening-news-ratings/",
-          "source": "Adweek",
-          "pubDate": "2026-12-11T10:00:00.000Z"
-        },
-        {
-          "title": "Monday, Dec. 7 Daily Cable News Ratings: Rachel Maddow is No.1 at 9 p.m.",
-          "summary": "MS NOW's The Rachel Maddow Show won the 9 p.m. ET hour.",
-          "image": null,
-          "link": "https://www.adweek.com/tvnewser/monday-dec-7-daily-cable-news-ratings-rachel-maddow-is-no1-at-9-pm/",
-          "source": "Adweek",
-          "pubDate": "2026-12-11T09:30:00.000Z"
-        },
-        {
-          "title": "Ticker: CNN Mourns Tragic Passing of Field Producer Kareem Khadder",
-          "summary": "NBC News has relied on backup systems for the past few days after a cyberattack.",
-          "image": null,
-          "link": "https://www.adweek.com/tvnewser/ticker-cnn-mourns-tragic-passing-of-field-producer-kareem-khadder/",
-          "source": "Adweek",
-          "pubDate": "2026-12-11T17:15:07.000Z"
-        },
-        {
-          "title": "הפדיחה של מגישת ערוץ הספורט בשידור חי: \"מי מכיר אותך?\"",
-          "summary": "שרון פרי נקלעה לרגע פחות נעים במהלך מהדורת \"חדשות הספורט\". בעת ששודרו דבריו של בלם מכבי נתניה, בני פלדמן, לקראת המפגש מול בני סכנין, המגישה לא הבחינה כי המיקרופון שלה פתוח",
-          "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_608/rsz_615_346_צילום מסך 2026-07-09 024841.png",
-          "link": "https://www.ice.co.il/social/news/article/1141093",
+          "title": "019 מובייל מפצה את הלקוחות על השיבוש: זו ההטבה שיקבלו",
+          "summary": "כמעט שבועיים לאחר התקלה הרוחבית ששיבשה את שירותי הסלולר ברחבי הארץ, חברת 019 מובייל הודיעה ללקוחותיה על פיצוי בדמות הכפלת נפח הגלישה למשך חודש שלם. מתי תיכנס ההטבה לתוקף ומה נדרשים הלקוחות לעשות כדי לקבל אותה?",
+          "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_554/rsz_615_346_44ice06082025.jpg",
+          "link": "https://www.ice.co.il/consumerism/news/article/1141134",
           "source": "אייס",
-          "pubDate": "2026-12-11T12:36:58.000Z"
+          "pubDate": "2026-12-12T22:20:00.000Z"
         },
         {
-          "title": "אבי ביטון נגד שגיא כהן: \"מתוסכל, כנראה לא בגללי\"",
-          "summary": "השף אבי ביטון יצא נגד מבקר המסעדות של \"הארץ\", שגיא כהן, בעקבות הביקורת שפרסם על מסעדתו החדשה בהרצליה. ביטון טען כי הביקורת הייתה אישית והשיב לטענות על התנהלותו במטבח: \"הוא מתוסכל, כנראה לא בגללי\"",
-          "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_639/rsz_615_346_1112261346.png",
-          "link": "https://www.ice.co.il/food/news/article/1141099",
+          "title": "אקזיט ב-25 מיליארד דולר: מנכ\"ל פאלו אלטו חושף מה קרה לסייברארק",
+          "summary": "לאחר עסקת הענק ופיטורי מאות עובדים, ניקש ארורה, מנכ\"ל פאלו אלטו, חושף בכנס המשקיעים של ברקליס את ביצועי סייברארק: שיעור הרווחיות התפעולית זינק מ-18% ל-27%-28% וקצב הצמיחה הואץ. במקביל, ענקית הסייבר מבצעת שינויים בפעילות החברה הישראלית ובונה על מנוע צמיחה חדש בעידן הבינה המלאכותית",
+          "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_553/rsz_615_346_27ice06082025.jpg",
+          "link": "https://www.ice.co.il/finance/news/article/1141126",
           "source": "אייס",
-          "pubDate": "2026-12-11T13:48:52.000Z"
+          "pubDate": "2026-12-12T21:03:03.000Z"
         },
         {
-          "title": "סיכום המסחר בבורסה: מהפך בתל אביב, בזק זינקה ב-5.42%",
-          "summary": "יום המסחר הראשון לכהונת ממשלת איזנקוט נפתח בירידות חדות, אך הבורסה בתל אביב שינתה כיוון וננעלה בעליות בהובלת מדדי האנרגיה והנדל\"ן. אילו מניות בלטו במיוחד?",
-          "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_596/rsz_615_346_30042062261638.jpg",
-          "link": "https://www.ice.co.il/finance/news/article/1141102",
+          "title": "כתב חדשות 13 ספג אלימות: כך שידר המתחרה מחדשות 12 | צפו",
+          "summary": "הפגנת הימין נגד ממשלת איזנקוט הידרדרה לעימותים, וגם צוותי הטלוויזיה שהגיעו לסקר את המחאה לא נותרו מחוץ לתמונה. בחדשות 13 דיווחו על תקיפת כתב הערוץ ופנו למשטרה, בעוד בחדשות 12 נאלצו להתמודד עם מציאות חריגה בשטח. צפו",
+          "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_639/rsz_615_346_F261212EM35.jpg",
+          "link": "https://www.ice.co.il/local-news/news/article/1141137",
           "source": "אייס",
-          "pubDate": "2026-12-11T14:36:39.000Z"
+          "pubDate": "2026-12-13T01:13:52.000Z"
+        },
+        {
+          "title": "דרמה רגע לפני האיחוד ב\"הישרדות\": זה המודח התשיעי של העונה",
+          "summary": "מועצת השבט האחרונה לפני האיחוד הגדול של \"הישרדות קרמואן\" ברשת 13 סיפקה דרמה מותחת, שבסיומה נפרדנו מעומר טל - שפספס בנגיעה את הכרטיס לשבט המאוחד",
+          "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_594/rsz_615_346_15042022615110.jpg",
+          "link": "https://www.ice.co.il/culture/news/article/1141133",
+          "source": "אייס",
+          "pubDate": "2026-12-12T22:53:00.000Z"
+        },
+        {
+          "title": "אודיה פינטו: \"המשקל שלי מעניין לי את התחת\"",
+          "summary": "אחרי הדרמות ב\"פאוור קאפל\", המסע להיריון והחשיפה על התופעות שמלוות אותה, כוכבת הרשת נתקלה בשאלה פולשנית באינסטגרם על חשש ש\"כבר לא תהיה דרך חזרה\" מהמשקל שלה - ולא נשארה חייבת: \"מביאים חיים לעולם, הכל הבל הבלים\" | כל הפרטים",
+          "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_615/rsz_615_346_0930170820266.jpg",
+          "link": "https://www.ice.co.il/social/news/article/1141129",
+          "source": "אייס",
+          "pubDate": "2026-12-12T21:22:23.000Z"
+        },
+        {
+          "title": "סייברוואן נסוגה מעסקת המיליונים: רכישת חברת הכטב\"מים בוטלה",
+          "summary": "כחצי שנה לאחר שהכריזה על כניסה לשוק הכטב\"מים הצבאיים באמצעות השקעה של מיליוני אירו בחברת התעופה הביטחונית גריפן (Gryphen), סייברוואן הישראלית נסוגה מהעסקה. החברה, שתכננה לרכוש בהמשך את השליטה בגריפן לפי שווי של 30 מיליון אירו, קיבלה את ההחלטה לאחר השלמת בדיקת הנאותות",
+          "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_639/rsz_615_346_121220262135.jpg",
+          "link": "https://www.ice.co.il/finance/news/article/1141130",
+          "source": "אייס",
+          "pubDate": "2026-12-12T21:37:11.000Z"
+        },
+        {
+          "title": "אבי שושן: \"הם לא מבינים שהם מרחיקים אנשים מהדת\"",
+          "summary": "יומיים לאחר השבעת ממשלת איזנקוט ובמקביל למחאת הענק של האופוזיציה הערב בקפלן, פאנליסט ערוץ 14 תקף בשידור חי את ממשלת איזנקוט: \"הם לא מבינים\"",
+          "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_623/rsz_615_346_אבי שושן.jpg",
+          "link": "https://www.ice.co.il/media/news/article/1141131",
+          "source": "אייס",
+          "pubDate": "2026-12-12T21:41:57.000Z"
+        },
+        {
+          "title": "אחינועם ניני חושפת את המחיר הכלכלי: \"מאז 7 באוקטובר אין כלום\"",
+          "summary": "הזמרת הישראלית חושפת את הפגיעה בקריירה הבינלאומית שלה ואת הקשיים בהופעות באירופה מאז פרוץ המלחמה. לצד זאת, היא מספרת על הדמעות בעקבות הצלחתו של גדי איזנקוט להרכיב ממשלה, תוקפת בחריפות את בנימין נתניהו ומגלה כיצד היא נתפסת באיטליה: \"רבים שם חושבים שאני גלגול מסוים של מריה הקדושה\"",
+          "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_273/rsz_615_346_F200117MS92.jpg",
+          "link": "https://www.ice.co.il/culture/news/article/1141128",
+          "source": "אייס",
+          "pubDate": "2026-12-12T21:16:31.000Z"
+        },
+        {
+          "title": "יעל בר זוהר: \"גן עדן שהפך לגיהינום, לא חוזרת לשם\"",
+          "summary": "השחקנית והמגישה פותחת את הלב בריאיון לחדשות 12 - ומשחזרת את הבוקר המטלטל בסיישל ב-7.10 ואת השנים שבהן טיפלה באביה 24/7: \"גיהינום\" | כל הפרטים",
+          "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_503/rsz_615_346_35ice09012025.jpg",
+          "link": "https://www.ice.co.il/culture/news/article/1141136",
+          "source": "אייס",
+          "pubDate": "2026-12-12T23:05:52.000Z"
         }
       ]
     },
     {
       "column": 4,
       "name": "טק / טכנולוגיה",
-      "brief": "בעולם הבינה המלאכותית נרשמת קפיצת מדרגה עם השקת GPT-6.3 Astra מבית OpenAI, מודל הדגל החדש המעבד וידאו ואודיו באופן טבעי וישיר, ללא צורך בפירוקם לתמונות ותמלילים. במקביל, הלחץ הרגולטורי על התחום מחריף: מנכ\"ל אנבידיה, ג'נסן הואנג, ספג ביקורת קשה בשימוע בקונגרס האמריקאי, בעוד שבזירה המקומית מטא חוסמת החל מיום שני סוכני AI חיצוניים בוואטסאפ בישראל, בהם \"אינסטינקט\", כהכנה להשקת שירות ה-AI העצמאי שלה.\n\nזירת הסייבר העולמית רשמה רצף אירועים חריג: דיווחים בארה\"ב מצביעים על פריצה לפיקוד הסייבר של הצבא האמריקאי וניסיונות פגיעה ברשתות הפנטגון. במגזר העסקי, גיטהאב אישרה כי מתקפת שרשרת אספקה הובילה לדליפת מידע של לקוחות ארגוניים מכ-4,300 מאגרים פנימיים, ומיקרוסופט שחררה עדכון חירום לפרצה קריטית המנוצלת בפועל בשרתי IIS. במישור הגיאופוליטי, Citizen Lab חשפה כי האייפון של מנהיג האופוזיציה בתאילנד נפרץ באמצעות רוגלה מתוצרת פרגון, ובמקביל נחשפו פרצות במערכות ביקורת גבולות בשש מדינות, שחשפו נתוני דרכונים של מנהיגים ברחבי העולם.\n\nבגזרת התוכנה והחומרה, דיסקורד נוטשת את שלד Electron ומשיקה גרסה חדשה מבוססת Rust לשיפור מהירות וחיסכון במשאבים, בעוד יצרנית האופנועים החשמליים LiveWire, מבית הארלי-דייווידסון, הגישה בקשה לפשיטת רגל לאחר שלא עמדה בהפסדיה התפעוליים.",
+      "brief": "חברת OpenAI מתמודדת עם האטה מפתיעה בקצב הצמיחה, לאחר שלפי דיווחים החמיצה את מרבית יעדי ההכנסות שלה לחודש נובמבר. במקביל, הלחץ התחרותי מגיע לזירה הרגולטורית: פורשים מצוותי הבטיחות של OpenAI ואנתרופיק פנו למחוקקים בארה״ב בדרישה להטיל פיקוח ולהאט את פיתוח מודלי ה-AI המתקדמים, בטענה שהמרוץ המסחרי פוגע בשיקולי הבטיחות. ברקע, דווח כי גוגל השעתה את עבודתה עם סטארט-אפ תיוג הנתונים Mercor.\n\nבגזרת התשתיות והסייבר נרשמו ביממה האחרונה שורת אירועים חמורים. האשיקורפ (מקבוצת IBM) אישרה כי פריצה לשירות HCP Terraform פגעה בחלק מלקוחותיה, והשירות נותר מושבת לחלוטין ללא צפי חזרה לפעילות. במקביל, יצרנית ארנקי החומרה Ledger קראה למשתמשיה לעדכן תוכנה ולהעביר כספים באופן מיידי, בעקבות ליקוי בשמונה אפליקציות במכשיריה המאפשר חילוץ מפתחות פרטיים של חשבונות ביטקוין (Taproot).\n\nבמיקרוסופט מתריעים מפני עליית מדרגה בתחכום המתקפות: החברה חשפה דלת אחורית בשם ShadowWraith, המיוחסת לקבוצת הריגול הרוסית Turla, אשר מהדרת ומריצה קוד C# ישירות בזיכרון המערכת כדי לחמוק מזיהוי. כמו כן, זוהו תוקפים העושים שימוש בתשתית הבינה המלאכותית ARTEX כדי לסרוק שרתי ASP.NET ולחלץ מפתחות הצפנה ופרטי גישה, במטרה לשמר אחיזה ברשתות הארגוניות גם לאחר התקנת טלאי אבטחה.",
       "cards": [
         {
-          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-          "summary": "OpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action",
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
           "image": null,
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-          "source": "The Verge",
-          "pubDate": "2026-12-11T19:00:00.000Z"
-        },
-        {
-          "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-          "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
-          "image": null,
-          "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-          "source": "BleepingComputer",
-          "pubDate": "2026-12-11T07:04:46.000Z"
-        },
-        {
-          "title": "Jensen Huang had another bad day in Congress",
-          "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-          "image": null,
-          "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+          "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
           "source": "TechCrunch",
-          "pubDate": "2026-12-11T15:59:27.000Z"
+          "pubDate": "2026-12-12T17:27:55.000Z"
         },
         {
-          "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-          "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNHRRt27Z-yMlM0-hW4ADMrEfEL8kWTxRpqCcKrbo41rdmikNPBzCbc7lXodMo-HgfENbloFg8lMZDb7PwFu8_Kn-fXZerCOmLAT_DGenKfpnHrjyzetm9oUeSbwjt6WEoW6C-NIhVRkiW9zN9dAQZMHtqH0yt-kkeJ0Z7_WAjsLYpqjqsXnhMaoIVRqU/s1600/github-breach.jpg",
-          "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-          "source": "The Hacker News",
-          "pubDate": "2026-12-11T12:00:03.000Z"
-        },
-        {
-          "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-          "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg",
-          "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-          "source": "The Hacker News",
-          "pubDate": "2026-12-11T05:03:54.000Z"
-        },
-        {
-          "title": "Discord is ditching Electron for a new Rust-based client",
-          "summary": "Discord has begun a gradual early-access rollout of its new Rust-based build, Discord Phoenix , to Nitro subscribers. The company promises that Phoenix will offer faster startup, improved parity across different operating systems, and reduced RAM and CPU usage. While the rollout is limited to premium subscribers for now, the client will eventually replace the existing Discord application as a free update across desktop and mobile landscapes. The company has not yet released any dates for general",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
-          "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-          "source": "Ars Technica",
-          "pubDate": "2026-12-11T22:24:07.000Z"
-        },
-        {
-          "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-          "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\" and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire and its subsidiaries, including its STACYC electric balance bike business, said in a press release on Thursday that the ",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
           "image": null,
-          "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-          "source": "The Verge",
-          "pubDate": "2026-12-11T19:55:45.000Z"
+          "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "source": "TechCrunch",
+          "pubDate": "2026-12-12T18:00:00.000Z"
         },
         {
-          "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-          "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4dhElWlsI8S-oV7PwEsybVU0COLdQ0gVBDy8oyWXQXtCBpGhybSqIg6RAOv5GgPz7ReCaUceyYkFrZFT5jiVvLN53nRiMmCBrVT2c0HgCB6XXdsXC5kAAE4wvB6Dn7zpEFoRbTs_A1OC-DDo-SezT3oKy9L0cG2UZxMYtXcZ8ncQQykc5mtOnXe5Qurc/s1600/iphone-spyware.jpg",
-          "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+          "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+          "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg",
+          "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
           "source": "The Hacker News",
-          "pubDate": "2026-12-11T07:19:57.000Z"
+          "pubDate": "2026-12-12T10:53:27.000Z"
         },
         {
-          "title": "The passport data of world leaders was exposed by flaws in border systems",
-          "summary": "Vulnerabilities in the passport, visa, and immigration systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—had flaws that would have allowed an attacker to access vast troves of sensitive traveler data and, in some cases, even gain the ability to accept or deny visa requests or extend visa durations. The findings will be presented today by independent researcher Eaton Zveare at the Black Hat Europe security conference in London. The exposures affect millions of people ",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-1152x648.jpg",
-          "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
-          "source": "Ars Technica",
-          "pubDate": "2026-12-11T11:00:59.000Z"
+          "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+          "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png",
+          "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+          "source": "The Hacker News",
+          "pubDate": "2026-12-12T11:48:35.000Z"
         },
         {
-          "title": "מיום שני: סוכן ה-AI הפופולרי אינסטינקט יפסיק לעבוד בוואטסאפ בישראל",
-          "summary": "החל מ-14 בדצמבר מטא מגבילה פעילות של עוזרים אישיים בוואטסאפ, וישראל נשארת מחוץ לרשימת המדינות שבהן השירות ימשיך לפעול. המהלך מגיע על רקע העובדה שמיוז, סוכן ה-AI של מטא, נכנס לאיחוד האירופי וצפוי להגיע גם לישראל. ומה עושים? אינסטינקט מציעה מעבר לטלגרם וסיגנל, עם כל הפרטים שלכם שמורים, וגם אפליקציה ייעודית, שכרגע רק זמינה באנדרואיד",
-          "image": "https://img.mako.co.il/2026/12/11/AutoCms_6CC8781EC_autoOrient_a.jpg",
-          "link": "https://www.mako.co.il/nexter-news/Article-bf42af0057362a1026.htm",
-          "source": "mako / N12 — דיגיטל (Nexter)",
-          "pubDate": "2026-12-11T05:38:00.000Z"
+          "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+          "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg",
+          "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+          "source": "The Hacker News",
+          "pubDate": "2026-12-12T09:44:28.000Z"
+        },
+        {
+          "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+          "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg",
+          "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+          "source": "The Hacker News",
+          "pubDate": "2026-12-12T10:10:06.000Z"
+        },
+        {
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+          "image": null,
+          "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "source": "TechCrunch",
+          "pubDate": "2026-12-12T20:50:56.000Z"
+        },
+        {
+          "title": "EVE Online data breach exposes players' real-world identities",
+          "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+          "image": null,
+          "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+          "source": "BleepingComputer",
+          "pubDate": "2026-12-12T17:50:56.000Z"
+        },
+        {
+          "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+          "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+          "image": null,
+          "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+          "source": "TechCrunch",
+          "pubDate": "2026-12-12T22:10:44.000Z"
+        },
+        {
+          "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+          "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+          "image": null,
+          "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+          "source": "TechCrunch",
+          "pubDate": "2026-12-12T16:12:00.000Z"
         }
       ]
     },
     {
       "column": 5,
       "name": "ספורט",
-      "brief": "רעידת אדמה בעולם שידורי הספורט: נטפליקס זכתה בזכויות השידור של שני טורנירי המונדיאל הבאים בעסקת ענק הנאמדת בכארבעה מיליארד דולר, תוך שהיא גוברת על רשת פוקס ומעוררת מחאה סביב חסימת התכנים מאחורי חומת תשלום. במקביל, שוער וקפטן נבחרת צרפת לשעבר, אלוף העולם מ-2018 הוגו לוריס, הודיע על פרישה ממשחק פעיל בגיל 39.\n\nב-NBA הושלם טרייד משמעותי שבמסגרתו מייקל פורטר ג'וניור עבר לניו אורלינס, בעוד טריי מרפי וג'ורדן פול נחתו בברוקלין. בנטס ממשיך להרשים דני וולף, שניצב כעת בראש טבלת קלעי השלשות בליגה עם 51.9%, לצד נסיקתו של דני אבדיה, שעלה למקום השמיני במרוץ ה-MVP הרשמי.\n\nבכדורסל האירופי, מכבי תל אביב המשיכה להתרסק עם הפסד 100:87 לבולוניה שדרדר אותה למאזן 12:4, בעוד הפועל תל אביב מתקרבת לזעזוע על הקווים כשסרג'יו סקאריולו מיועד להחליף את דימיטריס איטודיס. \n\nעל הדשא, הפועל באר שבע ספגה תבוסה כואבת, 5:1 מול יובנטוס בליגה האירופית. בזירת הנבחרת הלאומית, ההתאחדות לכדורגל מקימה ועדה מקצועית לאיתור מאמן זר לקראת מוקדמות היורו, וזאת בצל תביעת הבוררות של אלון חזן שחשפה דרישות העסקה חריגות וקפדניות מצד ההתאחדות, ובהן חובת החתמת שעון נוכחות.",
+      "brief": "בעולם האגרוף נרשמה לפנות בוקר הכרעה היסטורית כאשר אנתוני ג'ושוע ניצח את טייסון פיורי בהחלטת רוב השופטים וזכה בתואר אלוף העולם במשקל כבד של ה-WBA, בתום \"קרב עשור\" טקטי ומאכזב. במקביל בארצות הברית, בוסטון סלטיקס הניפה לראשונה את גביע ה-NBA עם ניצחון 84:94 בגמר על סן אנטוניו, ששוב כשלה במעמד המכריע חרף 30 נקודות של ויקטור וומבניאמה. לצד הזכייה של הסלטיקס, דני אבדיה רשם הישג אישי יוקרתי כשנבחר לחמישיית מצטייני הטורניר, בזכות ממוצעים מרשימים של 27.6 נקודות ו-8.6 ריבאונדים במדי פורטלנד.\n\nבכדורגל האירופי, ברצלונה שברה שיא היסטורי כשרשמה משחק 52 ברציפות ללא תיקו בליגה הספרדית, לאחר שהביסה 0:6 את מלאגה. באותה הליגה, המגן הישראלי רוי רביבו זכה לשבחים נרחבים בתקשורת המקומית בעקבות הופעתו ב-0:0 של אלצ'ה מול סביליה.\n\nבגזרת הכדורסל נרשם יום עגום לשתי התל-אביביות: מכבי תל אביב ספגה הפסד חוץ 100:87 לווירטוס בולוניה וירדה למאזן הגרוע ביותר ביורוליג, במשותף עם וילרבאן האחרונה. בזירה המקומית, הפועל תל אביב של דימיטריס איטודיס הופתעה ונכנעה 74:72 לנועלת הטבלה, הפועל העמק, שקטעה רצף של שישה הפסדים על חשבון סוללת הכוכבים באדום.",
       "cards": [
         {
-          "title": "נטפליקס רכשה את זכויות השידור של המונדיאל: \"הכדורגל בארה\"ב בסכנה\"",
-          "summary": "ענקית הסטרימינג גברה על פוקס במכרז ותשלם בין 3.75 ל-4 מיליארד דולר עבור זכויות השידור של שני הטורנירים הבאים. בפוקס זועמים: \"כשהמשחק היפה מסתתר מאחורי חומת תשלום, הנגישות נפגעת והצפייה מתייקרת עבור האוהדים\"",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/07/20/BysHHR5Vfg/BysHHR5Vfg_0_0_3000_1689_0_medium.jpg",
-          "link": "https://www.ynet.co.il/sport/worldsoccer/article/skjysatexx",
+          "title": "\"קרב העשור\" לא עמד בציפיות: ג'ושוע ניצח את פיורי בהחלטת שופטים",
+          "summary": "אחרי עשור של יריבות וציפייה עצומה למפגש בין שניים מהמתאגרפים הבריטים הגדולים בדורם, ג'ושוע ניצח בהחלטת רוב השופטים (114:114, 112:116, 112:116) וזכה בתואר אלוף העולם במשקל כבד של ה-WBA בקרב שסיפק בעיקר חיבוקים והיצמדויות",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/Bkl0kjvclml/Bkl0kjvclml_0_0_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/article/rjn3ydqeme",
           "source": "Ynet — ספורט",
-          "pubDate": "2026-12-11T18:51:36.000Z"
+          "pubDate": "2026-12-12T06:35:55.000Z"
         },
         {
-          "title": "אלוף העולם תולה את הכפפות: הוגו לוריס הודיע על פרישה מכדורגל בגיל 39",
-          "summary": "שוער נבחרת צרפת לשעבר, שהניף את גביע העולם ב-2018 כקפטן הטריקולור, מסיים קריירה בת 21 שנים. אחרי שלוש עונות בלוס אנג'לס FC, במהלכן רשם 132 הופעות, הוא החליט לתלות את הכפפות: \"אסיים את הקריירה המקצוענית שלי\"",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2018/07/09/8645141/8645141_0_0_3294_1855_0_medium.jpg",
-          "link": "https://www.ynet.co.il/sport/worldsoccer/article/bkakzaklqg",
+          "title": "סן אנטוניו שוב הפסידה בקרב על תואר: בוסטון זכתה בגביע ה-NBA",
+          "summary": "אחרי ההפסד בגמר הגביע ובגמר הפלייאוף בעונה שעברה, סגנית האלופה ספגה 94:84 מהסלטיקס, שהניפו לראשונה את התואר. פול ג'ורג' קלע 22 (15 ברבע האחרון), 30 של וומבניאמה לא הספיקו לספרס",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/H1WdG9Uce7e/H1WdG9Uce7e_0_57_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/worldbasketball/article/hy0ppicxqg",
           "source": "Ynet — ספורט",
-          "pubDate": "2026-12-11T19:39:26.000Z"
+          "pubDate": "2026-12-12T05:19:43.000Z"
         },
         {
-          "title": "אכזבה בבאר-שבע אחרי התבוסה ליובנטוס: \"לא נלחמנו מספיק\"",
-          "summary": "הדרומיים שוב הפסידו בליגה האירופית, הפעם 5:1 בידי מועדון הפאר האיטלקי, ורן קוז'וך היה עצבני: \"לא אהבתי מספיק את שפת הגוף שלנו\". בקבוצה מקווים שז'ואאו ויקטור יקבל ביטחון אחרי השער שכבש, ונטורה יחזור מול הפועל חיפה?",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/H111c8FcdxQl/H111c8FcdxQl_0_68_3000_1689_0_medium.jpg",
-          "link": "https://www.ynet.co.il/sport/israelisoccer/article/b1ylz900lxg",
+          "title": "ענק: דני אבדיה בנבחרת גביע ה-NBA",
+          "summary": "כוכב פורטלנד העמיד ממוצעים של 27.6 נקודות, 8.6 ריבאונדים ו-6.8 אסיסטים בחמישה משחקים. אחד מרגעי השיא שלו הגיע מול סטפון קאסל, שנבחר גם הוא: 38 שניות לסיום, הישראלי קלע מעליו את השלשה שהכריעה את סן אנטוניו",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/H111p07semg/H111p07semg_0_453_1179_664_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/worldbasketball/article/bkt009msgql",
           "source": "Ynet — ספורט",
-          "pubDate": "2026-12-11T04:30:00.000Z"
+          "pubDate": "2026-12-12T20:31:20.000Z"
         },
         {
-          "title": "כדור השלג ממשיך: מכבי ת\"א נכנעה לבולוניה",
-          "summary": "החבורה של קטש הציגה יכולת רעה בחצי השני, הפסידה 100:87 למופע שלשות של האיטלקים וירדה למאזן 12:4 גרוע בתחתית טבלת המפעל. מדר בלט עם 24 נק'",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/27/one1895133/one1895133_0_0_800_444_0_medium.jpg",
-          "link": "https://www.ynet.co.il/sport/article/one541383",
+          "title": "מכבי ת\"א עם המאזן הגרוע ביורוליג אחרי עוד הפסד: \"נפלנו באגרסיביות\"",
+          "summary": "הצהובים ממשיכים לאכזב באירופה, והם צמודים לווילרבאן האחרונה לאחר הפסד 100:87 לווירטוס בולוניה. קטש: \"הם שיחקו בקצב גבוה, וכשהם קולעים באחוזים כאלה זה לא קל\"",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/25/S100dh9m1mg/S100dh9m1mg_0_126_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/israelibasketball/article/bjwmev9lqx",
           "source": "Ynet — ספורט",
-          "pubDate": "2026-12-11T19:30:25.000Z"
+          "pubDate": "2026-12-12T06:03:00.000Z"
         },
         {
-          "title": "הזעזוע בהפועל ת\"א מתקרב: סקאריולו צפוי להחליף את איטודיס כבר בסוף החודש",
-          "summary": "האדומים אמנם חזרו למאזן חיובי ביורוליג עם 81:110 על וילרבאן, אך הדרמה במועדון נמשכת. הספרדי צפוי להגיע ארצה בסוף החודש. מיציץ' נשאר בסופיה ולא חזר עם הקבוצה לישראל",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/03/S18zn8JxQx/S18zn8JxQx_0_60_1024_577_0_medium.jpg",
-          "link": "https://www.ynet.co.il/sport/israelibasketball/article/syhg9coemg",
+          "title": "לא עוצרת: ברצלונה הביסה 0:6 את מלאגה",
+          "summary": "אלופת ספרד חגגה מול נועלת הטבלה ושברה שיא היסטורי, כשרשמה משחק 52 ברצף ללא תיקו בליגה. פרמין (צמד), ראפיניה, ז'זוס (צמד) ואדיימי כבשו. צפו",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/one1903661/one1903661_0_0_800_444_0_medium.jpg",
+          "link": "https://livegame.ynet.co.il/games/541456",
           "source": "Ynet — ספורט",
-          "pubDate": "2026-12-11T04:30:00.000Z"
+          "pubDate": "2026-12-12T17:31:57.000Z"
         },
         {
-          "title": "טרייד ענק ב-NBA: מייקל פורטר ג'וניור עובר לניו אורלינס, טריי מרפי לברוקלין",
-          "summary": "הנטס שלחו לפליקנס את כוכבם, טרנס מאן וארבע בחירות דראפט, וקיבלו בתמורה את מרפי וג'ורדן פול",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/HyDiWGtl7e/HyDiWGtl7e_0_0_3000_1689_0_medium.jpg",
-          "link": "https://www.ynet.co.il/sport/worldbasketball/article/hy8fefylxg",
+          "title": "הזעזוע בדרך? הפועל ת\"א נכנעה 74:72 להפועל העמק",
+          "summary": "החבורה של איטודיס פגרה לאורך הרוב המוחלט של המשחק, והפסידה לנועלת הטבלה בגן נר, שקטעה שישה הפסדי ליגה רצופים. הול ונויוביץ' בלטו אצל הביתיים",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/one1903643/one1903643_0_0_800_444_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/article/one541466",
           "source": "Ynet — ספורט",
-          "pubDate": "2026-12-11T06:02:43.000Z"
+          "pubDate": "2026-12-12T17:18:46.000Z"
         },
         {
-          "title": "החיפושים החלו: בהתאחדות העבירו לסוכנים את פרופיל המאמן הזר לנבחרת ישראל | נחשף ב-ynet",
-          "summary": "כבר בשבוע הבא תוקם ועדה מקצועית שתסייע באיתור המאמן הבא, ובה שלושה שחקני עבר וגיא פרימור. רק אם לא יימצא מאמן זר, ישובו בהתאחדות לשוק המקומי, כשעל הפרק ברק בכר, רוני לוי ואבוקסיס. למרות שמוקדמות היורו יחלו עבור ישראל רק בספטמבר, הכוונה היא לבצע את המינוי בהקדם",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/BJuaqftlme/BJuaqftlme_0_0_850_479_0_medium.jpg",
-          "link": "https://www.ynet.co.il/sport/israelisoccer/article/b1euvqul7l",
+          "title": "בספרד מתלהבים מרוי רביבו: \"אחת ההפתעות הגדולות של העונה\"",
+          "summary": "המגן הישראלי השלים 90 דקות ב-0:0 של אלצ'ה מול סביליה וזכה למחמאות בתקשורת המקומית, כשאחד העיתונאים אף הגדיר אותו כרכש הטוב ביותר של הקבוצה. מנגד, ב'אס' ציינו כי תרומתו ההתקפית הייתה מוגבלת",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/23/Hy5qWNzJmg/Hy5qWNzJmg_792_323_1587_894_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/worldsoccer/article/sj1mcwqgmx",
           "source": "Ynet — ספורט",
-          "pubDate": "2026-12-11T08:00:00.000Z"
+          "pubDate": "2026-12-12T06:53:19.000Z"
         },
         {
-          "title": "\"הקליעה שלו בשיא\": דני אבדיה ממשיך לטפס בדירוג ה-MVP הרשמי של ה-NBA",
-          "summary": "הפורוורד הישראלי דורג במקום השמיני במדד השבועי שמתפרסם באתר הרשמי של הליגה: \"מזל גדול לבלייזרס שיש להם אותו\". ומי במקומות הראשונים?",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/BkkzqGYlXe/BkkzqGYlXe_573_125_1663_937_0_medium.jpg",
-          "link": "https://www.ynet.co.il/sport/worldbasketball/article/hyka5itlxg",
+          "title": "בן שרף חילק 11 אסיסטים והפסיד, 4 נקודות ליעקב",
+          "summary": "הרכז של ברוקלין סיפק דאבל דאבל בליגת הפיתוח עם 10 נק' במדי לונג איילנד, שלא מנע מקבוצתו 122:111 לראפטורס. הפסד שישי ברציפות לקבוצתו של יעקב",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/04/13/one1861838/one1861838_0_0_800_444_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/article/one541451",
           "source": "Ynet — ספורט",
-          "pubDate": "2026-12-11T17:10:23.000Z"
+          "pubDate": "2026-12-12T05:13:19.000Z"
         },
         {
-          "title": "בלתי נתפס: דני וולף - קלעי השלשות הטוב ביותר כיום ב-NBA",
-          "summary": "מעל סטף קרי: הסנטר הישראלי של ברוקלין ממשיך בפריצה המדהימה שלו - עם 51.9 אחוזים לשלוש הוא מדורג ראשון בליגה בקטגוריה זו, לפני כוכב גולדן סטייט. לצד הקליעה המרשימה, וולף מציג יכולת הגנתית מגוונת, רושם הישגים היסטוריים במדי הנטס וזוכה למחמאות מחבריו לקבוצה: \"הוא יכול לעשות הכל\"",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/BJ1ly4tg7g/BJ1ly4tg7g_782_499_1425_803_0_medium.jpg",
-          "link": "https://www.ynet.co.il/sport/worldbasketball/article/s1ooi7fgme",
+          "title": "מכבי חיפה מקווה ליצור מומנטום: \"המשכיות זו מילת המפתח מבחינתנו\"",
+          "summary": "אחרי הניצחון בדרבי, הירוקים מקווים לעשות עוד צעד לעבר יציאה מהמשבר, כשיתארחו הערב (17:30) אצל הפועל ר\"ג: \"אנחנו צריכים רצף של ניצחונות כדי להתקדם למקום שאנחנו רוצים להיות בו\". ברוניניו ודסה צפויים לפתוח",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/02/SJxkCP1RkQe/SJxkCP1RkQe_0_40_3000_1689_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/israelisoccer/article/rjioz59exg",
           "source": "Ynet — ספורט",
-          "pubDate": "2026-12-11T08:10:46.000Z"
+          "pubDate": "2026-12-12T09:44:59.000Z"
         },
         {
-          "title": "חשיפה | בלי ביקורת על הבוסים, חובה להחתים כרטיס: החוזה של מאמן הנבחרת",
-          "summary": "תביעת אלון חזן נגד ההתאחדות לכדורגל חושפת תנאי העסקה חריגים: אסור למאמן לקבל מתנות או הנחות ולהעביר אימונים אישיים אפילו בחינם, והוא מחויב לקדם את נותני החסות, לשמש כסקאוט לכל הנבחרות ולעבוד לפחות 42 שעות בשבוע",
-          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/S1eu8Wudlml/S1eu8Wudlml_0_0_850_479_0_medium.jpg",
-          "link": "https://www.ynet.co.il/sport/israelisoccer/article/hjv3zodxmx",
+          "title": "חגיגה כתומה: ראשל\"צ ניצחה 86:87 את הרצליה",
+          "summary": "גיא קפלן וקבוצתו התאוששו מפיגור 15 ברבע הראשון, וטיפסו למקום השני. גראנט וטילמן הובילו את האורחים. 21 נקודות של דייז בצד השני לא הספיקו. צפו",
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/one1903462/one1903462_0_0_800_444_0_medium.jpg",
+          "link": "https://www.ynet.co.il/sport/article/one541467",
           "source": "Ynet — ספורט",
-          "pubDate": "2026-12-11T08:00:07.000Z"
+          "pubDate": "2026-12-12T20:21:25.000Z"
         }
       ]
     }

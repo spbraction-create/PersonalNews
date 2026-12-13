@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:27:02.178Z",
+  "generatedAt": "2026-12-13T03:25:20.281Z",
   "note": "תור מצטבר לשער ירחון — נצרך ומתאפס על ידי scripts/edit-monthly.js.",
   "items": [
     {
@@ -1074,6 +1074,253 @@
       "pubDate": "2026-12-11T05:00:00.000Z",
       "summary": "פעם הספיקו רפלקסים טובים, זינוקים מרהיבים ושליטה ברחבה כדי להפוך לשוער גדול. היום, בעידן הלחץ הגבוה והנעת הכדור מאחור, מועדוני הצמרת מחפשים שחקן מסוג אחר לגמרי, שנדרש לא רק למנוע שערים אלא גם לבנות התקפות. אלא שלקדמה הטקטית יש גם מחיר. גם לכם יש מה להגיד? שלחו לנו טורים לכתובת: kick@ynet.co.il",
       "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/01/04/HyVpkQ9wVZl/HyVpkQ9wVZl_0_0_3000_1660_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "דוקטורט בסגירת פערים",
+      "link": "https://www.ynet.co.il/news/article/yokra14987593",
+      "pubDate": "2026-12-12T22:05:00.000Z",
+      "summary": "לפני כשלושה עשורים השכילה מדינת ישראל להכיר בכך שהרחבת מעגל הלומדים באקדמיה תיטיב עם החברה כולה, ולפתוח את מערך המכללות הציבוריות. הגיעה העת להכיר גם בכך שהרחבת מעגל יוצרי הידע באותן מכללות תיטיב גם היא עם המדע הישראלי עצמו",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/12/rknWe7csfe/rknWe7csfe_63_0_938_528_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "72 שעות של לחימה, חילוץ תחת אש ואובדן חבר: הקרב בלבנון שלוחמי גדוד 77 לא ישכחו",
+      "link": "https://www.ynet.co.il/news/article/yokra14987242",
+      "pubDate": "2026-12-12T22:00:00.000Z",
+      "summary": "עם סיום התעסוקה המבצעית בדרום לבנון, מפקדי ולוחמי השריון משחזרים את הקרב הקשה בדיר סיריאן שבו נפל חברם אביעד וולנסקי. בשיחות עם ynet הם מספרים על מטחי הנ\"ט, על החברים שנפצעו והתעקשו לחזור ללחימה - ועל הרגע שבו נאלצו לבשר לצוות על נפילת אביעד: \"היה קשה מאוד, אבל הלוחמים המשיכו\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/yk14987858/yk14987858_0_0_1528_1040_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "הסעיף השקט של איזנקוט שישנה את מעמדנו בעולם הנוצרי",
+      "link": "https://www.ynet.co.il/news/article/b1b6ycclxl",
+      "pubDate": "2026-12-12T14:34:56.000Z",
+      "summary": "מהחזרת צווי המעצר המנהליים והורדת פרמיית הסיכון, דרך החיבוק של טראמפ והדמוקרטים בדרך לחזון השלום בן 3,000 השנים עם סעודיה. אבל מתחת לרדאר מסתתרת החלטה אחת, היערכות לאומית לשנת 2033, שתיתן לנוצרים הציונים תשובה ניצחת מול מכונת ההסתה הקטארית",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/rJWUP11hdlQl/rJWUP11hdlQl_0_0_1280_721_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "הניצחון על איראן יהיה לנתק את זרועות התמנון",
+      "link": "https://www.ynet.co.il/news/article/rkvtpr9l7e",
+      "pubDate": "2026-12-12T14:26:44.000Z",
+      "summary": "דווקא שילוב בין ההישגים הצבאיים שכבר הושגו לבין אסטרטגיה מדינית שאפתנית עשוי לאפשר לישראל להשיג את מה שמלחמות חוזרות ונשנות באיראן אינן יכולות להבטיח",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/ryFpecKk7l/ryFpecKk7l_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "\"לפני שנה פתחתי אאוטלט. לא היה לי מושג איך עושים חנות כזו. כולם חשבו שהשתגעתי\"",
+      "link": "https://www.ynet.co.il/economy/article/p3luly5td",
+      "pubDate": "2026-12-12T05:58:29.000Z",
+      "summary": "אחרי שהיה להם בית קפה בת\"א, הקימו שי ושלי חנות למזון לבעלי חיים וגם עסק לציוד גלישה בקיבוץ העוגן בו הם מתגוררים היום עם ילדיהם. את הבית הוא בנה (״אחרי שנתנו לקבלן כסף, הוא פשט רגל. אז לא הייתה ברירה\"). ואיך המצב הכלכלי? \"מתנדנד. החיים בקיבוץ לא זולים\". משפחת רונן על הספה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/Bygs1xdxmg/Bygs1xdxmg_0_144_1420_800_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "כוכב הפודקאסטים חושף את הכנסות העתק: \"משכורת ביתית יפה מאוד\"",
+      "link": "https://www.ice.co.il/media/news/article/1141140",
+      "pubDate": "2026-12-13T02:23:00.000Z",
+      "summary": "עם 1.2 מיליון צפיות בחודש ביוטיוב בלבד, דניאל דושי חושף את הסכומים שהוא מכניס מדי חודש, מספר על החברה שהקים עם אחיו ונאלץ לסגור, מגלה מדוע כוכבי בידור איימו לתבוע אותו ומדבר על תוכניותיו לעבור להתגורר בחו\"ל",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_639/rsz_615_346_0219131226.png",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "אברי גלעד חוגג יום הולדת 64: מגלי צה\"ל ועד ההתמודדות עם תסמונת בל",
+      "link": "https://www.ice.co.il/culture/news/article/1137652",
+      "pubDate": "2026-12-12T22:28:11.000Z",
+      "summary": "לכבוד יום הולדתו ה-64 של אברי גלעד, חזרנו לתחנות המפתיעות בחייו של אחד המגישים הוותיקים, החדים והבולטים בתקשורת הישראלית - מהשם המקורי בירושלים ועד ההתמודדות הרפואית החשופה",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_541/rsz_615_346_24ice10062025.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "pubDate": "2026-12-12T19:13:02.000Z",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spen",
+      "image": null,
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "pubDate": "2026-12-12T18:06:17.000Z",
+      "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "image": null,
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "pubDate": "2026-12-12T18:00:00.000Z",
+      "summary": "This is what a Switch 2 looks like with a glossy glass protector attached to its screen. | Image: Cameron Faulkner / The Verge A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors on my console at an alarming rate, more than any sane p",
+      "image": null,
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "The best apps for tracking your reading and discovering new books",
+      "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+      "pubDate": "2026-12-12T16:35:55.000Z",
+      "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+      "image": null,
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "pubDate": "2026-12-12T16:00:00.000Z",
+      "summary": "Alex Ridha, better known as Boys Noize , has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion . Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where Alex retreats to online when he needs to unwind, what tool he can't live without, and what he thinks is worth spending money on. Alex gave a number of surprising and thoughtful answ",
+      "image": null,
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "pubDate": "2026-12-12T15:16:54.000Z",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "image": null,
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "pubDate": "2026-12-12T14:10:19.000Z",
+      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+      "image": null,
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "pubDate": "2026-12-12T14:00:00.000Z",
+      "summary": "The KO-Amp has a ton color coordinated accessories. | Photo: Terrence O’Brien / The Verge The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the KO-Amp purely as a guitar amp. Guitar players are a fickle bunch. Instead, the company is framing it as a d",
+      "image": null,
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "For sale: Custom space program, ready to launch",
+      "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "pubDate": "2026-12-12T12:11:14.000Z",
+      "summary": "D uring the third year of the war in Ukraine, reports of something stunning emerged: Ukraine had hidden drones within Russian borders, then set them loose to perform a sneak attack on its invader’s airfields. To independently verify how successful that attack was, The New York Times turned , in part, to a satellite company called Umbra. Umbra operates radar satellites, with sensors that can cut through clouds and see through darkness, revealing information about what’s going on below at any hour",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "pubDate": "2026-12-12T12:00:00.000Z",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet appears instead to be inspired by the kinds of low-budget, fan-made projects that used to go viral every few months. But these newer AI videos lack the heart and homespun i",
+      "image": null,
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "שלושה דוחות לפני זימון אחד: כך מאתרים את הדור הבא של נבחרת ישראל",
+      "link": "https://www.ynet.co.il/sport/israelisoccer/article/r1ir9eslqg",
+      "pubDate": "2026-12-12T23:30:00.000Z",
+      "summary": "כשמשה סיני ניסה לשדך את חיים רביבו לברצלונה, הוא קיבל מיוהאן קרויף שיעור באיתור שחקנים. יותר מ־30 שנה אחרי, סיני עומד בראש מערך הסקאוטינג של הנבחרות הצעירות. מה הוא מחפש דווקא ברגע שבו ילד מאבד כדור, למי יש זכות הכרעה כשאין הסכמה על זימון, ואיך מגיעים לכישרונות עם שורשים ישראליים שמשחקים בחו\"ל?",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/SJdk9Nogml/SJdk9Nogml_0_164_1575_887_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "כך אחת הטניסאיות האהובות בעולם ריסקה את תדמיתה",
+      "link": "https://www.ynet.co.il/sport/article/s1c011dcexx",
+      "pubDate": "2026-12-12T09:35:26.000Z",
+      "summary": "אלינה סביטולינה וגאל מונפיס היו הזוג האהוב של סבב הטניס העולמי. הרגעים המשותפים שלהם יחד, שאותם הם חלקו ברשתות החברתיות, סיפקו רגעי שמחה להמוני עוקבים. לפני קצת פחות מחודשיים הודיעה האוקראינית כי הנישואים הסתיימו, ובריאיון שהעניקה לאחרונה לעגה לבעלה לשעבר, השמיעה אמירות שנויות במחלוקת - ועוררה סערה עצומה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/Sy41f3t5x7x/Sy41f3t5x7x_0_51_3000_1689_0_medium.jpg",
       "source": "Ynet — ספורט",
       "sourceUrl": "https://www.ynet.co.il/sport",
       "columns": [
