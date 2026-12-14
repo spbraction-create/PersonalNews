@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T03:25:20.281Z",
+  "generatedAt": "2026-12-14T03:26:34.243Z",
   "note": "תור מצטבר לשער מוסף שישי — נצרך ומתאפס על ידי scripts/edit-weekly.js.",
   "items": [
     {
@@ -788,6 +788,448 @@
       "pubDate": "2026-12-12T05:00:00.000Z",
       "summary": "היתרון הגדול של בית בן ארבע נבחרות הוא הדרמה: אין משחקי חימום, וכל ערב מרגיש כמו גמר גביע. החיסרון אכזרי באותה מידה. וכן, מעידה אחת לא מתוכננת, והקמפיין עלול להיגמר עוד לפני שהספיק להתחיל. גם לכם יש מה להגיד? שלחו לנו טורים לכתובת: kick@ynet.co.il",
       "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/20/SyCfw11CRfx/SyCfw11CRfx_0_72_800_451_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "חיזבאללה מרגיש מאוים - ומנסה להציב קווים אדומים לממשלת לבנון",
+      "link": "https://www.ynet.co.il/news/theheadline/article/ppftf0oqt",
+      "pubDate": "2026-12-14T03:00:00.000Z",
+      "summary": "פעילי חיזבאללה חוסמים כבישים ומבעירים צמיגים כבר שבוע שני, אחרי שממשלת לבנון סירבה להחזיר לארגון משאית עמוסת חומרי נפץ. לראשונה מזה עשרות שנים, ממשלה בביירות אומרת בגלוי שצריך לפרק את חיזבאללה מנשקו, אבל נמנעת מעימות חזיתי מחשש למלחמת אזרחים. פרופ' אייל זיסר מאוניברסיטת תל אביב מסביר למה דווקא האירוע הזה הצית את העימות, והאם המדינה הלבנונית מסוגלת לכפות את מרותה על הארגון",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/HyfuqMhgXl/HyfuqMhgXl_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "\"נלחמנו 3 שנים מסויטות על ועדת חקירה. מתחילים לנשום קצת, זה הרגע שחיכינו לו\"",
+      "link": "https://www.ynet.co.il/news/article/yokra14988713",
+      "pubDate": "2026-12-14T02:58:59.000Z",
+      "summary": "הממשלה החדשה צפוי לאשר את הקמת הוועדה ממלכתית לחקר 7/10, ולמשפחות רבות מדובר בתחילת השיקום. איל אשל, אביה של התצפיתנית רוני ז\"ל: \"איזנקוט הבטיח לי בשבעה - וקיים\". שורדת השבי יוכבד ליפשיץ: \"השרים לא עשו הכל כדי להחזיר את החטופים. אני רוצה לדעת אם עודד בעלי יכול היה לחזור אליי בחיים\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/yk14989215/yk14989215_0_0_1394_922_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "ההצהרה המפתיעה של המועמדת היהודייה לראשות האו\"ם - והמתחרה שסוגרת עליה",
+      "link": "https://www.ynet.co.il/news/article/b1qna00heqg",
+      "pubDate": "2026-12-13T22:40:20.000Z",
+      "summary": "אחותה של רבקה גרינספן, שמתחרה על תפקיד מזכ\"ל האו\"ם, מתגוררת במבשרת ציון ואחייניה שירתו בצה\"ל. כשנשאלה אם ישראל ביצעה רצח עם בעזה, השיבה: \"אני לא משתמשת במילה הזו\". המתחרה העיקרית שלה היא לאנה נוסייבה, בת למשפחה פלסטינית דוברת עברית, ששימשה כשגרירת איחוד האמירויות באו\"ם",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/08/21/rygy00WMUvMg/rygy00WMUvMg_0_80_3000_1689_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "שנים עד למסקנות: כך ייחקר מחדל 7/10 בוועדה הגדולה בתולדות המדינה",
+      "link": "https://www.ynet.co.il/news/article/s1qvtx2x7x",
+      "pubDate": "2026-12-13T22:16:13.000Z",
+      "summary": "יותר מ-3 שנים אחרי 7/10, הממשלה תאשר הקמת ועדת חקירה ממלכתית: זו תהיה הוועדה הרחבה ביותר שהוקמה בישראל, יידרשו לה חודשים ללימוד החומר, ופרסום מסקנות סופיות עשוי לקחת שנים - כנראה רק אחרי 2031. הקושי נוכח הזמן שחלף, שאלת פומביות הדיונים, הנושאים שייבדקו - ומתי ייחקרו בכירים",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/09/19/H1hYYTcsxx/H1hYYTcsxx_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "השליט נעלם, המשטר שותק: מסתורין סביב מצבו של הנשיא שהכריז על ביטול הבחירות",
+      "link": "https://www.ynet.co.il/news/article/b1sfsf2gml",
+      "pubDate": "2026-12-13T21:57:33.000Z",
+      "summary": "יותר מחודש חלף מאז נראה בציבור נשיא ניקרגואה דניאל אורטגה בן ה-81, ולפי דיווחים הוא מאושפז במצב קשה מאוד במחלקה מיוחדת בבית חולים צבאי. בהופעתו האחרונה התקשה ללכת והתבלבל בין זר פרחים למיקרופון: \"ייתכן שלא ישרוד עד סוף השנה\". אשתו, שאותה מינה לנשיאה לצידו, משדרת עסקים כרגיל",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/rJSnM5neQx/rJSnM5neQx_1_27_1200_676_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "איזנקוט היה מעדיף שזיני ילך לבד - אבל יימנע מהדחתו בזמן הקרוב | פרשנות",
+      "link": "https://www.ynet.co.il/news/article/ry3nt11ngme",
+      "pubDate": "2026-12-13T20:11:57.000Z",
+      "summary": "המשימה המרכזית - ייצוב המערכת: חרף הדיווחים על מועמדים להחליף את ראש השב\"כ, בסביבת ראש הממשלה מדגישים שמדובר ב\"ספקולציות\". אולם במערכת הפוליטית והביטחונית מעריכים - איזנקוט נוטה להזיז את זיני, אך מקווה שיפעל בדרכו של השגריר לייטר, ויעזוב בעצמו. \"את כל המינויים יבחן לפי מבחן המעשה\". וגם: התמונה שפורסמה מפגישת ראשי מערכת הביטחון, בלי ראש השב\"כ",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/08/24/rJiuKUFPfe/rJiuKUFPfe_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "האזרח הלבנוני שלא מפחד להיחשף - בריאיון מיוחד ל-N12",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-3b2c71d0d6072a1032.htm",
+      "pubDate": "2026-12-13T19:30:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "פוטין בזום, זלנסקי בחוץ - ומחבטי גולף במתנה: \"מופע\" ה-G20 של טראמפ",
+      "link": "https://www.ynet.co.il/news/article/skfocqnlmx",
+      "pubDate": "2026-12-13T16:41:15.000Z",
+      "summary": "בין נברשות הפאר לפסל מוזהב ענק בדמותו, יארח מחר נשיא ארה\"ב את מנהיגי הכלכלות הגדולות בעולם בשניים מנכסיו הפרטיים בפלורידה. אחרי המפלה בבחירות האמצע, טראמפ רוצה להפגין את כוחו בזירה הבינלאומית - אך בממשל מנמיכים ציפיות לפריצות דרך במלחמות באיראן ובאוקראינה. ההכנות הכאוטיות, הטענות לניגוד עניינים, ארוחת הערב עם נשיא סין בצל פרשת מנכ\"ל אנבידיה - והביקורת של זלנסקי שלא הוזמן: \"איך השותפות שלנו מקבלות בחום את רוסיה?\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/rydavBnxXl/rydavBnxXl_0_0_1672_941_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "בלי מכרז, בלי בדיקת ניגודי עניינים: דוח הביקורת שמסבך את לשכת עורכי הדין",
+      "link": "https://www.ynet.co.il/news/article/sjpkrmngqg",
+      "pubDate": "2026-12-13T16:14:53.000Z",
+      "summary": "דוח חיצוני הושלם לבקשת הלשכה כבר ביולי, אבל היא עדיין לא פרסמה אותו. נבדקו 9 חוזים שנחתמו במהלך כהונת ראש הלשכה עו\"ד עמית בכר. בין הממצאים: העתקות חוות דעת, ויתור על מכרז ואי פרסום חוזים - בניגוד לחוק המכרזים. \"לא זיהיתי בפרוטוקולים דיון ענייני ומעמיק\", כתב המבקר על ועדת המכרזים. הלשכה: \"טענות שקריות. הדוח הוגש רק לפני חמישה ימים\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/Hy3anewl7l/Hy3anewl7l_0_0_3000_1688_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "מייסד רשת בתי ספר לשינוי חברתי: הבחירה של עדי אלטשולר למנכ\"ל משרד החינוך",
+      "link": "https://www.ynet.co.il/news/article/s1gnnenlxe",
+      "pubDate": "2026-12-13T15:45:40.000Z",
+      "summary": "שרת החינוך החדשה הודיעה על מינויו של אביב קינן, מייסד רשת בתי הספר ברנקו וייס ומנכ\"ל מכון ברנקו וייס, למנכ\"ל משרדה. למשנה למנכ\"ל תתמנה דנה פייניק, מנכ\"לית ארגון חותם שהובילה בעבר רפורמה בחינוך המקצועי. אלטשולר: \"מהטובים שבמנהלי החינוך מצטרפים למאמץ הלאומי למען עתיד ילדי ישראל\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/rJj0pN2gXe/rJj0pN2gXe_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "המילואימניקים שנקראו שוב מסרבים לשתוק: \"נבגדנו\"",
+      "link": "https://www.mako.co.il/news-military/2026_q4/Article-8cfc3d4b89e62a1032.htm",
+      "pubDate": "2026-12-13T15:30:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "התנגשות חזיתית בין תפיסות עולם: הדילמה שמחכה ללפיד - והשיחות עם בכירי מדינות ערב",
+      "link": "https://www.ynet.co.il/news/article/by4mu113lqx",
+      "pubDate": "2026-12-13T15:16:08.000Z",
+      "summary": "שר החוץ הנכנס הבטיח אומנם שלא תקום מדינה פלסטינית בשנים הקרובות, אך לא ברור אם יוכל לפתור את הפערים מול ממשלות אירופה ברטוריקה מרוככת בלבד. העימות בטקס החילופים רק הדגיש את הדילמה. קודמו בתפקיד סער עקץ: \"מדיניות אינה עניין של ג'סטות\". אחרי החרם של סער, שרת החוץ של האיחוד האירופי תגיע לישראל כבר השבוע. וגם: מחיר הקמתה מחדש של השגרירות בדבלין",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/BkgTbde3l7x/BkgTbde3l7x_0_42_1280_721_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "באין מבוגר אחראי, מטוטלת הזעם וההרס מאיצה",
+      "link": "https://www.mako.co.il/news-columns/2026_q4/Article-3e13113f47f62a1032.htm",
+      "pubDate": "2026-12-13T13:23:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "גל של אירועים פליליים באלעד: \"עבריינים מטילים אימה\"",
+      "link": "https://www.mako.co.il/men-men_news/Article-6d84dd93b5f62a1032.htm",
+      "pubDate": "2026-12-13T12:28:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "חמאס נחלש דרמטית, אבל עדיין מצליח להחזיק את ישראל בגרון",
+      "link": "https://www.mako.co.il/news-columns/2026_q4/Article-efaf018abde62a1026.htm",
+      "pubDate": "2026-12-13T12:13:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "המבחן המדיני של ממשלת איזנקוט: בנייה בשטחים",
+      "link": "https://www.mako.co.il/news-military/2026_q4/Article-1767018abde62a1026.htm",
+      "pubDate": "2026-12-13T11:56:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "התוכנית המדינית של לפיד: הצעדים והכללים החדשים",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-7b2ae28d1ee62a1032.htm",
+      "pubDate": "2026-12-13T10:54:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "שמונה שרים התפטרו: החוק ש\"יגדיל את הכנסת\" ועולה מיליונים",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-5bd0cd7915e62a1026.htm",
+      "pubDate": "2026-12-13T08:50:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "מכה ללה פן? האיש שמטלטל את מערכת הבחירות בצרפת",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-b19363d847e62a1026.htm",
+      "pubDate": "2026-12-13T08:20:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "בשיא המלחמה והבהלה באירופה: השלכות הפיצוץ הקטלני בבלגרד",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-20ed7cab41e62a1032.htm",
+      "pubDate": "2026-12-13T07:04:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "זו אמריקה אחרת: האתגר הגדול של רון פרושאור בוושינגטון",
+      "link": "https://www.mako.co.il/news-columns/2026_q4/Article-a162967785c62a1032.htm",
+      "pubDate": "2026-12-13T06:25:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "כלכלת איזנקוט: צעד בכיוון הנכון, צעד במקום וצעד בכיוון ההפוך",
+      "link": "https://www.mako.co.il/news-columns/2026_q4/Article-d63e967785c62a1032.htm",
+      "pubDate": "2026-12-13T06:25:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "הרוב האזרחי, הרוב הפטריוטי והחשבון של נתניהו",
+      "link": "https://www.mako.co.il/news-columns/2026_q4/Article-0732967785c62a1032.htm",
+      "pubDate": "2026-12-13T06:24:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "מהרכבת ועד רשות שדות התעופה: הטלטלה שמתכננת קרן טרנר",
+      "link": "https://www.ynet.co.il/economy/article/sj7fj11ieqg",
+      "pubDate": "2026-12-13T04:07:51.000Z",
+      "summary": "אף ששרת התחבורה טרם פירטה את תוכניותיה, ההערכות הן כי כניסתה לתפקיד תוביל לארגון מחדש עמוק. מהחלפת מנכ\"ל המשרד, דרך מינהל התשתיות ועד רכבת ישראל ורשות שדות התעופה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/10/HylC1ce0ze/HylC1ce0ze_586_109_1928_1086_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "ממכירות דירות והגירעון בארץ ועד תחזית הפד: הכלכלנים הבכירים מנתחים",
+      "link": "https://www.ice.co.il/finance/news/article/1141232",
+      "pubDate": "2026-12-13T22:40:05.000Z",
+      "summary": "בסקירת המאקרו השבועית מעריכים כלכלני לידר שוקי הון והכלכלן הראשי יונתן כץ כי הגירעון השנתי בישראל לא יעלה על 3.5%–3.7% תוצר על רקע גידול בהכנסות ממסים, ומזהירים מפני לחצים פיסקאליים והעלאות מסים אפשריות ב-2027, לצד האצה בפעילות העסקית בארץ וניציות מצד הפד בארה\"ב",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_599/rsz_615_346_165120052026.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "בנק מזרחי טפחות מנתח: הפד מטלטל את ה-AI, הגירעון בישראל מפתיע",
+      "link": "https://www.ice.co.il/finance/news/article/1141165",
+      "pubDate": "2026-12-13T20:39:33.000Z",
+      "summary": "בסקירתו לפתיחת השבוע מצביע האסטרטג הראשי של בנק מזרחי טפחות, יוני פנינג, על תגובה שלילית בשווקים - ובפרט בטרייד ה-AI - להעלאת הריבית בארה\"ב ולניציות הפד, לצד מאקרו יציב יחסית וגירעון מקומי מתון בנובמבר",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_637/rsz_615_346_103906122026.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+      "pubDate": "2026-12-13T17:05:00.000Z",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "image": null,
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "My favorite albums of 2026",
+      "link": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+      "pubDate": "2026-12-13T15:30:00.000Z",
+      "summary": "Every year I sit down and put together a list of my personal favorite albums . It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely dominated by more electronic-leaning and dancier albums for me. Though, I found space for at least a few guitar bands and some singer-songwriter material. I've written about some of these previously,",
+      "image": null,
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "הזוכה קרא על הבמה להחרים את מיקרוסופט בגלל ישראל. ואז הגיעה הכבשה שהיא כולנו",
+      "link": "https://www.geektime.co.il/big-walk-xbox-boycott-israel-game-awards-2026/",
+      "pubDate": "2026-12-13T09:01:51.000Z",
+      "summary": "צילום מסך בסוף השבוע האחרון התקיים טקס פרסי המשחקים לשנת 2026. זה היה, כצפוי, הלילה של GTA 6 , שזכה כמעט בכל קטגוריה שבה היה מועמד. אבל הוא לא יכול היה לנצח בקטגוריית Games for Impact, כי מסיבה לא ברורה משחק על מקרי שוד, רציחות וסמים לא נכנס לקטגוריית המשחקים שמעודדים התנהגות חברתית חיובית. אבל מי שכן נכלל בקטגוריה הזו ואף זכה היה המשחק Big Walk, של הסטודיו האוסטרלי House House. ואם השם הזה לא נשמע לכם מוכר, כנראה שאתם עוד לא עוקבים אחרי ערוץ הטלגרם של גיקטיים . מי שכן עוקב לא הופתע כל כך מהבלגן",
+      "image": null,
+      "source": "גיקטיים",
+      "sourceUrl": "https://www.geektime.co.il",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "קיבלתם הבוקר הודעה מ-Instinct? יש לכם כמה אופציות עכשיו",
+      "link": "https://www.geektime.co.il/what-is-this-ominous-instinct-message/",
+      "pubDate": "2026-12-13T07:45:33.000Z",
+      "summary": "עיבוד תמונה: גיקטיים אם אתם כמוני והתרגלתם לנהל את החיים שלכם דרך הודעות וואטסאפ לסוכן ה-AI של Instinct, למטא יש תוכניות אחרות בשבילכם. החל ממחר (ב') השאלטר יורד, אבל נראה שהמייסד הצעיר של הסטארטאפ לא ממש מתרגש מהצעד הדורסני של מטא – והוא כבר הכין למשתמשים כמה חלופות. המנכ\"ל לא מפחד \"הודעת שירות לגבי חשבון ה-Instinct שלכם: התמיכה בוואטסאפ עבור החשבון שלכם מסתיימת ב-14 בדצמבר. השיבו להודעה זו ונעזור לכם להמשיך בערוץ אחר\" – זו ההודעה שכנראה קיבלתם הבוקר אם אתם משתמשים בוואטסאפ כדי לתקשר עם האייג'נ",
+      "image": null,
+      "source": "גיקטיים",
+      "sourceUrl": "https://www.geektime.co.il",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "אילתור מפלצתי: המפץ המטורף של ראפיניה",
+      "link": "https://www.ynet.co.il/sport/article/hka32ohxxx",
+      "pubDate": "2026-12-13T23:30:00.000Z",
+      "summary": "ברצלונה רדפה ללא הצלחה אחרי חוליאן אלבארס ונאלצה לאלתר עם ראפיניה כחלוץ חוד. התוצאה: הברזילאי שחוגג היום 30 מוביל התקפה היסטורית בדרך הבטוחה לאליפות ולתואר נעל הזהב",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/rJOSceUxml/rJOSceUxml_437_255_2564_1444_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "למרות הבונוסים השמנים והקונפטי: גביע ה-NBA עדיין לא מעניין את ארה\"ב",
+      "link": "https://www.ynet.co.il/sport/worldbasketball/article/hkjmuung7e",
+      "pubDate": "2026-12-13T23:30:00.000Z",
+      "summary": "גם אוהדים שהוטסו במיוחד לגמר, סטודנטים להשכרה ומפגש בין שתי קבוצות איכותיות לא עזרו לשנות את המציאות - גם בשנתו הרביעית, המפעל נותן תחושה מלאכותית - ולא חדר ללב של האוהדים",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/rJqZFunl7x/rJqZFunl7x_0_0_1772_1181_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "4.4 מיליון דולר, ארבעה חודשים: מאחורי ההתרסקות היקרה של מכבי ת\"א",
+      "link": "https://www.ynet.co.il/sport/israelibasketball/article/hkfptrhgqx",
+      "pubDate": "2026-12-13T17:23:11.000Z",
+      "summary": "דניאל תייס הגיע כאחד השמות המסקרנים שנחתו בישראל בשנים האחרונות, וכבר נמצא בדרך החוצה מהצהובים. האכזבה המקצועית, הכעס על קטש, החופשה שהסתבכה והקנס שהחריף את הקרע. במועדון מודים: \"היחסים הפכו למכוערים\". ואחרי לוני ווקר, איך שוב הפכה החתמת ענק של הצהובים לכישלון מהדהד?",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/01/HJwuy11scze/HJwuy11scze_0_60_1280_721_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "לפני שמחליפים את איטודיס, אולי כדאי להחתים גארד | טור",
+      "link": "https://www.ynet.co.il/sport/article/hjack6igql",
+      "pubDate": "2026-12-13T11:09:06.000Z",
+      "summary": "הפועל ת\"א מגמגמת, וגם על ניהול המשחק של המאמן היווני יש מה להגיד. אבל מי שהוביל אותה לזכייה ביורוקאפ ולמקום השישי ביורוליג עמד בכל יעד שהציבו לו. מגיעה לו ההזדמנות לסיים את העונה, בטח כששחקן כמו ג'ארד באטלר יכול לשנות את התמונה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/07/H1fYsdVlXx/H1fYsdVlXx_0_142_2806_1580_0_medium.jpg",
       "source": "Ynet — ספורט",
       "sourceUrl": "https://www.ynet.co.il/sport",
       "columns": [
