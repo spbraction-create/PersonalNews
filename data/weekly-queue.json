@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:26:34.243Z",
+  "generatedAt": "2026-12-15T03:28:01.715Z",
   "note": "תור מצטבר לשער מוסף שישי — נצרך ומתאפס על ידי scripts/edit-weekly.js.",
   "items": [
     {
@@ -1230,6 +1230,370 @@
       "pubDate": "2026-12-13T11:09:06.000Z",
       "summary": "הפועל ת\"א מגמגמת, וגם על ניהול המשחק של המאמן היווני יש מה להגיד. אבל מי שהוביל אותה לזכייה ביורוקאפ ולמקום השישי ביורוליג עמד בכל יעד שהציבו לו. מגיעה לו ההזדמנות לסיים את העונה, בטח כששחקן כמו ג'ארד באטלר יכול לשנות את התמונה",
       "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/07/H1fYsdVlXx/H1fYsdVlXx_0_142_2806_1580_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "אחרי הקרע: טאקר קרלסון מתקרב לטראמפ, ומזהיר אותו מהדחה בגלל איראן",
+      "link": "https://www.ynet.co.il/news/article/h18znq0g7l",
+      "pubDate": "2026-12-15T03:00:47.000Z",
+      "summary": "בחודשים האחרונים כינה נשיא ארה\"ב את איש התקשורת הימני-קיצוני \"אדם שבור\" ו\"הציע\" לו לפגוש פסיכיאטר. קרלסון מצידו התנצל בפני מיליוני מאזיניו על שסייע להיבחרו. כעת השניים שוב משוחחים, וקרלסון פועל לבלום את מועמדותו של מזכיר המדינה רוביו לנשיאות: \"מלחמות למען ישראל לא זוכות לתמיכת הרוב\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/11/24/SkW118TezWZg/SkW118TezWZg_1_171_3000_1688_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "ועדת האמון והפיוס",
+      "link": "https://www.ynet.co.il/news/article/yokra14990594",
+      "pubDate": "2026-12-14T22:10:00.000Z",
+      "summary": "העידן המלוכני בתולדותינו מסתיים ונשוב להיות רפובליקה של שלטון האזרחים, שלטון החוק ושלטון המנהל התקין",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/14/Skl4ANTxQe/Skl4ANTxQe_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "החור השחור של הצפון: ועדת החקירה ששכחה את נסראללה",
+      "link": "https://www.ynet.co.il/news/article/yokra14990804",
+      "pubDate": "2026-12-14T22:08:00.000Z",
+      "summary": "הציבור מתקשה להאמין לוועדות שנקבעות באופן חד צדדי ונגועות בפוליטיקה. כשאין הסכמה, כל צד דואג כנראה שמה שלא נוח לו יישאר מחוץ למנדט. פעם זה נתניהו, והיום זה איזנקוט",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/08/27/SydvuS2tex/SydvuS2tex_0_0_1181_788_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "ועדה במעמד צד אחד",
+      "link": "https://www.ynet.co.il/news/article/yokra14990811",
+      "pubDate": "2026-12-14T22:06:00.000Z",
+      "summary": "כאב ששכל את בנו, אני דורש חקירה יסודית של המחדל הנורא ביותר בתולדות מדינת ישראל. אלא שההתנהלות החפוזה בהקמת הוועדה, תוך התעלמות ממשפחות שכולות רבות, מעידה על קידום מהלך דורסני המשרת צד פוליטי אחד בלבד",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2024/08/20/H1e5TWZzsA/H1e5TWZzsA_0_0_1280_960_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "בתקווה שלא נידרש",
+      "link": "https://www.ynet.co.il/news/article/yokra14990591",
+      "pubDate": "2026-12-14T22:02:00.000Z",
+      "summary": "טוב עשה ראש הממשלה איזנקוט שמינה לעצמו ממלא מקום - וכעת יש לחייב זאת גם בחקיקה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/14/ryyT9XalXl/ryyT9XalXl_0_0_1280_720_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "\"אם אבחר, אעשה אותך מלך\": ההקלטות והג'ובים בקריית אונו",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-1ea2877bb6572a1034.htm",
+      "pubDate": "2026-12-14T21:33:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "\"בלי שינוי, זה יימשך עשורים\": מאחורי הקלעים של צמצום מנדט ועדת החקירה",
+      "link": "https://www.ynet.co.il/news/article/bjwsmapx7e",
+      "pubDate": "2026-12-14T20:16:49.000Z",
+      "summary": "בישיבת הממשלה שבה אושרה הקמת ועדת החקירה הממלכתית ל-7/10, השרים היו תמימי דעים כי יש צורך להגביל את תקופת החקירה והנושאים שבהם תעסוק, כדי \"לתת לציבור תשובות בזמן סביר\". סגן רה\"מ יורם כהן: \"הלו\"ז מאוד חשוב. צריך לבדוק גם את סוגיית קטאר\". שירה שפירא: \"חשוב להפריך את הקונספציות\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/14/ryelYc76gXg/ryelYc76gXg_0_52_1280_721_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "המחדל בצפון נשאר מחוץ לוועדת החקירה: \"רק במזל נמנע 7 באוקטובר על סטרואידים\"",
+      "link": "https://www.ynet.co.il/news/article/byvbqq6gmg",
+      "pubDate": "2026-12-14T18:08:23.000Z",
+      "summary": "הממשלה אישרה פה אחד את הקמת ועדת החקירה הממלכתית לטבח 7 באוקטובר, אך הותירה מחוץ למנדט את התעצמות חיזבאללה והמצב הביטחוני בגבול לבנון לפני פרוץ המלחמה. לוחם במילואים מקריית שמונה: \"כולנו יודעים שהאסון נמנע לא בזכות ההיערכות שלנו, אלא במידה רבה בזכות המזל\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/01/13/HyQ1db4BZl/HyQ1db4BZl_2_0_1919_1080_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "הסכנה לממשלת איזנקוט לא תבוא מבחוץ | איתן כבל",
+      "link": "https://www.mako.co.il/news-columns/2026_q4/Article-7b40967785c62a1032.htm",
+      "pubDate": "2026-12-14T11:46:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "התוכנית של ממשלת איזנקוט והמהפך של ההסכמים הקואליציוניים",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-51e0096eb7372a1033.htm",
+      "pubDate": "2026-12-14T07:41:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "\"אל תלחצי יד לבנים\": הסרטון מבית הספר שהרתיח את מצרים",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-fd58edaf46f62a1032.htm",
+      "pubDate": "2026-12-14T06:33:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "הציבה לעצמה: הדדליינים של הממשלה, ואלה שמאיימים עליה יותר מכול",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-5813dbe4add62a1026.htm",
+      "pubDate": "2026-12-14T06:30:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "\"אם יש מד גזענות הוא היה מתפוצץ החודש\"",
+      "link": "https://www.mako.co.il/news-israel/2026_q4/Article-388ada1fd9072a1032.htm",
+      "pubDate": "2026-12-14T04:30:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "זו ועדת החקירה הממלכתית עליה צפויה להחליט הממשלה",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-6b4ec51878272a1033.htm",
+      "pubDate": "2026-12-14T04:30:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "הצצה לפרויקט בנתב\"ג: מתיחת הפנים של הדיוטי פרי",
+      "link": "https://www.ynet.co.il/economy/article/yokra14977087",
+      "pubDate": "2026-12-14T22:00:00.000Z",
+      "summary": "תמהיל החנויות בדיוטי פרי נותר קפוא יחסית בשנים האחרונות, ברשות שדות התעופה מתכננים לרענן את חווית הקנייה ולשפץ ולהרחיב את שטחי המסחר והמסעדות • הצצה לפרויקט השדרוג: מותגים חדשים ייכנסו, מתחמי פופ–אפ יתחלפו וקופות אוטומטיות יוצבו בג'יימס ריצ'רדסון • האם נרגיש את השינוי גם בקופה?",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/14/ryQy4fq6gQx/ryQy4fq6gQx_0_152_1575_887_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "מה יקרה לדירה בהנחה ולשוק השכירות? תוכנית הדיור של הממשלה החדשה",
+      "link": "https://www.ynet.co.il/economy/article/bjjpjdtgxl",
+      "pubDate": "2026-12-14T14:40:22.000Z",
+      "summary": "עיון בהסכמים הקואליציוניים חושף את מדיניות הדיור של הממשלה: קבינט תכנון בראשות איזנקוט, מכרזי קרקע שלא יימדדו רק בהכנסות למדינה והטבות למשרתים במרחב הכפרי. אבל השוק נמצא בחולשה ובענף מזהירים שבלי פתרון לכדאיות הכלכלית הרפורמות לא יצליחו",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2015/12/09/6685218/6685218_0_81_1024_577_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "טרנד מתעצם: עוד חברת סלולר מציעה גלישה בחו\"ל כלולה בחבילות",
+      "link": "https://www.ynet.co.il/economy/article/bkisniag7g",
+      "pubDate": "2026-12-14T12:20:39.000Z",
+      "summary": "חברת נפטוקום הצטרפה לחברות הסלולר שמציעות כמה חבילות שכבר כוללות בפנים נפח גלישה לשימוש בחו\"ל, בלי לקנות חבילה נפרדת יקרה ובלי להתחבר לאי סים מקומי. מה היא מציעה ומה מציעות שאר חברות הסלולר בחבילות החו\"ל כלול",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2014/04/17/5278392/5278392_0_83_1300_732_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "בדרך לירידת מחירים? \"לראשונה זה 30 שנה, יש עודף היצע על הביקוש\"",
+      "link": "https://www.mako.co.il/news-business/duns_100-podcasts/dunspeak/Article-13c2497806472a1034.htm",
+      "pubDate": "2026-12-14T12:00:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "בבנק דיסקונט מנתחים: העלאות ריבית, התאוששות בדירות ופיחות בשקל",
+      "link": "https://www.ice.co.il/finance/news/article/1141396",
+      "pubDate": "2026-12-14T22:25:22.000Z",
+      "summary": "בסקירה השבועית של בנק דיסקונט בראשות עינת מאיר מעריכים כי למרות הטון הניצי של הפד והירידות בוול סטריט הפגיעה בתוצר האמריקאי תהיה מתונה, בעוד בישראל הפחתת ריבית נוספת תלויה בשקל והגירעון צפוי לעלות מדצמבר",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_497/rsz_615_346_16ice19122024.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "בזק זינקה, השקל נחלש וה-S&P 500 צנח: סיכום השבוע בשווקים",
+      "link": "https://www.ice.co.il/finance/news/article/1141324",
+      "pubDate": "2026-12-14T21:43:59.000Z",
+      "summary": "על פי סקירת כלכלני בית ההשקעות פסטרנק שהם, העלאת הריבית של הפד והתחזיות להמשך הידוק מוניטרי, לצד קשיי מימון סביב מרכזי נתונים ל-AI, הובילו לירידות בוול סטריט ולחולשת השקל בתל אביב",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_629/rsz_615_346_1222261020266.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "Meta’s Muse Drove 9X More Conversions Than ChatGPT for This Tea Brand",
+      "link": "https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/",
+      "pubDate": "2026-12-14T05:00:28.000Z",
+      "summary": "In November, Art of Tea logged nearly 2,500 organic conversions from Muse, about 1,000 more from paid ads and its first 15 purchases inside the agent. ChatGPT drove 267",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "pubDate": "2026-12-15T00:46:47.000Z",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "image": null,
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+      "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+      "pubDate": "2026-12-14T21:00:25.000Z",
+      "summary": "Steve Austin. Astronaut. A man barely alive. Gentlemen, we can rebuild him. We have the technology. We have the capability to make the world's first bionic man. Steve Austin will be that man. Readers of a certain age will instantly recognize those lines from the opening credits of the hit TV series The Six Million Dollar Man . Every Friday night when I was kid, my brother and I would eagerly park our butts in front of the television to catch up on Steve Austin's latest heroic exploits—which ofte",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/majors9-1152x648-1797279441.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "מתגעגעים לאינסטינקט? היזמות הישראליות שפיתחו עוזרת אישית בוואטסאפ - במיוחד להורים",
+      "link": "https://www.mako.co.il/nexter-news/Article-0541827459472a1033.htm",
+      "pubDate": "2026-12-14T13:35:00.000Z",
+      "summary": "ספיר צרי ולירון בן ידע הקימו את לונה, סוכנת AI חינמית בוואטסאפ שמתחברת לקבוצות הגן, למשו\"ב וליומן המשפחתי כדי לטפל במשימות \"השקופות\" של הבית. בזמן שמתחרות ענק כמו אינסטינקט מתמודדות עם החסימה של מטא, צרי אומרת ל-mako: \"אנחנו לא סוכן AI כללי, אלא סוכן שמוכוון למשפחה – המשימה שלנו היא לבנות מישהי שחושבת על הדברים הקטנים\"",
+      "image": "https://img.mako.co.il/2026/12/14/AutoCms_DB9DF6D23_autoOrient_a.jpg",
+      "source": "mako / N12 — דיגיטל (Nexter)",
+      "sourceUrl": "https://www.mako.co.il/nexter",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "לליגה יש שישה משחקים לעצור את מכבי ת\"א | טור",
+      "link": "https://www.ynet.co.il/sport/article/hk3fxkalme",
+      "pubDate": "2026-12-14T23:30:00.000Z",
+      "summary": "אחרי שבעה משחקים רצופים מול שבע האחרונות בטבלה, הצהובים יפגשו בזו אחר זו את שש הקבוצות שדולקות אחריהם. דווקא לנוכח מה שעשתה המוליכה ליריבות הצמרת בסיבוב הראשון, חובת ההוכחה מוטלת על כל היתר. וגם – איך הפך יוסי אבוקסיס את הכלום להכל בבני סכנין, ולמה מעכשיו צריך לקרוא לזיו אריה אופנהיימר",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/Bklw2O5h17g/Bklw2O5h17g_0_13_3000_1689_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "היורוליג חוזרת לישראל, ומה עם אקסל רוז? | טור",
+      "link": "https://www.ynet.co.il/sport/article/byqf20peql",
+      "pubDate": "2026-12-14T23:30:00.000Z",
+      "summary": "את הדרבי התל־אביבי עוד ישחקו בסופיה, אבל מינואר ישראל חוזרת למפת היורוליג. מכבי תקבל בחזרה את החמצן של יד אליהו, להפועל תהיה הזדמנות לאחות את הקרע עם הקהל, וגם למי שכבר התרגל לחפש טיסות בכל פעם שמוכרז סיבוב הופעות עולמי יש סיבה לאופטימיות. פייר, התגעגענואת הדרבי התל־אביבי עוד ישחקו בסופיה, אבל מינואר ישראל חוזרת למפת היורוליג. מכבי תקבל בחזרה את החמצן של יד אליהו, להפועל תהיה הזדמנות לאחות את הקרע עם הקהל, וגם למי שכבר התרגל לחפש טיסות בכל פעם שמוכרז סיבוב הופעות עולמי יש סיבה לאופטימיות. פייר, ",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/19/HJqTXahAMl/HJqTXahAMl_0_43_1280_721_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "הבעיות הדחופות שהשר החדש חייב לטפל בהן | תוכן גולשים",
+      "link": "https://www.ynet.co.il/sport/article/hjc11e002gmx",
+      "pubDate": "2026-12-14T10:00:00.000Z",
+      "summary": "משימות רבות יהיו לקריב עם תחילת כהונתו. אך דומה שהחשובה מכולן היא החזרת הספורט הישראלי הביתה ברגע שהתנאים יאפשרו. גם לכם יש מה להגיד? שלחו לנו טורים לכתובת: kick@ynet.co.il",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2024/06/24/rkJzLBvL0/rkJzLBvL0_0_214_2048_1153_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "כך הפך אליניב ברדה את הפועל ת\"א למועמדת לאליפות",
+      "link": "https://www.ynet.co.il/sport/israelisoccer/article/hjwnqt2xml",
+      "pubDate": "2026-12-14T07:54:49.000Z",
+      "summary": "הבינגו עם הזרים, הגב מהבעלים והאהדה ביציעים: אחרי שאליניב ברדה העלה את הפועל ת\"א החבולה מהליגה השנייה, הוא דאג להחזיר אותה למקום שלא הייתה בו שנים: מרוץ האליפות | כדי להישאר במאבק על התואר, הוא יודע שיהיה חייב לנצח בכל פעם שמכבי ת\"א מאבדת נקודות. למשל, הערב בטדי",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/02/SkTrqL8pze/SkTrqL8pze_0_274_3000_1689_0_medium.jpg",
       "source": "Ynet — ספורט",
       "sourceUrl": "https://www.ynet.co.il/sport",
       "columns": [
