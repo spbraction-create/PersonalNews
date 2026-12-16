@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:28:01.716Z",
+  "generatedAt": "2026-12-16T00:27:13.709Z",
   "note": "תור מצטבר לשער ירחון — נצרך ומתאפס על ידי scripts/edit-monthly.js.",
   "items": [
     {
@@ -2101,6 +2101,396 @@
       "pubDate": "2026-12-14T17:51:34.000Z",
       "summary": "שנייה לסיום נדב הנפלד הדף אליו את הכדור, וג'מצ'י זרק משלושת רבעי מגרש. היום החברים של הנכדים מראים להם איך סבא ניצח את המשחק. לג'מצ'י עצמו היה אז מעט מאוד זמן לחגוג. \"לא הצלחתי ליהנות מזה\", הוא נזכר, \"הייתי צריך להגיד לעצמי לחזור לקרקע\"",
       "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/14/SytsooTx7x/SytsooTx7x_95_284_789_444_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "מכתב לשרת החינוך החדשה",
+      "link": "https://www.ynet.co.il/news/article/yokra14991838",
+      "pubDate": "2026-12-15T22:10:11.000Z",
+      "summary": "שמרי על הממלכתיות, התחשבי במהפכת הבינה המלאכותית, חזקי את מעמדם של אנשי החינוך: הרבה חלומות יכולים להתגשם אם מלמדים איך לעוף",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/15/HyrnHn5Rlme/HyrnHn5Rlme_0_0_2560_1707_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "תמרורי אזהרה בדרך לאמת",
+      "link": "https://www.ynet.co.il/news/article/yokra14992261",
+      "pubDate": "2026-12-15T22:08:30.000Z",
+      "summary": "תנאי הפתיחה של הוועדה שתקום ותחקור את מחדל 7 באוקטובר נחותים מיסודם: הזמן שחלף ועימו הזיכרון שהיטשטש, המסמכים שהועלמו, הנרטיבים שנבראו, ובמיוחד הפיכת הנושא לדיון פוליטי וציבורי יצרי חריף",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/15/yk14992299/yk14992299_0_0_709_466_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "אין מקום לגזענות",
+      "link": "https://www.ynet.co.il/news/article/yokra14991632",
+      "pubDate": "2026-12-15T22:06:16.000Z",
+      "summary": "יש לשלב את הערבים אזרחי ישראל באופן שבו הם יחושו כאזרחים שווי זכויות – בזכות ולא בחסד. השילוב חייב להתקיים גם בתחום הפוליטי על ידי שילובן של מפלגות ערביות בקואליציה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/Byj8nI00xQx/Byj8nI00xQx_0_0_685_495_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "הכוכב חוזר למסלולו",
+      "link": "https://www.ynet.co.il/news/article/yokra14992305",
+      "pubDate": "2026-12-15T22:03:00.000Z",
+      "summary": "בכוכב ישראל, התמכרו לפחדים. בכוכב ישראל, הזמן מתעקם ופועל אחרת. שנת אור נדחסת ליממה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/ryC1qFne7g/ryC1qFne7g_0_0_3000_2000_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "העת לתפיסת ביטחון חדשה",
+      "link": "https://www.ynet.co.il/news/article/yokra14991585",
+      "pubDate": "2026-12-15T22:01:00.000Z",
+      "summary": "ישראל אינה יכולה להמשיך ולהתנהל מתוך תפיסה שכולם אויבים ושאת כל האתגרים פותרים בכוח הזרוע ובנוכחות צבאית מתמשכת בכל מוקד חיכוך",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/15/B1u2T0CgXl/B1u2T0CgXl_0_0_3000_2000_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "ליברמן רוצה חיל טילים. מה צריך לבדוק לפני שמקימים אותו?",
+      "link": "https://www.mako.co.il/news-columns/2026_q4/Article-ea8ff879ad972a1033.htm",
+      "pubDate": "2026-12-15T15:38:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "רובוטים הגנתיים, חטיבה חדשה: כך נערך צה\"ל למתקפת פתע מהצפון - ולתמרון בתגובה",
+      "link": "https://www.ynet.co.il/news/article/hypc00ocxql",
+      "pubDate": "2026-12-15T13:27:11.000Z",
+      "summary": "כשצה\"ל מבוסס בדרום לבנון ונערך ל\"יום שאחרי\" יוניפי\"ל, אוגדה 91 תרגלה מענה לתרחישי קיצון בגזרה, כולל חדירת מחבלים לישראל, מתקפות רחפנים ופגיעה ביישובים. הוקמה חטיבת התערבות שמורכבת ברובה מתושבי הצפון, בצה\"ל מדגישים: התפיסה השתנתה מאז 7/10. הפעם לא נפנה יישובים",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/15/SJQx4IjCxQe/SJQx4IjCxQe_1_147_1601_901_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "עסקת ה-F35 הטורקית פותחת מרוץ חימוש בשמי המזרח התיכון",
+      "link": "https://www.mako.co.il/news-columns/2026_q4/Article-a34cf242b2972a1033.htm",
+      "pubDate": "2026-12-15T11:05:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "אלף הימים הראשונים: המדריך לבריאות הפה והשיניים של ילדך",
+      "link": "https://www.mako.co.il/news-business/duns_100-health/Article-f30c4c4506a72a1033.htm",
+      "pubDate": "2026-12-15T15:45:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "האלגוריתם ימלא את העגלה, אך משבר כוח האדם חריף: כך יראה השוק",
+      "link": "https://www.mako.co.il/news-business/decision_making/Article-1ed7e0f161a72a1033.htm",
+      "pubDate": "2026-12-15T14:30:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "\"אם רופא לא יעשה שימוש בבינה מלאכותית, אולי הוא יתרשל\"",
+      "link": "https://www.mako.co.il/news-business/duns_100-law/Article-dbcf788e0f972a1033.htm",
+      "pubDate": "2026-12-15T13:47:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "הסניפים הסודיים של מקדונלד'ס והמנות החדשות שגורמות לסערה",
+      "link": "https://www.ynet.co.il/economy/article/rkshtkax7l",
+      "pubDate": "2026-12-15T11:16:08.000Z",
+      "summary": "ענקית המזון המהיר פתחה במחסן בשיקגו מסעדה שבה היא בוחנת את סניף העתיד שלה: ממטבחים פתוחים ומכונות משקאות משוכללות - ועד כריכי עוף בציפוי ידני ובינה מלאכותית לקבלת הזמנות. אלא שהשדרוגים, שעלותם מוערכת ב-800 אלף דולר לסניף, מעוררים התנגדות בקרב הזכיינים, שמתקשים לשמור על הרווחיות",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2024/10/23/H14IiGUgke/H14IiGUgke_0_172_3000_1689_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "איך הפכו תרופות ההרזיה למנוע הצמיחה החדש של שוק ההון?",
+      "link": "https://www.ynet.co.il/economy/interactive/wallstreet/article/v10v1zl94",
+      "pubDate": "2026-12-15T11:01:12.000Z",
+      "summary": "במשך עשורים נחשב סקטור התרופות לנושא שמרני יחסית - מקום שאליו בורחים בזמני משבר כדי ליהנות מדיבידנדים יציבים. מהפכת תרופות ההרזיה (GLP-1) שינתה את כללי המשחק, הזניקה את שווי חברות הפארמה לשיאים חדשים, ויצרה אפקט דומינו שמטלטל תעשיות שלמות. כתבה זו מסבירה מה עומד מאחורי השינוי המבני בענף, אילו סקטורים מושפעים ממנו, ומהם הסיכונים המרכזיים שעל המשקיעים להכיר",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/15/ry950YAeQx/ry950YAeQx_0_0_2576_1451_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "הבורסה בתל אביב או בוול סטריט: מהם ההבדלים ביניהן - המדריך המלא למשקיע המתחיל",
+      "link": "https://www.ynet.co.il/economy/interactive/wallstreet/article/17fmxm363",
+      "pubDate": "2026-12-15T10:16:06.000Z",
+      "summary": "הדילמה בין השקעה בבורסה המקומית לבין יציאה לשווקים הבינלאומיים מלווה כמעט כל משקיע. מצד אחד ניצבים הנוחות, השקל והיכרות קרובה עם חברות מקומיות; מצד שני עומדים הגיוון העצום, הנזילות הגבוהה והגישה לענקיות הכלכלה העולמית. בכתבה זו נסביר לכם על היתרונות, ההבדלים, הסיכונים והיבטי המיסוי של כל זירה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/15/rko11WqRlQx/rko11WqRlQx_0_0_1672_941_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "הנחה של 85% בביטוח חיים? האם ההצעה של הסוכן שלכם אמיתית",
+      "link": "https://www.mako.co.il/news-money/calculators/Article-096e267d28872a1034.htm",
+      "pubDate": "2026-12-15T07:19:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "איך לנהל את ההשקעות כמו המאיון העליון - גם אם אין לכם מיליונים בבנק",
+      "link": "https://www.ynet.co.il/economy/article/skm5l400e7g",
+      "pubDate": "2026-12-15T06:00:00.000Z",
+      "summary": "מאחורי כל הון גדול עומדים צוותי מחקר, בנקאים פרטיים ומעקב צמוד אחרי כל תזוזה בשוק. רובנו מסתפקים בפגישה אחת ושוכחים מהכסף הגדול שלנו: הפנסיה והחסכונות. אלדד תמיר, מייסד ומנכ\"ל FINQ, מסביר כיצד טכנולוגיה מביאה לקהל הרחב את אותם כלים פיננסיים של הכרישים הגדולים. ואיך בודקים ב-5 צעדים שהכסף שלכם עובד בשבילכם?",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/09/21/rJpbbOaoxl/rJpbbOaoxl_0_0_1000_563_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "ללקוחה יש דמנציה? עוד יותר טוב: כך הישראלים בעגלות \"עוקצים\" בלי בושה",
+      "link": "https://www.ynet.co.il/economy/article/r15j9etx7e",
+      "pubDate": "2026-12-15T04:54:23.000Z",
+      "summary": "הם לומדים לכוון לקשישים ולאנשים עם מוגבלות נפשית ולבייש אותם, ולא נרתעים מלהשתמש בהונאות וטריקים רק כדי למכור להם מוצרים ולהוציא מהם עשרות אלפי דולרים. תחקיר של רשת השידור האמריקנית NPR חושף: כך הפכו שיטות המכירה של דוכני ורשתות הקוסמטיקה שמפעילים ישראלים בארה\"ב לאגרסיביות במיוחד",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/14/Hy118nrplQl/Hy118nrplQl_0_0_1344_756_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "How Whatnot, TikTok Shop, and QVC Are Turning Livestreams Into Sales",
+      "link": "https://www.adweek.com/commerce/how-whatnot-tiktok-shop-and-qvc-are-turning-livestreams-into-sales/",
+      "pubDate": "2026-12-15T14:07:23.000Z",
+      "summary": "The typical buyer is over 35, and the first purchase can take months, according to one agency chief.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "75% of Marketers Say AI Agents Will Reshape Shopping by 2028. Only 4% Have Built for It.",
+      "link": "https://www.adweek.com/commerce/75-of-marketers-say-ai-agents-will-reshape-shopping-by-2028-only-4-have-built-for-it/",
+      "pubDate": "2026-12-15T10:39:43.000Z",
+      "summary": "A NewtonX survey of 250 marketing leaders for ADWEEK finds most expect agents to favor big brands, while agentic commerce barely makes their 2027 priority lists.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "The 6 Media Trends That Defined 2026",
+      "link": "https://www.adweek.com/media/media-trends-defined-2026/",
+      "pubDate": "2026-12-15T08:12:06.000Z",
+      "summary": "Media executives say AI discovery, video, and a premium on trust reshaped the business this year.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "pubDate": "2026-12-15T20:28:45.000Z",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "image": null,
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "AI agents are running into a busywork problem",
+      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "pubDate": "2026-12-15T19:48:51.000Z",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "image": null,
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "pubDate": "2026-12-15T18:49:20.000Z",
+      "summary": "Wikipedia’s publisher is grappling with significantly higher hardware costs because of competing demand from data centers. It’s just the latest challenge for the Wikimedia Foundation as the organization has come under pressure on multiple fronts during Silicon Valley’s AI infrastructure buildout and the spread of AI-powered chatbots. The nonprofit organization reported its annual hardware purchases soaring from between $4 million and $5 million in recent years to $13 million this fiscal year. “O",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "link": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+      "pubDate": "2026-12-15T16:50:53.000Z",
+      "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
+      "image": null,
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "pubDate": "2026-12-15T15:01:11.000Z",
+      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
+      "image": null,
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "The satellite launch market is broken—how might we fix it?",
+      "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+      "pubDate": "2026-12-15T14:55:42.000Z",
+      "summary": "Launch capacity was once thought to be a solved problem, but the United States now faces a growing launch crisis . The causes are many, but chief among them is this: SpaceX has essentially stopped selling commercial Falcon 9 launches for missions after 2028, and it has not widely offered rides on its Starship vehicle. When speaking to satellite operators today, one of their greatest concerns is reaching space . Despite a large backlog of satellites waiting for launch, no one is ready to step in ",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1152x648-1753423348.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "pubDate": "2026-12-15T12:40:00.000Z",
+      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDFqNC9Kdl3QdJ3v8gLFVxv9OKWRMFMqyrHuogsQ2r5QfsyalSu3QncWBPVoJDC9KZ4pFJ10KtSl99sfHkMHRIKVt0BjGbWMijAB69yox0RKzGiBEf6QQOcOQoIBEFk1fXdjOiT1EckBXuP9P7YU8qLk4yG1ovAR1uv7lLS1ycI4svNTjUKy1zo0Slhus/s1600/anyrun-cover.jpg",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "pubDate": "2026-12-15T11:00:00.000Z",
+      "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "\"זה נראה כמו ת\"א\": כשהדרבי בין לאציו לרומא הפך למפגן שנאה ליהודים",
+      "link": "https://www.ynet.co.il/sport/article/skc7sgkzxe",
+      "pubDate": "2026-12-15T23:30:00.000Z",
+      "summary": "אחרי שאוהדי לאציו חגגו במועל יד כשהנין של מוסוליני כבש, מול רומא הגיע מפגן אנטישמיות הדדי והוכיח: יש מספיק שנאת יהודים לכולם. אפילו האפיפיור בכבודו ובעצמו לא עזר להוריד את הלהבות",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/15/HJhdqzJWQg/HJhdqzJWQg_46_261_2593_1460_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "הפועל ת״א, טיפול רגשי | תוכן גולשים",
+      "link": "https://www.ynet.co.il/sport/article/b18uactgxg",
+      "pubDate": "2026-12-15T10:00:00.000Z",
+      "summary": "הפועל של השנה בונה יסודות חדשים, רוקמת מחדש את הסיפור שלנו, מרגשת כמו שמעולם לא הייתה. עבור הרבה אנשים ברחבי העולם זה רק כדורגל, עבורנו היא מטריפה לנו את המוח. גם לכם יש מה להגיד? שלחו לנו טורים לכתובת: kick@ynet.co.il",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/27/Hkx11W00lwJmg/Hkx11W00lwJmg_0_312_3000_1689_0_medium.jpg",
       "source": "Ynet — ספורט",
       "sourceUrl": "https://www.ynet.co.il/sport",
       "columns": [
