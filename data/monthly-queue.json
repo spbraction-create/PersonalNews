@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:27:13.709Z",
+  "generatedAt": "2026-12-17T03:26:57.051Z",
   "note": "תור מצטבר לשער ירחון — נצרך ומתאפס על ידי scripts/edit-monthly.js.",
   "items": [
     {
@@ -2491,6 +2491,344 @@
       "pubDate": "2026-12-15T10:00:00.000Z",
       "summary": "הפועל של השנה בונה יסודות חדשים, רוקמת מחדש את הסיפור שלנו, מרגשת כמו שמעולם לא הייתה. עבור הרבה אנשים ברחבי העולם זה רק כדורגל, עבורנו היא מטריפה לנו את המוח. גם לכם יש מה להגיד? שלחו לנו טורים לכתובת: kick@ynet.co.il",
       "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/27/Hkx11W00lwJmg/Hkx11W00lwJmg_0_312_3000_1689_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "ברוסיה של פוטין, גם \"פליקס הברזל\" מעידן הטרור האדום חוזר להיות גיבור",
+      "link": "https://www.ynet.co.il/news/article/sjkulblw7g",
+      "pubDate": "2026-12-16T13:36:57.000Z",
+      "summary": "ב-1991 המונים הריעו כשפסלו של פליקס דזרז'ינסקי, מייסד המשטרה החשאית הראשונה של ברית המועצות שעמד מאחורי הוצאות המוניות להורג, הוסר ממרכז מוסקבה. אבל 35 שנה אחרי, צובר תאוצה קמפיין להחזרתו: \"מי הכפיש אותו? מי הפיל אותו? אלו הם האנשים שעזבו את רוסיה, הסוכנים הזרים\", אמר יו\"ר הדומה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/16/H1F11efg11Xl/H1F11efg11Xl_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "35 שנות יחסים בין אוקראינה לישראל: \"אנחנו מתוכנתים להיות יותר מחברים\"",
+      "link": "https://www.ynet.co.il/news/article/bkkxjgezqx",
+      "pubDate": "2026-12-16T12:50:22.000Z",
+      "summary": "שגריר אוקראינה בישראל ייבגן קורניצ'וק מסכם בריאיון מיוחד ל-ynet שלושה עשורים וחצי של קשרים דיפלומטיים - מהאכזבה מהסיוע הביטחוני וסיכול ביקור זלנסקי בעקבות הדלפות, ועד העברת רחפן סילוני לצה\"ל וידע ביירוט כטב\"מים וטילים. על הציפייה מאיזנקוט: \"מקווה שנוכל לשדרג את היחסים הביטחוניים\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/16/ryWJ23geW7g/ryWJ23geW7g_1_87_693_391_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "\"בגלל שאני לקוית ראייה לא מגיע לי לשכור דירה?\"",
+      "link": "https://www.mako.co.il/news-israel/2026_q4/Article-49439a0684e72a1034.htm",
+      "pubDate": "2026-12-16T11:10:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "כמה יעלה לנו מס נסועה והאם חשמלי עדיף על בנזין?",
+      "link": "https://www.mako.co.il/news-money/calculators/Article-81874f11dde72a1034.htm",
+      "pubDate": "2026-12-16T13:26:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "״אנחנו בונים את העתיד של העם היהודי״: האיש שעומד מאחורי תגלית",
+      "link": "https://www.mako.co.il/news-business/cactus-podcasts/Article-42256ef084572a1033.htm",
+      "pubDate": "2026-12-16T10:44:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "לא רק מ\"ר, חניה ומרפסות: מה עוד חשוב בתמ\"א?",
+      "link": "https://www.ynet.co.il/economy/article/hjvsat1bqg",
+      "pubDate": "2026-12-16T08:45:04.000Z",
+      "summary": "התארגנות מוקדמת של בעלי הדירות, בחירת עו\"ד מתאים והקמת נציגות שפועלת בשקיפות עשויות להשפיע על הצלחת הפרויקט לא פחות מהתמורות שמציע היזם",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/04/19/Hk1RyMzaWg/Hk1RyMzaWg_0_0_3000_1689_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "רוצים להמשיך לתמוך כלכלית בנכדים? כך תסדירו זאת",
+      "link": "https://www.ynet.co.il/economy/article/syzchpjb7l",
+      "pubDate": "2026-12-16T08:44:54.000Z",
+      "summary": "מתנות לימי הולדת, מימון לימודים או סיוע בדירה: עריכת ייפוי כוח מתמשך תאפשר לדאוג להמשך התמיכה, גם אם בעתיד הסבים לא יוכלו לנהל זאת בעצמם",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2023/02/01/r1x2iNO3i/r1x2iNO3i_0_0_1000_563_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "מהנפקה במיליארדים לקריסה: סיפורו העגום של יהלום התעשייה הקיבוצית",
+      "link": "https://www.ynet.co.il/economy/article/bjyxrn1zxl",
+      "pubDate": "2026-12-16T08:17:53.000Z",
+      "summary": "אבן קיסר הפכה את חברי קיבוץ שדות ים למיליונרים ושלטה במטבחים ברחבי העולם, אך תחרות אגרסיבית מסין, סגירת כל המפעלים בישראל ומבול של תביעות ענק על מחלת ריאות קטלנית הביאו את אחד הסמלים הגדולים של התעשייה הקיבוצית למפולת. באבן קיסר מנסים להרגיע: \"החברה ממשיכה לפעול כרגיל, ומאמינה ביכולתה לצאת מההליך מחוזקת\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/16/rJjTOTyZQx/rJjTOTyZQx_0_52_600_338_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "הצאצא הפלסטיני שרכש את \"שמלת הנקמה\" של הנסיכה דיאנה במיליונים",
+      "link": "https://www.ynet.co.il/economy/article/hkq5mhjwxl",
+      "pubDate": "2026-12-16T07:26:23.000Z",
+      "summary": "חורחה יארור, נכדו של מהגר מבית לחם, שילם 7.2 מיליון דולר על \"שמלת הנקמה\" שהנסיכה לבשה בערב שבו צ'רלס הודה בבגידה. משפחתו ייסדה את אחד הבנקים הגדולים בצ'ילה, שמסייע לפרויקטים לילדים פלסטינים, ומחזיקה בקבוצת הכדורגל פלסטינו שעוררה סערות רבות, במיוחד מאז שפרצה המלחמה בעזה. הוא עצמו התמכר לסמים, נאבק בקרוביו על הירושה והפך את אחוזת הוריו למוזיאון אופנה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/16/HyU3jhJbQe/HyU3jhJbQe_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "מועדון ג'אז ושוק אוכל: התוכנית למחנה המיתולוגי של סיירת מטכ\"ל",
+      "link": "https://www.ynet.co.il/economy/article/h1e4foybmg",
+      "pubDate": "2026-12-16T05:38:19.000Z",
+      "summary": "מועדון ג'אז בקמרון מתקופת המנדט, בית קפה במגדל הפיקוח ושוק איכרים בהאנגרים: מינהלת שכונת צמרת בפתח תקווה גיבשה תוכנית להסבת 19 מבנים היסטוריים במחנה סירקין. התוכנית רעיונית בלבד וטרם אושרה לביצוע",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/16/SJIPfj1Zme/SJIPfj1Zme_0_9_1024_577_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "1 מכל 4 יזמי הייטק עבר לחו\"ל - ואיתו נדדו גם המשרות",
+      "link": "https://www.mako.co.il/news-money/tech12/Article-490ae70362a72a1033.htm",
+      "pubDate": "2026-12-16T04:00:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "Retail Media Is Entering Its Differentiation Era",
+      "link": "https://www.adweek.com/brand-marketing/retail-media-is-entering-its-differentiation-era/",
+      "pubDate": "2026-12-16T16:48:47.000Z",
+      "summary": "I prize my collection of pre-earthquake San Francisco fruit crate labels. Beyond their aesthetic appeal, they tell the story of one of America’s earliest and most successful advertising ecosystems. The [&hellip;]",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "The Controversial Business Leader Take: Stop Leading With Marketing ft. TIAA’s Micky Onvural",
+      "link": "https://www.adweek.com/brand-marketing/the-controversial-business-leader-take-stop-leading-with-marketing-ft-tiaas-micky-onvural/",
+      "pubDate": "2026-12-16T14:58:08.000Z",
+      "summary": "What marketers need to do differently to broaden their influence.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "רטרו זה לא גימיק. זו אסטרטגיה // טל ספיבק",
+      "link": "https://shivuk.me/articles/40530",
+      "pubDate": "2026-12-16T11:10:57.000Z",
+      "summary": "יש מוצרים שאנחנו לא באמת צריכים, אבל ברגע שהם חוזרים למדף אנחנו מוכנים לעצור, להסתכל, ולפעמים אפילו לקנות. הרטרו הוא הדרך שבה העבר חוזר אל המדף, אבל מה שבאמת גורם לנו לעצור מולו הוא לא בהכרח העיצוב המוכר או האריזה הישנה, אלא התחושה שהם מעוררים בנו. זו הנוסטלגיה שהופכת את המפגש עם מוצר מהעבר לחוויה רגשית. לא כי הם השתפרו, ולא כי הטכנולוגיה שלהם מתקדמת יותר, אלא כי הם מזכירים לנו משהו. טעם, ריח, אריזה, רגע קטן מהילדות. לרגע, המוצר הוא כבר לא רק מוצר. הוא כרטיס כניסה לתקופה אחרת. מבחינת אנשי שיווק,",
+      "image": "https://shivuk.me/wp-content/uploads/2026/07/SPIVAK-768x451.webp",
+      "source": "מנהלי שיווק מצייצים",
+      "sourceUrl": "https://shivuk.me",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "הרגע שבו אומרים \"אל תקנו\" // רינה יוגל",
+      "link": "https://shivuk.me/articles/40536",
+      "pubDate": "2026-12-16T11:04:34.000Z",
+      "summary": "זו אמורה להיות פגישת מכירה שגרתית. מולכם יושב לקוח נלהב שכבר יודע מה הוא רוצה. הוא שואל שאלות, מהנהן ומחכה רק לשורת המחיר כדי לחתום. ואז, תוך כדי השיחה, עולה פרט קטן. הלקוח מתאר את הבעיה שלו ואתם מבינים שהמוצר שלכם לא יפתור אותה. אולי הוא גדול מדי לצרכים שלו, אולי מוקדם מדי ואולי הוא פשוט לא מה שהוא צריך. אתם יודעים את זה לפניו. ברגע הזה עומדות בפניכם שתי דרכים. אתם יכולים לסגור את העסקה, לעמוד ביעד ולהמשיך הלאה ואתם יכולים לעצור ולהגיד ללקוח שהוא לא צריך לקנות. האינטרס המידי מושך לכיוון אחד והא",
+      "image": "https://shivuk.me/wp-content/uploads/2026/12/33111-768x432.webp",
+      "source": "מנהלי שיווק מצייצים",
+      "sourceUrl": "https://shivuk.me",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "pubDate": "2026-12-17T00:21:58.000Z",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "image": null,
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "pubDate": "2026-12-16T20:48:54.000Z",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "image": null,
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+      "link": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+      "pubDate": "2026-12-16T20:22:00.000Z",
+      "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
+      "image": null,
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "pubDate": "2026-12-16T19:45:40.000Z",
+      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might temporarily take things in fascinating new directions, it's never too long before publishers try to goose sales numbers by starting the series over and bringing in new artists and writers. This is why ",
+      "image": null,
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "pubDate": "2026-12-16T18:47:34.000Z",
+      "summary": "A shadowy operation trying to recruit foreign nationals to fight for the Russian military in Ukraine used AI-generated images, vibe-coded software, and social media apps such as Facebook and Instagram. This revelation comes as Russia attempts to replenish its military ranks while experiencing record battlefield casualties during Russian President Vladimir Putin’s invasion of Ukraine . The Russian recruitment campaign was revealed in several posts by Anthropic , OpenAI , and Meta , with each US t",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "I tested several cases for the Switch 2 and these are the best",
+      "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+      "pubDate": "2026-12-16T18:31:40.000Z",
+      "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or worse. I’ve tested several types of cases on the Nintendo Switch 2 since it launched in 2025, including thin shells that snap onto the Switch 2 to provide a simple, aesthetically pleasing barrier, as well as carrying cases that protect (and i",
+      "image": null,
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "pubDate": "2026-12-16T15:00:10.000Z",
+      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+      "image": null,
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Rebuild the planet",
+      "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+      "pubDate": "2026-12-16T11:46:04.000Z",
+      "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBQR7I2o2E1FIcR4RO8tnXM4H4DaileZUTMK-d7vzV1XNj1BMddHv2oTSd2IPMTI8KIffU_8_DQH0p0Lv84cGgW3NyeZy2qNf2fWBepWgMPAvX5bQZYLKBbsQKjJG8KqHC_bLdLxSWI5zlJo-eA44MI_e9JLpxoB6snWfOoZve6NKDHV2ZCjA4Bs1KnNo/s1600/planet.jpg",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "תוך דקות, מספר ההרשמות שלנו זינק פי 35. חשבנו שזו מתקפה",
+      "link": "https://www.geektime.co.il/viber-nepal-sudden-user-surge-scaling/",
+      "pubDate": "2026-12-16T08:51:14.000Z",
+      "summary": "קטמנדו, בירת נפאל. סקייל הוא לא רק עניין של תשתיות, אלא גם של קבלת החלטות (צילום: Dreamstime) מאת דין שוב ועידן הראל נסו לדמיין יום רגיל, בלי השקה גדולה או קמפיין פרסומי חדש במיליונים, שבו מספר ההרשמות למוצר שלכם במדינה אחת פתאום מזנק פי 35, ממש תוך דקות. מי שמנהל מערכות בסקייל ישאל קודם כל: מי תוקף אותנו? זה מה שקרה לנו בספטמבר 2025. ממשלת נפאל הורתה לחסום 26 פלטפורמות של רשתות חברתיות ואפליקציות מסרים, בהן פייסבוק, וואטסאפ, אינסטגרם ויוטיוב, בנימוק שלא הסדירו את המעמד שלהן מול הרשויות. וייבר, ",
+      "image": null,
+      "source": "גיקטיים",
+      "sourceUrl": "https://www.geektime.co.il",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "פרויקט חייה של סילבי ג'אן: \"אמרתי להן שעשו היסטוריה - והלכתי הצידה ובכיתי\"",
+      "link": "https://www.ynet.co.il/sport/israelisoccer/article/skmq3rx11xx",
+      "pubDate": "2026-12-16T23:30:00.000Z",
+      "summary": "אחרי שכיכבה בתוכניות ריאליטי, סילבי ז'אן חיפשה \"שבתון לנפש\" ומצאה אותו במקום הכי רחוק מהתככים מול המצלמות – בנבחרת כדורגל הנשים של ספיישל אולימפיקס ישראל. עכשיו, כשהמסע שלהן למדליית הכסף בברלין מגיע למסך הגדול בסרט \"המיוחדת\", היא מספרת בריאיון על האימונים שחזרה מהם בדמעות, השחקניות שלימדו אותה לא מעט על עצמה והווינריות שגם בגמר ההיסטורי לא איפשרה לה להסתפק במה שהשיגה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/16/rybk6hrgWQe/rybk6hrgWQe_102_236_2822_1589_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "מה התקרה של קבוצה האוהדים בארץ | טור",
+      "link": "https://www.ynet.co.il/sport/israelisoccer/article/bj3xo00gzqg",
+      "pubDate": "2026-12-16T23:30:00.000Z",
+      "summary": "אחרי רגע השיא בעונה שעברה, הפועל פ\"ת הגיעה לשלב השאלות הקיומיות: האם לקבוצת אוהדים יש תוחלת אמיתית?",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/13/rygrg7D4FMl/rygrg7D4FMl_233_533_2513_1415_0_medium.jpg",
       "source": "Ynet — ספורט",
       "sourceUrl": "https://www.ynet.co.il/sport",
       "columns": [
