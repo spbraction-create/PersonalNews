@@ -41,7 +41,7 @@ function serverRetryDelayMs(data) {
 
 async function callGeminiOnce(prompt, { model, apiKey, timeoutMs, jsonMode }) {
   const key = requireApiKey(apiKey);
-  const url = `${API_BASE}/${model ?? DEFAULT_MODEL}:generateContent?key=${key}`;
+  const url = `${API_BASE}/${model ?? DEFAULT_MODEL}:generateContent`;
 
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs ?? DEFAULT_TIMEOUT_MS);
@@ -50,7 +50,7 @@ async function callGeminiOnce(prompt, { model, apiKey, timeoutMs, jsonMode }) {
     try {
       response = await fetch(url, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "application/json", "x-goog-api-key": key },
         signal: controller.signal,
         body: JSON.stringify({
           contents: [{ parts: [{ text: prompt }] }],

@@ -12,14 +12,14 @@ export async function generateText(prompt, { apiKey, model, timeoutMs } = {}) {
   if (!apiKey) {
     throw new Error("GEMINI_API_KEY חסר ב-env של ה-Worker (secret)");
   }
-  const url = `${API_BASE}/${model ?? DEFAULT_MODEL}:generateContent?key=${apiKey}`;
+  const url = `${API_BASE}/${model ?? DEFAULT_MODEL}:generateContent`;
 
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs ?? 20000);
   try {
     const response = await fetch(url, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
       signal: controller.signal,
       body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }),
     });
