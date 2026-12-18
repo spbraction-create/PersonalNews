@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:26:57.051Z",
+  "generatedAt": "2026-12-18T03:28:02.538Z",
   "note": "תור מצטבר לשער ירחון — נצרך ומתאפס על ידי scripts/edit-monthly.js.",
   "items": [
     {
@@ -2829,6 +2829,617 @@
       "pubDate": "2026-12-16T23:30:00.000Z",
       "summary": "אחרי רגע השיא בעונה שעברה, הפועל פ\"ת הגיעה לשלב השאלות הקיומיות: האם לקבוצת אוהדים יש תוחלת אמיתית?",
       "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/13/rygrg7D4FMl/rygrg7D4FMl_233_533_2513_1415_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "מנפלאות השפה העברית",
+      "link": "https://www.ynet.co.il/news/article/rk34e4xzql",
+      "pubDate": "2026-12-18T02:44:00.000Z",
+      "summary": "פעם, בשביל להבין משפט בעברית, היה מספיק לדעת עברית. היום צריך גם לוח שנה וגם לדעת מאיזה מחנה אתה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2020/01/15/9723518/9723518_0_0_640_360_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "תפיסת הביטחון של ישראל ל-2026",
+      "link": "https://www.ynet.co.il/news/article/bj6orvl11xl",
+      "pubDate": "2026-12-18T02:44:00.000Z",
+      "summary": "על ישראל להניח שמלחמה צפויה, שהפתעה עלולה להתרחש שוב, ושלא רק מדינות אלא גם ארגוני טרור הם בעלי ממד אסטרטגי שעימות עמם עלול להסתיים במציאות מדינית חדשה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/H1n0jmjg7l/H1n0jmjg7l_0_0_1280_721_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "הסוף העצוב של נועה: \"צעקתי הכול, ובסוף הילדה שלי מתה. לא יכולתי להציל אותה לבד״",
+      "link": "https://www.ynet.co.il/news/article/sk0qdbxbxx",
+      "pubDate": "2026-12-17T22:01:00.000Z",
+      "summary": "במשך שש שנים זעקה ענת בפני משרד הרווחה, הכנסת ובית המשפט שבתה נועה גדיש זקוקה למסגרת נעולה שתשמור על חייה - אך היא גולגלה מפנימייה לאשפוז עד שהגיעה לגיל 18 והמערכת התנערה ממנה. בלילה גשום בשבוע שעבר, בתום חיפושים מבוהלים, היא מצאה אותה מחוץ לבית ללא רוח חיים",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/16/Hy6NBwlWmg/Hy6NBwlWmg_0_0_744_419_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "“אמרתי לצוות שלי: ‘תעלו על הרכב, תפעילו סירנה, הלך לי הילד’”",
+      "link": "https://www.ynet.co.il/news/article/yokra14989657",
+      "pubDate": "2026-12-17T22:00:00.000Z",
+      "summary": "עשרה חודשים אחרי שבנו אוֹרי נהרג מירי של חברו במהלך משחק בנשק, סגן נציב כבאות והצלה טפסר רונן מכטייב שובר שתיקה > בריאיון ראשון הוא יוצא נגד סעיף האישום בהמתה בקלות דעת (\"אני לא רוצה להרגיש שחיי הילד שלי זולים. מגיע ליורה עונש חמור מאוד\"), משחזר את הרגע שבו הגיע לזירת האסון בביתו (\"באותו רגע לא הייתי מפקד. הייתי אבא שאיבד את היקר לו מכל\"), מספר על ההחלטה שקיבל בימי השבעה (\"יש לי תפקיד: שהמשפחה לא תתפרק\") ומסביר מדוע בחר להפוך את הכאב לשליחות",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/14/SyrgzRcTeQl/SyrgzRcTeQl_0_0_3000_2001_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "סינוואר פירט איך ישראל וקטאר הצילו את חמאס: \"עשרות אלפים הפגינו, היינו בסכנה אמיתית\"",
+      "link": "https://www.ynet.co.il/news/article/yokra14991677",
+      "pubDate": "2026-12-17T22:00:00.000Z",
+      "summary": "מאות מסמכים סודיים, כולל פרוטוקולים של בכירי חמאס, חושפים היקף עצום שלא נודע עד כה על הכספים מקטאר: כ-1.5 מיליארד דולר בין 2023-2019 בלבד, לטענת סינוואר. הוא מתאר איך התמיכה, שנתניהו קידם, הצילה אותו ממשבר שגרם אבו מאזן - ולאן הלך הכסף: \"לא לאוניברסיטה, נשקיע בטילים\". כך ניצלו את להיטות הממשלה כדי לסחוט הטבות, וגם: הגיוס של אל-ג'זירה למען חמאס",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/SJxp11oT1111Xg/SJxp11oT1111Xg_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "אני חש פחד אמיתי",
+      "link": "https://www.ynet.co.il/news/article/h1cug91111me",
+      "pubDate": "2026-12-17T18:00:17.000Z",
+      "summary": "אני מפחד. לא רק מהאלימות המשתוללת ברחובות ואשר קורבנותיה הם אזרחים ערבים תמימים, אלא בעיקר מהתהליך המדאיג שבו הגזענות כלפי האזרחים הערבים הופכת בהדרגה לתופעה נורמטיבית, נסבלת ולעיתים אף לגיטימית",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/Hyls8v2sl7g/Hyls8v2sl7g_1_237_3000_1689_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "הרומן מחוץ לנישואים הפך לסיוט: \"הוא הרס לי את החיים\"",
+      "link": "https://www.mako.co.il/men-men_news/Article-706f5bbdde382a1033.htm",
+      "pubDate": "2026-12-17T16:00:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "איך משקמים דמוקרטיה מבלי לפגוע בדמוקרטיה",
+      "link": "https://www.mako.co.il/news-columns/2026_q4/Article-9f2b5ee80d382a1034.htm",
+      "pubDate": "2026-12-17T14:09:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "הטריק שהכניס להלם: השתלט על הקולוסיאום וחילק מיליונים",
+      "link": "https://www.mako.co.il/news-n12_magazine/eb54fba84b900a10/Article-89c4683cc2a72a1033.htm",
+      "pubDate": "2026-12-17T13:22:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "גל גניבות בסופרים: \"ילדים ממלאים את הכיסים ובורחים בלי לשלם\"",
+      "link": "https://www.mako.co.il/men-men_news/Article-24e3c7d552482a1033.htm",
+      "pubDate": "2026-12-17T13:20:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "באמצע הטיפול בעלי התוודה: רצחתי את אשתי הראשונה",
+      "link": "https://www.mako.co.il/men-men_news/Article-1f96036587382a1034.htm",
+      "pubDate": "2026-12-17T13:10:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "1.5 מיליארד דולר על שאלה אחת: עד כמה ה-AI באמת מסוכן",
+      "link": "https://www.mako.co.il/news-n12_magazine/eb54fba84b900a10/Article-e5a41d56f9972a1034.htm",
+      "pubDate": "2026-12-17T13:03:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "תרחיש האימים מתקרב? הרגע שבו כל הסודות שלכם יתגלו",
+      "link": "https://www.mako.co.il/news-n12_magazine/eb54fba84b900a10/Article-9849d8e0fa082a1034.htm",
+      "pubDate": "2026-12-17T12:36:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "ראה את חייליו גוססים על המסך - וקיבל החלטה גורלית",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-fb4420214b382a1034.htm",
+      "pubDate": "2026-12-17T11:25:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "מהפך ביחסים? הרגע שבו מנהיגי העולם שינו כיוון עם טראמפ",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-5e8afbe38d282a1034.htm",
+      "pubDate": "2026-12-17T09:36:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — חדשות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-israel",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "\"הם קונים לא בגלל ציונות, אלא כי ישראל הכי טובה בזה\"",
+      "link": "https://www.mako.co.il/news-n12_magazine/eb54fba84b900a10/Article-48dcf37c9dd72a1034.htm",
+      "pubDate": "2026-12-17T09:20:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "בית ספר לפערים: כך מערכת החינוך מנציחה את האי-שוויון בישראל",
+      "link": "https://www.ynet.co.il/economy/article/yokra14991723",
+      "pubDate": "2026-12-17T22:00:00.000Z",
+      "summary": "שני ילדים מוכשרים עולים לכיתה א', אחד בעיר מבוססת במרכז והשני ביישוב חלש בפריפריה, אבל הסיכויים שלהם לסיים תואר אקדמי ולהתקבל לעבודה נחשקת רחוקים מלהיות שווים. הפערים מתחילים בכתובת המגורים ובחשבון הבנק של ההורים: רמת גן מוסיפה לכל תלמיד יותר מפי חמישה מטבריה, ומשפחות אמידות משלמות אלפי שקלים בחודש על שיעורים פרטיים וחוגים. בבית הספר, איתור המחוננים וההסללה למגמות רק מקבעים אותם | כתבה שלישית בסדרה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/yk14992749/yk14992749_0_49_1466_826_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "רשלנות רפואית היא לא רק תחום התמחות, אלא שליחות",
+      "link": "https://www.mako.co.il/news-business/duns_100-tv/Article-b7d4dabea4482a1033.htm",
+      "pubDate": "2026-12-17T14:01:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "AI בארגון: איך שומרים על שליטה בלי לעצור את החדשנות?",
+      "link": "https://www.mako.co.il/news-business/duns_100-podcasts/Article-d584d68183482a1033.htm",
+      "pubDate": "2026-12-17T13:44:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "מבפנים החוצה: כך תרעננו את הבית לקראת 2027 דרך הדלתות",
+      "link": "https://www.mako.co.il/news-business/duns_100-realestate/Article-5bba8eeea2482a1033.htm",
+      "pubDate": "2026-12-17T13:23:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "פרדי רובינסון: התחדשות עירונית היא הזדמנות לחדש גם את התשתיות",
+      "link": "https://www.mako.co.il/news-business/duns_100-realestate/Article-4992f99241482a1033.htm",
+      "pubDate": "2026-12-17T13:03:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "יקר בסופר? שתי אפליקציות חדשות יראו לכם איפה זול",
+      "link": "https://www.ynet.co.il/economy/article/ryuoxbb117l",
+      "pubDate": "2026-12-17T11:17:20.000Z",
+      "summary": "אברום הוא מנוע חיפוש שסורק חמש פעמים ביום את כל המוצרים והמבצעים ב-33 רשתות מזון ובודק איפה המחיר הכי נמוך בסביבה לרשימת הקניות שלכם. אפשר לצלם אותה ולהעלות לאפליקציה ו-deally מקפיץ לכם את המחירים הכי נמוכים בסביבה וכולל גם מחירי מכולות. שניהם מתחרים ב-chp ופרייסז הוותיקות",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/02/Skg3uZ1IuMg/Skg3uZ1IuMg_402_275_1145_645_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "החשמל נפל, ומה עם האינטרנט? כך תיערכו לסערה הבאה",
+      "link": "https://www.ynet.co.il/economy/article/syxhz1g117g",
+      "pubDate": "2026-12-17T10:56:42.000Z",
+      "summary": "להטעין את הטלפון ולוודא שיש סוללות בפנס אנחנו כבר יודעים. אבל מה קורה לאינטרנט הביתי כשהחשמל נופל, האם אפשר לסמוך על הרשת הסלולרית ואיך ממשיכים לגלוש בלי לפתוח בעצמנו נקודה חמה? מדריך לחורף",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/S1HVREWZQg/S1HVREWZQg_0_0_1672_941_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "טמו, שיין ועלי אקספרס שינו את הקניות שלנו. כך מגיבים הקמעונאים",
+      "link": "https://www.mako.co.il/news-business/news/Article-94e955e968382a1034.htm",
+      "pubDate": "2026-12-17T10:23:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "בלי Wi-Fi, סוללה או AI: כך הפך רעיון של אינסטלטור ללהיט ענק",
+      "link": "https://www.ynet.co.il/economy/article/rksrqlbzmg",
+      "pubDate": "2026-12-17T07:10:38.000Z",
+      "summary": "בגיל 11 הוא כיבס בגדים לפועלי נפט, בגיל 19 קנה בניין דירות ובגיל 26 הצליח להטריף את האינטרנט עם דלי פלסטיק. קרטר נלסון ממינסוטה מכר יותר מ-10,000 דליים ביום אחד, בלי להוציא דולר על פרסום, והמלאי באמזון אזל",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/H14ZIx11b7e/H14ZIx11b7e_0_107_640_361_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "כשלים, חובות והנפקה שקרסה: כך הפכה קרפור לעוד תחנה בקללת מגה",
+      "link": "https://www.ynet.co.il/economy/article/sydayzgzxe",
+      "pubDate": "2026-12-17T05:05:55.000Z",
+      "summary": "כשהנפקת הרשת תקועה ועסקת המכירה לאחים ספיר ממתינה לאישורים, מתגלים הכשלים שהפכו את הבטחת המהפכה הצרפתית לעוד חוליה בשרשרת ההסתבכויות של מגה: מחירים גבוהים, משבר אמון עם הספקים, היעדר יד מכוונת בניהול ובעלים שמחפשים דרך החוצה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/rkgxihK17l/rkgxihK17l_0_0_787_443_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "עיר חצויה לשתיים: מפת מחירי הדירות החדשה של תל אביב",
+      "link": "https://www.mako.co.il/news-money/real_estate/Article-642c212e34f72a1034.htm",
+      "pubDate": "2026-12-17T05:00:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "כמה אתם מוכנים לשלם על טיסה? ה-AI של חברות התעופה מנסה לפצח אתכם",
+      "link": "https://www.ice.co.il/global-news/news/article/1141848",
+      "pubDate": "2026-12-17T20:04:32.000Z",
+      "summary": "חברות התעופה הגדולות בעולם מעבירות יותר ויותר החלטות תמחור לידי מערכות בינה מלאכותית, במטרה להגדיל את ההכנסות מכל טיסה. בין החברות המספקות להן את הטכנולוגיה נמצאת גם Fetcherr הישראלית. המהלך כבר מושך תשומת לב של הרגולטורים בארה\"ב ומוביל לתביעות משפטיות",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_504/rsz_615_346_23ice15012025.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "The 5 Adtech and Media Deals that Defined 2026",
+      "link": "https://www.adweek.com/media/the-5-adtech-and-media-deals-that-defined-2026/",
+      "pubDate": "2026-12-17T12:12:15.000Z",
+      "summary": "These are the deals that moved markets and shaped industry in 2026, from Publicis' controversial takeover of LiveRamp to Walmart's pricey bet on Vibe.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "YouTube’s Co-Viewing Change Makes Its CPMs Look Cheaper",
+      "link": "https://www.adweek.com/convergent-tv/youtubes-co-viewing-change-makes-its-cpms-look-cheaper/",
+      "pubDate": "2026-12-17T12:08:01.000Z",
+      "summary": "Adding TV-style co-viewing to video counts could lure more advertisers and creators.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "Nic Robertson’s Unexpected Assignment: Reporting on His Eye Cancer",
+      "link": "https://www.adweek.com/tvnewser/nic-robertsons-unexpected-assignment-reporting-on-his-eye-cancer/",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "summary": "The entire treatment to target the tumor in Robertson’s eye took place over three days in September.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "Adtech’s Bargain Year: Fewer Deals, Deeper Discounts, and a Public-Market Exodus",
+      "link": "https://www.adweek.com/media/adtechs-bargain-year-fewer-deals-deeper-discounts-and-a-public-market-exodus/",
+      "pubDate": "2026-12-17T08:21:11.000Z",
+      "summary": "Even headline deals like Fox-Roku, Nielsen-DoubleVerify, and Publicis-LiveRamp, represented bargain deals.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "פרק 436 בפודקאסט השיווק: צור גולן, פרסומאי ואיש קריאטיב עצמאי",
+      "link": "https://shivuk.me/on-the-go/40545",
+      "pubDate": "2026-12-17T07:44:45.000Z",
+      "summary": "מקור: פרק 436 בפודקאסט השיווק: צור גולן, פרסומאי ואיש קריאטיב עצמאי",
+      "image": "https://shivuk.me/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-09-27-42-2.webp",
+      "source": "מנהלי שיווק מצייצים",
+      "sourceUrl": "https://shivuk.me",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "The Most Effective Ads of 2026, According to EDO",
+      "link": "https://www.adweek.com/brand-marketing/the-most-effective-ads-of-2026-according-to-edo/",
+      "pubDate": "2026-12-17T06:00:00.000Z",
+      "summary": "These are the most effective ads of 2026, according to data from EDO.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "pubDate": "2026-12-18T01:02:00.000Z",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "image": null,
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+      "pubDate": "2026-12-17T21:00:00.000Z",
+      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller , for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling rumble and a slick design. It’s not perfect, but it’s otherwise the total package in terms of features. But it’d be a disservice to you to call it a day there. There are several third-pa",
+      "image": null,
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "pubDate": "2026-12-17T19:30:32.000Z",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+      "image": null,
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+      "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+      "pubDate": "2026-12-17T17:57:09.000Z",
+      "summary": "The e-bikes we've tested from European countries typically shared two features: they lacked throttles and were limited to Class 1, with the assist cutting out at 20 mph (32 km/hour). The reason is simple: what we call a Class 3 bike, with a maximum speed of 28 mph (45 km/hour), requires a license to operate within the European Union. It was a bit of an exception when Gazelle, a Dutch manufacturer, got in touch about a Class 3 bike, powered by a Bosch mid-motor. In terms of components, the Ultima",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_2111-1152x648.jpeg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Caution: That typeface could be hazardous to your driving",
+      "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+      "pubDate": "2026-12-17T17:03:13.000Z",
+      "summary": "Modern cars might be a good deal safer than their 1990 counterparts, and given how much more distracting it is to drive, they probably need to be. We’ve known for some time that drivers aren’t good at multitasking . And tasks that pull one’s eyes from the road are worse than ones you just have to think about. And there are more of those than ever. Despite bans, drivers continue to use smartphones while behind the wheel, and other than the Slate pickup truck, any new car I can think of comes with",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-1152x648.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+      "pubDate": "2026-12-17T16:00:00.000Z",
+      "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+      "image": null,
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "pubDate": "2026-12-17T15:01:11.000Z",
+      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+      "image": null,
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "לפני שמזמינים מאמזון: התוסף שיהפוך לכם את הקניות להרבה יותר משתלמות",
+      "link": "https://www.mako.co.il/nexter-news/Article-f1709f91ffe72a1033.htm",
+      "pubDate": "2026-12-17T13:19:00.000Z",
+      "summary": "תפסתם דיל מדהים באמזון? רגע לפני שרצים לקופה, כדאי לדעת שיכול מאוד להיות שבאתר אמזון במדינה אחרת מחכה לכם מחיר משתלם הרבה יותר. אחרי שאלון סגל בילה לא מעט שעות בחיפושים אחר המחירים הטובים ביותר, הוא החליט לרתום את האהבה שלו לקניות באינטרנט כדי לפתח כלי חינמי שיעזור גם לכם לדעת איפה ומתי הכי משתלם לקנות. \"מצאתי ככה מכונת קפה ב-900 שקל פחות\", הוא אומר ל-mako",
+      "image": "https://img.mako.co.il/2026/12/16/AutoCms_32220EF50_autoOrient_a.jpg",
+      "source": "mako / N12 — דיגיטל (Nexter)",
+      "sourceUrl": "https://www.mako.co.il/nexter",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "הרבה יותר מגימיק: השיאומי 18 פרו מקס מעתיק מכולם - ועדיין מצליח להפתיע",
+      "link": "https://www.mako.co.il/nexter-reviews/Article-117bae93ebe72a1033.htm",
+      "pubDate": "2026-12-17T13:18:00.000Z",
+      "summary": "השנה החברה הסינית לא תוציא כנראה דגם אולטרה, מה שהופך את הפרו מקס, שעולה 6,000 שקלים, למכשיר הדגל. מצד אחד, הוא מציע ביצועים מצוינים, צילום מרשים וסלפי עם המצלמה הראשית בזכות המסך האחורי שהתגלה כשימושי מאוד, אבל תצוגת הפרטיות שהעתיקו מסמסונג מאכזבת, המצלמה הרחבה מתפשרת וכפתור ה-AI הצליח בעיקר להפריע לנו. מה חשבנו על המכשיר החדש של שיאומי?",
+      "image": "https://img.mako.co.il/2026/12/17/AutoCms_30054C62F_autoOrient_a.jpg",
+      "source": "mako / N12 — דיגיטל (Nexter)",
+      "sourceUrl": "https://www.mako.co.il/nexter",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "pubDate": "2026-12-17T13:00:01.000Z",
+      "summary": "For people with Parkinson’s disease , everyday movements like getting out of a chair or getting dressed can be difficult. Existing treatments help mask the disease’s motor symptoms, but they all have limitations. Brain-computer interface company Science Corp. wants to improve on current options. The Alameda, California-based startup is developing an unusual technique that combines living, engineered brain cells with an electronic implant to control the release of dopamine when and where it’s nee",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-1152x648.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "pubDate": "2026-12-17T12:40:00.000Z",
+      "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7yFWn_yGRKP4YyixH1olBlo1EqYeZ8CyGuXOl2yrNJXnGPCMXqtgYxqiaWPQv2M4KHsu2tqe13RQrIJ2lll_P7sJ9kVp3zsGpkVVTPWGJjyY5v5BQRLnZ-3DAoZ6jeAwM_MOGVEe3OZ9db74H24dXrfZ4cg69vJH-ioS_Wtb5Jc9QKmtkb333Ou4irbsp/s1600/sans-predict.png",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "גם בלי שותף טכנולוגי: התוכנית הזאת הופכת רעיונות ל-MVP ותחבר אתכם למשקיעים",
+      "link": "https://www.geektime.co.il/the-ai-native-venture-studio-2026/",
+      "pubDate": "2026-12-17T09:55:57.000Z",
+      "summary": "ליווי אקטיבי משלב בחינת הרעיון, דרך פיתוח המוצר והשגת לקוחות ראשונים או פיילוטים ארגוניים, ועד להכנה לקראת גיוס השקעה (צילום: Unsplash) \" 4 מיליון דולר מכירות בלי איש מכירות אחד \", \" 30 מיליון דולר כדי לפתור את הכאוס בבתי החולים \", \" הסטארטאפ הישראלי שגייס 10 מיליון דולר \": ההייטק הישראלי מלא בסיפורי הצלחה מטורפים, ואלה רק כמה דוגמאות מהשבוע האחרון. אבל הכותרות האלה לא תמיד מספרות את כל הסיפור. ידוע שהדרך מרעיון לגיוס הראשון הוא מסע ארוך ומאתגר, אבל זה נכון כפליים עבור יזמים שאינם מגיעים מרקע טכ",
+      "image": null,
+      "source": "גיקטיים",
+      "sourceUrl": "https://www.geektime.co.il",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "הסיוט של הפרמייר־ליג: מה יישאר לה אם ארלינג הולאנד יעזוב? | תוכן גולשים",
+      "link": "https://www.ynet.co.il/sport/article/hywubmywqx",
+      "pubDate": "2026-12-17T13:00:00.000Z",
+      "summary": "הליגה העשירה בעולם שופכת מיליארדים, אבל מתקשה לייצר כוכבי התקפה מהסוג שגורם לנו לבטל תוכניות כדי לראות אותם משחקים. מעבר של הרובוט הנורווגי לספרד עשוי להחזיר לקלאסיקו את ימי הזוהר ולהשאיר את האנגלים עם הרבה כסף ומעט מאוד קסם. גם לכם יש מה להגיד? שלחו לנו טורים לכתובת: kick@ynet.co.il",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/04/B1RqP7taGg/B1RqP7taGg_1_154_3000_1660_0_medium.jpg",
       "source": "Ynet — ספורט",
       "sourceUrl": "https://www.ynet.co.il/sport",
       "columns": [
