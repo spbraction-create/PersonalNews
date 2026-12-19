@@ -1,5 +1,500 @@
 {
-  "generatedAt": "2026-12-18T03:28:04.028Z",
+  "generatedAt": "2026-12-19T03:28:00.570Z",
   "note": "תור מצטבר לשער מוסף שישי — נצרך ומתאפס על ידי scripts/edit-weekly.js.",
-  "items": []
+  "items": [
+    {
+      "title": "יתרונו של השחקן החדש בשולחן המשא ומתן",
+      "link": "https://www.ynet.co.il/news/article/bkd00j4lzmx",
+      "pubDate": "2026-12-19T02:33:00.000Z",
+      "summary": "כניסתו של מנהיג חדש עשויה לאפשר לצדדים להציג גמישות רבה יותר, לבחון מחדש את מרחב האינטרסים ולייצר תנאים לפתיחת משא ומתן במתכונת שונה. ולא רק זה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/15/rJ2Lku0xQg/rJ2Lku0xQg_0_0_3000_1689_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "מנהריה ועד ב\"ש: מפת האלימות במהומות וההתפרעויות הגזעניות - והעדויות",
+      "link": "https://www.ynet.co.il/news/article/rkdthkqbxe",
+      "pubDate": "2026-12-18T20:58:11.000Z",
+      "summary": "אזרחים ערבים שהפכו למטרה במסע ציד אלים, שוטרים שהותקפו - גם במהלך מעצר חשוד - ועיתונאים שחולצו מהמוקדים שסיקרו: לקראת ההפגנות במוצאי השבת, שלמרכזית שבהן עשוי להגיע גם ראש האופוזיציה בנימין נתניהו, סיכמנו את כל האירועים, התיעודים והעדויות משבוע סוער של אובדן שליטה ברחובות",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/18/BklPbBzmWQg/BklPbBzmWQg_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "הוועדה המסדרת",
+      "link": "https://www.ynet.co.il/news/article/yokra14992909",
+      "pubDate": "2026-12-18T20:55:52.000Z",
+      "summary": "המנדט החריג יסרבל, הדרישה למסקנות אישיות תוביל לסחבת, צל ועדות עבר ירחף מעל והאמון הציבורי צפוי להיות מוגבל | המוקשים בהחלטה על הקמת ועדת חקירה ממלכתית ל–7 באוקטובר",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/yk14993260/yk14993260_0_50_815_459_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "מוסר נפול: כנראה שזו הכוונה ב\"שינוי\"",
+      "link": "https://www.ynet.co.il/news/article/yokra14993797",
+      "pubDate": "2026-12-18T20:54:30.000Z",
+      "summary": "פתאום מותר למנות סגן שר במעמד שר, להפוך את תפקידי המשנים למנכ״לים למשרות למקורבים, לתת לשר להתערב בעבודת המשטרה ולמתוח את החבל הכואב והמתוח ממילא",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/yk14994052/yk14994052_0_134_920_518_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "זמיר לא עובד אצלכם",
+      "link": "https://www.ynet.co.il/news/article/yokra14993909",
+      "pubDate": "2026-12-18T20:50:11.000Z",
+      "summary": "המכונה הביביסטית כבר זורקת בוץ על הרמטכ\"ל (שהם מינו), רק כי הוא מסרב להיגרר לפוליטיקה. בפועל, אין עדיין טיוטת חוק, וזמיר לא זז מילימטר: הדרישה לאלפי לוחמים נותרה בעינה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/yk14994058/yk14994058_0_0_939_529_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "תקוות רבות, אולי מדי, תלויות על כתפי שרת החינוך",
+      "link": "https://www.ynet.co.il/news/article/yokra14993673",
+      "pubDate": "2026-12-18T20:48:02.000Z",
+      "summary": "למרות הרקורד המוכח והאנשים המנוסים שמינתה, ההסכמים הקואליציוניים עם יהדות התורה, סגן השר החרדי ומצבה הקשה של המערכת כמעט שאינם מותירים מרווח תמרון. אבל יש גם הזדמנויות אדירות לשינוי",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/yk14993770/yk14993770_0_0_640_361_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "מחאה לגיטימית? זה נראה הרבה יותר כמו ציד",
+      "link": "https://www.ynet.co.il/news/article/yokra14994425",
+      "pubDate": "2026-12-18T20:45:36.000Z",
+      "summary": "את קמפיין הבחירות הבאות פתח נתניהו כשהציג את הממשלה כנשענת על ערבים ועל \"שמאלנים תומכי טרור\". התוצאה: מסע ציד נגד ערבים, כי פגיעה בהם היא פגיעה בממשלה החדשה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/BJrZ11Xzog7e/BJrZ11Xzog7e_0_0_1280_721_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "הכסף של שרת האוצר, הסטייל וההערה לבנט: \"לא דופקת חשבון\"",
+      "link": "https://www.mako.co.il/news-n12_magazine/eb54fba84b900a10/Article-514fcbc9c5982a1033.htm",
+      "pubDate": "2026-12-18T19:39:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "באוצר וגם בקריה: הנשים ששברו כל תקרת זכוכית - ומובילות מהפך בצמרת",
+      "link": "https://www.ynet.co.il/news/article/sjs8k11g11xe",
+      "pubDate": "2026-12-18T18:32:12.000Z",
+      "summary": "ב-2025 קבע בג\"ץ כי ממשלת נתניהו הפרה את חובת הייצוג ההולם - והמינויים בממשלת איזנקוט מסמנים שינוי דרמטי. 10 שרות הושבעו וקבעו נתון שיא, כאשר בראש ניצבת שרת האוצר הראשונה אי-פעם. איילת שקד תעשה היסטוריה במשרד הביטחון. היא ולירן אבישר בן חורין לא לבד: ייצוג הנשים בצמרת הדרג הפוליטי והמקצועי עשוי לזנק בכ-300%. הנתונים, השמות והפרצופים",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/BJP3C6Zb7l/BJP3C6Zb7l_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "הלבנונים \"הגשימו חלום\": שתו בירה בת\"א עם הקצין הבכיר - והכעיסו את חיזבאללה | תיעוד",
+      "link": "https://www.ynet.co.il/news/article/h1ef0qzwql",
+      "pubDate": "2026-12-18T17:35:25.000Z",
+      "summary": "משלחת אזרחים לבנונים, שאינם גרים במדינה, טיילו בשבוע האחרון ברחבי ישראל. דובר צה\"ל בערבית לשעבר פגש אותם לארוחת צהריים ובירה בתל אביב: \"המשאלה שלהם התגשמה\". גם שופר חיזבאללה לא נותר אדיש, וזעם במיוחד על אחד מהם שהודה לאביחי אדרעי: \"חצוף\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/18/HylQrRy7Z7e/HylQrRy7Z7e_1_298_720_406_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "החייל הנפאלי שנהרג - ולא זכה לראות את בנו: \"נשלח למשימת שלום, ואיבד את חייו\"",
+      "link": "https://www.ynet.co.il/news/article/syzdv0z11xe",
+      "pubDate": "2026-12-18T16:16:12.000Z",
+      "summary": "ביקראם בן ה-35 נהרג רגע לפני טקס הענקת השם של בנו, שנולד בסוף החודש שעבר: \"במקום לחגוג את הולדת הבן, קיבלנו בשורה על מות האב\". אימו אושפזה אחרי ששמעה על התקרית החמורה בסוריה. התפקיד הקריטי שממלאת נפאל בכוחות שמירת השלום של האו\"ם, והזעם במדינה: \"ישראל - מדינת טרור\"",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/18/rJvXo0GWQl/rJvXo0GWQl_0_68_900_507_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "ההזדמנות של איזנקוט במאר א-לאגו - והמבצע להוצאת האורניום שבוטל ברגע האחרון",
+      "link": "https://www.ynet.co.il/news/article/hjbe6igwxg",
+      "pubDate": "2026-12-18T16:12:09.000Z",
+      "summary": "המפגש בין איזנקוט לטראמפ עשוי להיות נקודת מפנה במזרח התיכון כולו. לא פחות. במרכז הביקור תעמוד כמובן איראן. השניים יצטרכו לחדש אסטרטגיה, כשבלשכת רה\"מ כבר לא יושב נתניהו, שדחף לתקיפה משתי סיבות עיקריות. יש הבדלים בין רה\"מ הנכנס והיוצא. בזמן שיישאר ידונו גם על עזה, הסיוע הביטחוני הקריטי והזירות הפתוחות. ההזדמנות ההיסטורית - והמחיר האפשרי של הכישלון",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/18/rJyvC6GZme/rJyvC6GZme_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "שמעתם איילת שקד אז קפצתם. למה?",
+      "link": "https://www.ynet.co.il/news/article/skugetmzqx",
+      "pubDate": "2026-12-18T14:36:38.000Z",
+      "summary": "קחו נשימה עמוקה. את שקד נצטרך לשפוט לא לפי השבלונה שהיתה מוכרת עד כה, אלא לפי התוצאות שתביא. ובינינו? יש לי תחושה חזקה שאם מישהו ייתן לה משקפת, היא לגמרי תדע להוריד את המכסים",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/Byvjde1111Qx/Byvjde1111Qx_0_0_1280_721_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "אין ח\"כים שמותר למשטרה להרביץ להם",
+      "link": "https://www.ynet.co.il/news/article/bkjlztzwmg",
+      "pubDate": "2026-12-18T14:30:38.000Z",
+      "summary": "חוסר היכולת של השר יאיר גולן להתייצב בתוקף נגד האלימות כלפי ח\"כ סון הר מלך הוא לא רק צביעות: אם המשטרה רק תחליף בוס ולא די-אן-איי, גם הוא עלול למצוא את עצמו בעתיד הלא-רחוק עם יותר מאשר יד שבורה",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/18/HJS8oUMb7g/HJS8oUMb7g_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "אני מפחדת מהשנאה שלכם, ולא בפעם הראשונה",
+      "link": "https://www.ynet.co.il/news/article/bk5zyhgzqx",
+      "pubDate": "2026-12-18T14:22:21.000Z",
+      "summary": "שנים של הסתה נגד כלי התקשורת הובילו למחשבה שעיתונאים הם אויבים. אם כלי התקשורת אינם מתייצבים לצדך, הרי שהם נגדך",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/Syn452ZZXl/Syn452ZZXl_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "ברקת: \"נתניהו עומד בדרך שלנו. הוא לא דואג למדינה או לליכוד, אלא רק לעצמו\"",
+      "link": "https://www.ynet.co.il/news/article/yokra14993181",
+      "pubDate": "2026-12-18T13:42:12.000Z",
+      "summary": "בריאיון ראשון מאז שקרא ליו\"ר מפלגתו להתפטר, מסביר ניר ברקת מדוע החליט לא לשתוק: \"בדקה שהוא יפנה את המקום - תהיה ממשלת אחדות\". האם הוא בדרך להצטרף לאיזנקוט? \"אני מדבר עם מי שאני חושב שנכון לדבר איתו\". וגם: תגובתו להתארגנות להדחת נתניהו אחרי 7/10, ולמה יריב לוין מקבל אצלו ציון נכשל",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/Bk1KjuWW7x/Bk1KjuWW7x_0_441_2000_1126_0_medium.jpg",
+      "source": "Ynet — חדשות",
+      "sourceUrl": "https://www.ynet.co.il/news",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "ישרוד את זה? הלקח מהמפולת של בנט שאיזנקוט עוד לא למד",
+      "link": "https://www.mako.co.il/news-n12_magazine/eb54fba84b900a10/Article-91fa55e968382a1034.htm",
+      "pubDate": "2026-12-18T09:14:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — מגזין ודעות (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/weekend",
+      "columns": [
+        1
+      ],
+      "column": 1
+    },
+    {
+      "title": "בדרך למשרד הביטחון: האופציות ששקד עלולה לאבד",
+      "link": "https://www.mako.co.il/news-money/2026_q4/Article-a4277f8863882a1033.htm",
+      "pubDate": "2026-12-18T09:00:00.000Z",
+      "summary": "",
+      "image": null,
+      "source": "mako / N12 — כלכלה (sitemap)",
+      "sourceUrl": "https://www.mako.co.il/news-money",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "לקנות, למכור או לחכות? המלצות המומחים אחרי העליות החדות בוול סטריט",
+      "link": "https://www.ynet.co.il/economy/article/bjj6vmzw7x",
+      "pubDate": "2026-12-18T06:03:21.000Z",
+      "summary": "אחרי חודשיים אכזריים לתעשיית ה-AI במסחר, יומיים של זינוקים במניות השבבים החזירו את נאסד\"ק ודאו ג'ונס לטריטוריה חיובית, ואת המשקיעים לדילמה: המומחים האופטימיים אומרים שהתמחורים נהיו אטרקטיביים, בעוד הספקנים מזהירים שעייפות הבינה המלאכותית עדיין מוטמעת בפסיכולוגיית המשקיעים, ושמעל הכול מרחפים אינפלציה גבוהה וסיכויים גבוהים להעלאת ריבית בארה\"ב",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/01/05/S1Kod0dVWe/S1Kod0dVWe_0_0_1200_676_0_medium.jpg",
+      "source": "Ynet — כלכלה",
+      "sourceUrl": "https://www.ynet.co.il/economy",
+      "columns": [
+        2
+      ],
+      "column": 2
+    },
+    {
+      "title": "הרבעון הגרוע בהיסטוריה של הביטקוין: גם ארנקים רדומים מתעוררים",
+      "link": "https://www.ice.co.il/crypto/news/article/1141876",
+      "pubDate": "2026-12-18T15:45:00.000Z",
+      "summary": "הירידה של כ־49% ברבעון הרביעי שברה את השיא השלילי הקודם מ־2018. יותר מ־60% מההיצע נמצא בהפסד, ובמקביל 23,100 ביטקוין שלא זזו במשך לפחות 15 שנה חזרו לפעילות. האם השוק מתקרב לתחתית?",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_641/rsz_615_346_15391712202520.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "שחר חיון: \"יכולה לעשות הרבה כסף, אבל יש הרבה מאחורי הקלעים\"",
+      "link": "https://www.ice.co.il/financial-gossip/news/article/1141930",
+      "pubDate": "2026-12-18T13:43:19.000Z",
+      "summary": "שחר חיון סיפרה בראיון על עסק היודאיקה וספרי התפילה שלה, ההוצאות, המעשר שהיא תורמת, סערת האוטובוסים והקמפיינים להלבשה תחתונה להם סירבה - למרות סכומים מטורפים | כל הפרטים",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_614/rsz_615_346_11221108260626.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "לאה שנירר: \"אם בעלי ימצא מישהי טובה ממני, אני מפרגנת\"",
+      "link": "https://www.ice.co.il/culture/news/article/1141926",
+      "pubDate": "2026-12-18T12:58:54.000Z",
+      "summary": "לאה שנירר מדברת על הנישואים מרחוק לצחי שנירר שחי בהמבורג, עונה לטוקבקיסטים ששואלים אם יש לו אחרת, ומסבירה למה היא לא תטוס להפתיע אותו | כל הפרטים",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_292/rsz_615_346_10ice15112021.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "דור תורג'מן ועילי פיינגולד בגמר ה־MLS: המענק והכסף הגדול על הכף",
+      "link": "https://www.ice.co.il/sport_news/news/article/1141921",
+      "pubDate": "2026-12-18T12:30:00.000Z",
+      "summary": "ניו אינגלנד של דור תורג'מן ועילי פיינגולד תפגוש את ונקובר של תומאס מולר בגמר ה־MLS, ותוכל להפוך לאלופה. אבל את הכסף הגדול שני הישראלים כבר עושים מהחוזים",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_641/rsz_615_346_1812261229.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "פרסומת השבוע: ראמזי וג'יני סופר מגשימים משאלות בדור אלון",
+      "link": "https://www.ice.co.il/advertising-marketing/news/article/1141920",
+      "pubDate": "2026-12-18T12:04:51.000Z",
+      "summary": "ראמזי חוזר לקמפיין של מועדון דור אלון, והפעם מצטרף אליו ג'יני סופר שמגשים משאלות, כשאמיר שורוש מגלם את שתי הדמויות ויעל זינגר מופיעה כלקוחה בתחנה",
+      "image": "http://img.ice.co.il/giflib/news/rsPhoto/sz_641/rsz_615_346_021212182026.jpg",
+      "source": "אייס",
+      "sourceUrl": "https://www.ice.co.il",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "AI Is the New Holiday Tastemaker",
+      "link": "https://www.adweek.com/brand-marketing/ai-is-the-new-holiday-tastemaker/",
+      "pubDate": "2026-12-18T11:14:21.000Z",
+      "summary": "The holiday shopping season seems to start sooner and sooner every year. By September, and into October and November, consumers are already thinking about what they want to buy, where [&hellip;]",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "6 Big Brand AI Hires From 2026: E.l.f., Target, Yum! & More",
+      "link": "https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/",
+      "pubDate": "2026-12-18T06:52:29.000Z",
+      "summary": "ADWEEK rounds up six of the year's biggest AI appointments across brands.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "7 Agency Holiday Cards That Pay It Forward and Poke Fun at Adland in 2026",
+      "link": "https://www.adweek.com/agencies/7-agency-holiday-cards-that-pay-it-forward-and-poke-fun-at-adland-in-2026/",
+      "pubDate": "2026-12-18T06:00:00.000Z",
+      "summary": "Unwrap ADWEEK’s countdown of the best agency holiday cards of 2026.",
+      "image": null,
+      "source": "Adweek",
+      "sourceUrl": "https://www.adweek.com",
+      "columns": [
+        3
+      ],
+      "column": 3
+    },
+    {
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "pubDate": "2026-12-18T23:47:42.000Z",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option to have multiple Chrome profiles. With yesterday's release of Apps Lab , there's finally a solution to that. I'm writing this on the Asus Googlebook",
+      "image": null,
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "pubDate": "2026-12-18T21:06:44.000Z",
+      "summary": "A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rocket's Florida debut within reach as teams prepare another Starship for liftoff from Texas this weekend. SpaceX rolled Starship's stainless steel Super Heavy booster to Launch Complex 39A in the predawn hours Thursday, then lifted it onto a launching stand for checkouts. It's the first time SpaceX has installed a rocket on the new Starship launch pad sinc",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "The Snap Specs are a disaster",
+      "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "pubDate": "2026-12-18T14:39:32.000Z",
+      "summary": "This is what the AR future looks like. People will have questions. | Photo: Jared Soares / The Verge In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. A moment later, a glowing virtual dartboard appeared in my view, hovering in the middle of my living roo",
+      "image": null,
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Silksong’s first expansion feels like a grand pirate adventure",
+      "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+      "pubDate": "2026-12-18T14:00:00.000Z",
+      "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong , developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green swamp. Team Cherry had its work cut out for it in adding a new area that stood up to everything in the rest of the game. But Sea of Sorrow adds a new nautical-theme",
+      "image": null,
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "pubDate": "2026-12-18T12:00:01.000Z",
+      "summary": "Welcome to Edition 9.23 of the Rocket Report! We have very nearly reached the end of the year, and it has been a momentous one for launch. Artemis II successfully launched, SpaceX caught a Starship coming back from space, and so much more. Looking ahead to 2027, a lot of great things are coming, including potential debuts from Terran R, Nova Pathfinder, Neutron, and more. Given that the next two weeks of the Rocket Report's publishing schedule fall on holidays, we are going to stand down until J",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com",
+      "columns": [
+        4
+      ],
+      "column": 4
+    },
+    {
+      "title": "יותר מחושב מאיטודיס, פחות נוקשה: הכירו את המאמן המיועד של הפועל ת\"א",
+      "link": "https://www.ynet.co.il/sport/israelibasketball/article/b1fyzpkg7x",
+      "pubDate": "2026-12-18T17:01:28.000Z",
+      "summary": "עם ארבע זכיות באליפות אירופה, אחת באליפות העולם ושתי מדליות אולימפיות, סרג'יו סקאריולו, המינוי הקרוב של האדומים, נחשב לגדול מאמני נבחרת ספרד בכל הזמנים. הוא משלב משמעת טקטית איטלקית מהמולדת, יצירתיות והנעת כדור מהכדורסל הספרדי, ובשונה מאיטודיס הוא נחשב למאמן רגוע שיודע להראות סמכות ללא צעקות. זה האיש שינסה להוציא את העגלה של עופר ינאי מהבוץ",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2022/09/19/BkIga00r11j/BkIga00r11j_0_73_3000_1689_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "האלימות בטדי? שום דבר כבר לא יגרום לכדורגל הישראלי להתעורר | מד העצבים",
+      "link": "https://www.ynet.co.il/sport/article/s1freulzmg",
+      "pubDate": "2026-12-18T15:25:27.000Z",
+      "summary": "כמו תמיד: מדברים על חוסר היכולת של הרשויות להתמודד עם האוהדים האלימים, על העונשים המגוחכים וההבטחות שהפעם זה יהיה שונה - ואז כלום לא קורה. כך זה יהיה גם במקרה הזה. וגם: הכוכב המפונק שעשה טובה שהגיע לארץ",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/14/ry11ycAagQx/ry11ycAagQx_665_288_2332_1313_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "חמישה גמרים, אפס אליפויות - דור תורג'מן ישבור את הקללה?",
+      "link": "https://www.ynet.co.il/sport/worldsoccer/article/byy00kuwzxx",
+      "pubDate": "2026-12-18T14:10:48.000Z",
+      "summary": "אחרי שהדיח את ליאל עבדה ועידן טוקלומטי, חלוץ נבחרת ישראל ינסה להביא לניו אינגלנד את התואר שחומק ממנה כבר 30 שנה. בדרך מחכה להם ונקובר של תומאס מולר בגמר ה-MLS (בין שישי לשבת, 4:00). פיינגולד ייעדר. ואיך רובי קין קשור לכל זה?",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/Skb00O9soeQe/Skb00O9soeQe_0_0_3000_1689_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "שני דרבים, מכבי חיפה ובאר שבע? המבחן הגדול של מכבי ת\"א מחכה דווקא בדוחא | תוכן גולשים",
+      "link": "https://www.ynet.co.il/sport/article/bkh00pmjw7x",
+      "pubDate": "2026-12-18T11:00:00.000Z",
+      "summary": "המוליכה נכנסת לחודש שעשוי להכריע את גורל האליפות עוד לפני סוף החורף. דווקא מול הגדולות יש לה את כל הכלים להמשיך לברוח לליגה, אבל המבחן האמיתי שלה מחכה בדוחא, מול קבוצה שכבר חשפה את נקודת התורפה הגדולה שלה. גם לכם יש מה להגיד? שלחו לנו טורים לכתובת: kick@ynet.co.il",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/06/r17dH8iTfe/r17dH8iTfe_0_124_2061_1140_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "לא בטוח שסקאריולו טוב יותר מאיטודיס, אבל הפועל ת\"א צריכה ריענון | טור",
+      "link": "https://www.ynet.co.il/sport/article/bkhcvmgbqg",
+      "pubDate": "2026-12-18T08:01:40.000Z",
+      "summary": "האדומים ספגו 110 נקודות מול יריבה לא נורא מהירה כמו ז'לגיריס. זה מעיד על חוסר מאמץ, אפתיה, יאוש - הקבוצה פשוט איבדה את הניצוץ השובב והחצוף שהיה לה. אולי האיטלקי יחזיר לה אותו. וגם: באיזה עולם טי.ג'יי ליף נמצא ברוטציה לפני גור לביא?",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/18/SJZK00wfWml/SJZK00wfWml_0_0_850_479_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    },
+    {
+      "title": "כאוהד מנצ'סטר יונייטד, אני באמת מפחד מירידת ליגה | תוכן גולשים",
+      "link": "https://www.ynet.co.il/sport/article/sy7rfszbxg",
+      "pubDate": "2026-12-18T05:00:00.000Z",
+      "summary": "פעם היינו פותחים את הטבלה כדי לבדוק כמה נקודות אנחנו צריכים כדי להבטיח אליפות. היום אנחנו בודקים מה עשו היריבות לתחתית ומתנחמים בהפרש השערים שמפריד בינינו לבין המקום האחרון. איך הגענו למצב שבו גם הישארות בפרמייר־ליג תיחשב להישג? גם לכם יש מה להגיד? שלחו לנו טורים לכתובת: kick@ynet.co.il",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/B11parY1mg/B11parY1mg_0_193_3000_1660_0_medium.jpg",
+      "source": "Ynet — ספורט",
+      "sourceUrl": "https://www.ynet.co.il/sport",
+      "columns": [
+        5
+      ],
+      "column": 5
+    }
+  ]
 }
